@@ -1093,6 +1093,8 @@
             html,body{background:transparent!important;font-family:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
             .layout{display:block!important;max-width:none!important}
             .widget{width:100%!important;max-width:none!important;min-width:0!important}
+            /* fill the iframe exactly: the script sizes the stage from window height, which leaves a strip inside a frame */
+            .stage{height:100vh!important;min-height:0!important}
         </style>
         <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
     </head>
