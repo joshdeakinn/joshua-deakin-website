@@ -186,7 +186,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="bpc-nashville-stage.webp" media="(min-width:761px)" />
   <link rel="preload" as="image" href="bpc-nashville-stage-1200.webp" media="(max-width:760px)" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
   <!-- Display face, separate request so it can be removed (or fail) without affecting the other fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap" rel="stylesheet" />
   <style>
@@ -930,7 +930,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
   <div class="lead">
 <div class="hero-wrap">
       <a class="hero-work" href="#projects" onclick="event.preventDefault();goSection('projects')">
-        <div class="hero-bg"><video class="reel" src="work-reel.mp4?v=2" poster="work-reel-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Work reel: On the Record with APMP podcast motion graphics, and brand identities for Murray's Plant Hire, Freshbite, Nishikigoi with Oliver, Applewise Bakery, Rizen and Midgard Greenhouse"></video></div>
+        <div class="hero-bg"><video class="reel" src="work-reel.mp4?v=2" poster="work-reel-poster.jpg" muted loop playsinline preload="none" data-lazyplay aria-label="Work reel: On the Record with APMP podcast motion graphics, and brand identities for Murray's Plant Hire, Freshbite, Nishikigoi with Oliver, Applewise Bakery, Rizen and Midgard Greenhouse"></video></div>
         <div class="hero-cap"><span>APMP video and brand identity work</span><span>See the brand work</span></div>
       </a>
       </div>
@@ -1196,8 +1196,8 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
             <p>The motion package I built in After Effects so every episode opens and labels its guests the same way: an animated title sequence and a paper-tape name tag.</p>
           </div>
           <div class="bpc-stack">
-            <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" autoplay muted loop playsinline preload="metadata"><source src="otr-intro.mp4" type="video/mp4"></video><figcaption>Title sequence</figcaption></figure>
-            <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" autoplay muted loop playsinline preload="metadata"><source src="otr-nametag.mp4" type="video/mp4"></video><figcaption>Guest name tag</figcaption></figure>
+            <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" muted loop playsinline preload="none" data-lazyplay><source src="otr-intro.mp4" type="video/mp4"></video><figcaption>Title sequence</figcaption></figure>
+            <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" muted loop playsinline preload="none" data-lazyplay><source src="otr-nametag.mp4" type="video/mp4"></video><figcaption>Guest name tag</figcaption></figure>
           </div>
         </div>
       </div>
@@ -1230,7 +1230,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
           </div>
           <div class="bpc-g c3" style="align-items:start">
             <figure class="bpc-f"><video style="width:100%;display:block;background:#0d1f33" controls preload="none" playsinline poster="otr-short-poster.jpg"><source src="otr-short.mp4" type="video/mp4"></video><figcaption>Vertical clip</figcaption></figure>
-            <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" autoplay muted loop playsinline preload="metadata"><source src="otr-announce.mp4" type="video/mp4"></video><figcaption>Episode announcement</figcaption></figure>
+            <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" muted loop playsinline preload="none" data-lazyplay><source src="otr-announce.mp4" type="video/mp4"></video><figcaption>Episode announcement</figcaption></figure>
             <figure class="bpc-f "><img src="otr-iwent.jpg" loading="lazy" alt="I went On the Record with APMP, guest share graphic" onclick="openLightbox(this.src)" style="--ar:700/700"><figcaption>Guest share graphic</figcaption></figure>
           </div>
         </div>
@@ -1704,7 +1704,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
           </div>
           <div class="bpc-g c2" style="align-items:start">
             <figure class="bpc-f"><video style="width:100%;display:block;background:#111" controls preload="none" playsinline poster="dub-saywhat-poster.jpg"><source src="dub-saywhat.mp4" type="video/mp4"></video><figcaption>Say What, episode 1</figcaption></figure>
-            <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" autoplay muted loop playsinline preload="metadata"><source src="dub-regopen.mp4" type="video/mp4"></video><figcaption>Registration announcement</figcaption></figure>
+            <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" muted loop playsinline preload="none" data-lazyplay><source src="dub-regopen.mp4" type="video/mp4"></video><figcaption>Registration announcement</figcaption></figure>
           </div>
         </div>
       </div>
@@ -1795,8 +1795,8 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
           <div class="bpc-stack">
             <figure class="bpc-f"><video style="width:100%;display:block;background:#111" controls preload="none" playsinline poster="nash-announce-poster.jpg"><source src="nash-announce.mp4" type="video/mp4"></video><figcaption>Announcement film</figcaption></figure>
             <div class="bpc-g c2">
-              <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" autoplay muted loop playsinline preload="metadata"><source src="nash-reveal.mp4" type="video/mp4"></video><figcaption>Logo reveal</figcaption></figure>
-              <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" autoplay muted loop playsinline preload="metadata"><source src="nash-stage.mp4" type="video/mp4"></video><figcaption>Stage screen loop</figcaption></figure>
+              <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" muted loop playsinline preload="none" data-lazyplay><source src="nash-reveal.mp4" type="video/mp4"></video><figcaption>Logo reveal</figcaption></figure>
+              <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" muted loop playsinline preload="none" data-lazyplay><source src="nash-stage.mp4" type="video/mp4"></video><figcaption>Stage screen loop</figcaption></figure>
             </div>
           </div>
         </div>
@@ -2000,7 +2000,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
           bx.querySelectorAll('video:not(.loopv)').forEach(function(v){v.pause()});
         })});
       });
-      if(rm)document.querySelectorAll('video.loopv').forEach(function(v){v.removeAttribute('autoplay');v.pause();v.controls=true});
+      if(rm)document.querySelectorAll('video.loopv').forEach(function(v){v.preload='metadata';v.controls=true});
       var CMP={den:[
         ['den-cfp.jpg','Call for presenters','The campaign opens by inviting speakers to submit a topic.'],
         ['den-regopen.jpg','Registration opens','The identity front and center, with one clear action.'],
@@ -2289,7 +2289,7 @@ html body .hero-jump{gap:4px 20px;margin-top:32px}
 html body .hero-jump a{padding:0;border:0;border-radius:0;background:none;font-weight:500;color:var(--body);text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:4px}
 html body .hero-jump a:hover,html body .hero-jump a:focus-visible{color:var(--accent);text-decoration-color:currentColor}
 html body .reveal,html body .pc{opacity:1;transform:none}
-html body .nm{font-weight:800}
+html body .nm,html body .award .nm{font-weight:800}
 html body a.tl,html body #contactForm label{font-weight:500}
 
 /* Full-bleed Nashville hero */
@@ -2327,7 +2327,7 @@ html body .live{display:grid;grid-template-columns:2.22fr 1fr;gap:24px;align-ite
 html body .live-i{margin:0}
 html body .live-i video{display:block;width:100%;border-radius:var(--r);background:#0b1b2e}
 html body .live-i figcaption{margin-top:16px}
-html body .live-i h3{font-size:20px;margin:0 0 6px}
+html body .live-i h3{font-family:var(--display);font-weight:800;font-size:20px;margin:0 0 6px}
 html body .live-i p{margin:0;font-size:15px;line-height:1.65;color:var(--body);max-width:560px}
 @media(max-width:760px){html body .live{grid-template-columns:1fr;gap:40px}html body .live-i:last-child video{max-width:360px}}
 
@@ -2358,6 +2358,14 @@ html body #home{min-height:0;display:block;margin-bottom:56px;background:linear-
 html body #home::before{background:linear-gradient(180deg,rgba(10,9,8,.7) 0,rgba(10,9,8,0) 96px)}
 html body #home .hero-inner{padding:calc(64vw + 16px) 24px 48px}
 }
+
+/* Page change: old page fades out while the new one fades up into place */
+@keyframes vt-out{to{opacity:0}}
+@keyframes vt-in{from{opacity:0;transform:translateY(12px)}}
+::view-transition-old(root){animation:220ms cubic-bezier(.16,1,.3,1) both vt-out}
+::view-transition-new(root){animation:420ms cubic-bezier(.16,1,.3,1) 60ms both vt-in}
+html body nav{view-transition-name:site-nav}
+::view-transition-old(site-nav),::view-transition-new(site-nav){animation-duration:300ms}
 </style>
 
     <div class="proj-stats" style="margin-bottom:60px;">
@@ -2530,8 +2538,8 @@ html body #home .hero-inner{padding:calc(64vw + 16px) 24px 48px}
 
 
     <section class="bs"><div class="bs-h"><h2>Now live</h2><p>Two member tools I designed and built, both launched during Member December.</p></div><div class="live">
-      <figure class="live-i"><video class="loopv" autoplay muted loop playsinline preload="metadata" poster="apmp-member-dashboard-poster.jpg" style="aspect-ratio:16/9" aria-label="Member Dashboard launch film"><source src="apmp-member-dashboard.mp4" type="video/mp4"></video><figcaption><h3>Member Dashboard</h3><p>A personalized home for every member, with live membership details, quick links and upcoming events in a layout they can customize and save. I also made the launch film.</p></figcaption></figure>
-      <figure class="live-i"><video class="loopv" autoplay muted loop playsinline preload="metadata" poster="apmp-toolkit-poster.jpg" style="aspect-ratio:4/5" aria-label="Bid, Proposal and Capture Toolkit launch post"><source src="apmp-toolkit.mp4" type="video/mp4"></video><figcaption><h3>Bid, Proposal &amp; Capture Toolkit</h3><p>A members-only library of interactive templates from APMP&rsquo;s Body of Knowledge, ready to search, filter and download. I also made the social launch.</p></figcaption></figure>
+      <figure class="live-i"><video class="loopv" muted loop playsinline preload="none" data-lazyplay poster="apmp-member-dashboard-poster.jpg" style="aspect-ratio:16/9" aria-label="Member Dashboard launch film"><source src="apmp-member-dashboard.mp4" type="video/mp4"></video><figcaption><h3>Member Dashboard</h3><p>A personalized home for every member, with live membership details, quick links and upcoming events in a layout they can customize and save. I also made the launch film.</p></figcaption></figure>
+      <figure class="live-i"><video class="loopv" muted loop playsinline preload="none" data-lazyplay poster="apmp-toolkit-poster.jpg" style="aspect-ratio:4/5" aria-label="Bid, Proposal and Capture Toolkit launch post"><source src="apmp-toolkit.mp4" type="video/mp4"></video><figcaption><h3>Bid, Proposal &amp; Capture Toolkit</h3><p>A members-only library of interactive templates from APMP&rsquo;s Body of Knowledge, ready to search, filter and download. I also made the social launch.</p></figcaption></figure>
     </div></section>
 
     <section class="bs"><div class="bs-h"><h2>Bringing the team with me</h2><p>The most useful thing I did with AI wasn&rsquo;t for my own work. I helped the whole marketing team use it well too.</p></div><div class="dir2 dir3"><div class="dir2-c"><h3>I made the case for a team plan.</h3><p>I showed our CEO what AI could do for the whole marketing team, not just design, and made the case for a shared team subscription. She approved the investment.</p></div><div class="dir2-c"><h3>We work from one shared workspace.</h3><p>I set the team up in one Claude workspace with our brand package and reusable skills built in, so everyone starts from APMP&rsquo;s standards.</p></div><div class="dir2-c in"><h3>The whole team, elevated.</h3><p>My marketing colleagues now use it for strategy, campaign planning, email campaigns, schedules and release dates.</p></div></div></section>
@@ -2599,6 +2607,8 @@ html body #home .hero-inner{padding:calc(64vw + 16px) 24px 48px}
   const pt = document.getElementById('page-transition');
 
   function transitionTo(fn) {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { fn(); return; }
+    if (document.startViewTransition) { document.startViewTransition(fn); return; } // crossfade old page into new
     pt.classList.add('in');
     setTimeout(() => { fn(); pt.classList.remove('in'); }, 200);
   }
@@ -2988,12 +2998,15 @@ html body #home .hero-inner{padding:calc(64vw + 16px) 24px 48px}
     placeholder.style.display = 'none';
     dotsEl.style.display = 'flex';
     aboutImages.forEach((src, i) => {
-      if (abSlides[i]) abSlides[i].style.backgroundImage = `url('${src}')`;
+      if (abSlides[i]) abSlides[i].dataset.bg = src;
       const dot = document.createElement('div');
       dot.style.cssText = `width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,${i===0?'0.9':'0.3'});transition:background .3s;cursor:pointer;`;
       dot.addEventListener('click', () => goToAbSlide(i));
       dotsEl.appendChild(dot);
     });
+    // photos load only when About comes near the screen
+    const abShow = () => abSlides.forEach(el => { if (el.dataset.bg) { el.style.backgroundImage = `url('${el.dataset.bg}')`; delete el.dataset.bg; } });
+    if ('IntersectionObserver' in window) { const abIo = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { abShow(); abIo.disconnect(); } }, { rootMargin: '400px 0px' }); abIo.observe(document.getElementById('about-slideshow')); } else abShow();
     let abIdx = 0;
     function goToAbSlide(n) {
       abSlides[abIdx].style.opacity = '0';
@@ -3226,6 +3239,13 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 (function(){var pg=document.getElementById('page-home'),burger=document.getElementById('burger'),hero=document.getElementById('home'),nav=document.querySelector('nav');if(!pg||!hero||!nav)return;
 function u(){document.body.classList.toggle('nav-clear',pg.classList.contains('active')&&hero.getBoundingClientRect().bottom>nav.offsetHeight&&!(burger&&burger.classList.contains('open')))}
 addEventListener('scroll',u,{passive:true});addEventListener('resize',u);var mo=new MutationObserver(u);mo.observe(pg,{attributes:true,attributeFilter:['class']});if(burger)mo.observe(burger,{attributes:true,attributeFilter:['class']});u()})();
+</script>
+<script>
+// Looping videos download and play only when they come near the screen (hidden pages never load them)
+(function(){var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,vs=document.querySelectorAll('video[data-lazyplay]');if(rm)return;
+if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.preload='auto';v.play().catch(function(){})});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(function(){})}else v.pause()})},{rootMargin:'200px 0px'});
+vs.forEach(function(v){io.observe(v)})})();
 </script>
 </body>
 </html>
