@@ -1012,7 +1012,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       </div>
       <div class="reveal" style="transition-delay:.15s">
         <!-- About slideshow -->
-        <div id="about-slideshow" style="position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;background:var(--surface);border:1px solid var(--border);margin-bottom:2px;">
+        <div id="about-slideshow" style="position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);margin-bottom:2px;">
           <div class="ab-slide" style="position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease-in-out;"></div>
           <div class="ab-slide" style="position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease-in-out;"></div>
           <div class="ab-slide" style="position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease-in-out;"></div>
@@ -2295,7 +2295,7 @@ html body a.tl,html body #contactForm label{font-weight:500}
 
 /* Full-bleed Nashville hero */
 html body #home{position:relative;isolation:isolate;background:#0d0b0a url(bpc-nashville-stage.webp) 60% 40%/cover no-repeat;margin-bottom:96px}
-html body #home::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(10,9,8,.94) 0%,rgba(10,9,8,.86) 42%,rgba(10,9,8,.35) 64%,rgba(10,9,8,.1) 100%),linear-gradient(0deg,rgba(10,9,8,.6) 0%,rgba(10,9,8,0) 45%)}
+html body #home::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(10,9,8,.92) 0,rgba(10,9,8,.6) 96px,rgba(10,9,8,0) 220px),linear-gradient(90deg,rgba(10,9,8,.94) 0%,rgba(10,9,8,.86) 42%,rgba(10,9,8,.35) 64%,rgba(10,9,8,.1) 100%),linear-gradient(0deg,rgba(10,9,8,.6) 0%,rgba(10,9,8,0) 45%)}
 html body #home .hero-inner{z-index:1}
 html body #home .hero-sig #sigPath{stroke:#fff}
 html body #home .hero-sig g path{fill:#fff}
@@ -2333,6 +2333,16 @@ html body .live-i figcaption{margin-top:16px}
 html body .live-i h3{font-size:20px;margin:0 0 6px}
 html body .live-i p{margin:0;font-size:15px;line-height:1.65;color:var(--body);max-width:560px}
 @media(max-width:760px){html body .live{grid-template-columns:1fr;gap:40px}html body .live-i:last-child video{max-width:360px}}
+
+/* Nav: clear over the home hero at the top, solid once you scroll */
+html body nav{transition:background-color 300ms ease,border-color 300ms ease}
+html body nav .nav-links button:not(.cta),html body nav .nav-sig path,html body nav .hamburger,html body nav .hamburger span{transition:color 300ms ease,stroke 300ms ease,fill 300ms ease,background-color 300ms ease,border-color 300ms ease}
+html body.nav-clear nav{background:transparent;border-bottom-color:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+html body.nav-clear nav .nav-links button:not(.cta){color:#fff}
+html body.nav-clear nav .nav-sig path{stroke:#fff}
+html body.nav-clear nav .nav-sig path.f{fill:#fff}
+html body.nav-clear nav .hamburger{background:transparent;border-color:rgba(255,255,255,.6)}
+html body.nav-clear nav .hamburger span{background:#fff}
 </style>
 
     <div class="proj-stats" style="margin-bottom:60px;">
@@ -3195,6 +3205,12 @@ document.querySelectorAll('img:not(#lightbox-img), video').forEach(function(m){
 <script>
 (function(){var els=document.querySelectorAll('.bpc-f.wipe');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.4});els.forEach(function(e){io.observe(e)})})();
+</script>
+<script>
+// Nav is clear on the home page while the hero photo is still behind it, menu closed
+(function(){var pg=document.getElementById('page-home'),burger=document.getElementById('burger'),hero=document.getElementById('home'),nav=document.querySelector('nav');if(!pg||!hero||!nav)return;
+function u(){document.body.classList.toggle('nav-clear',pg.classList.contains('active')&&hero.getBoundingClientRect().bottom>nav.offsetHeight&&!(burger&&burger.classList.contains('open')))}
+addEventListener('scroll',u,{passive:true});addEventListener('resize',u);var mo=new MutationObserver(u);mo.observe(pg,{attributes:true,attributeFilter:['class']});if(burger)mo.observe(burger,{attributes:true,attributeFilter:['class']});u()})();
 </script>
 </body>
 </html>
