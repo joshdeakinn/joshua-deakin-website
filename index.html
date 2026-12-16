@@ -902,7 +902,8 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
 <div id="page-home" class="page active">
   <div id="home">
     <div class="hero-inner">
-      <svg class="hero-sig" viewBox="0 0 1080 588" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <div class="hero-tag">Senior Creative Designer in Glasgow, creating since 2013</div>
+      <h1 class="hero-title"><span>Joshua</span><span>Deakin</span><svg class="hero-sig" viewBox="0 0 1080 588" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
         <clipPath id="dClip">
           <rect id="dReveal" x="690" y="215" width="0" height="170"/>
@@ -912,9 +913,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       <g clip-path="url(#dClip)">
         <path fill="#F7F7F7" d="M719.8,304.17c11.94-4.28,24.14-2.58,37.69-1.69c12.12,0.8,25.04,0.54,36.51-3.89c12.83-4.96,22.66-13.95,28.69-26.36c2.71-5.59,4.86-11.44,7.11-17.22c0.54-1.38,1.07-2.78,1.64-4.14c-1.04,2.46,0.86-1.77,0.88-1.82c1.29-2.65,2.75-5.16,4.41-7.59c-9.14-1.19-18.28-2.39-27.42-3.58c5.14,14.36,8.84,29.13,11.08,44.22c0.9,6.05,8.52,11.43,14.46,11.01c20.03-1.41,39.93-4.6,59.34-9.76c7.83-2.08,12.61-10.69,10.48-18.45c-2.17-7.9-10.6-12.56-18.45-10.48c-17.13,4.55-33.93,7.45-51.37,8.68c4.82,3.67,9.64,7.34,14.46,11.01c-2.24-15.09-5.94-29.85-11.08-44.22c-4.46-12.47-19.93-14.52-27.42-3.58c-3.53,5.15-5.96,10.82-8.32,16.57c-0.94,2.29-1.82,4.61-2.71,6.92c-0.44,1.15-0.89,2.31-1.34,3.46c-0.31,0.78-1.31,3.09-0.46,1.18c-1.08,2.43-2.24,4.82-3.61,7.1c-0.61,1.02-1.24,2.04-1.95,3c1.58-2.16-1.21,1.23-1.34,1.37c-0.25,0.25-2.99,2.6-1.84,1.74c1.14-0.86-1.87,1.14-2.17,1.3c-0.13,0.07-4.19,1.95-1.76,0.99c-1.15,0.46-2.35,0.82-3.54,1.16c-1.21,0.34-2.42,0.64-3.65,0.9c-0.34,0.07-4.1,0.66-2.51,0.47c1.6-0.2-2.25,0.17-2.59,0.19c-1.54,0.1-3.08,0.16-4.63,0.18c-5.72,0.09-11.42-0.39-17.11-0.8c-13.22-0.96-26.82-1.33-39.49,3.21c-7.62,2.73-12.74,10.22-10.48,18.45C703.37,301.06,712.13,306.91,719.8,304.17L719.8,304.17z"/>
       </g>
-      </svg>
-      <div class="hero-tag">Senior Creative Designer in Glasgow, creating since 2013</div>
-      <h1 class="hero-title"><span>Joshua</span><span>Deakin</span></h1>
+      </svg></h1>
       <div class="hero-row">
         <p class="hero-sub">Award-winning designer who makes complicated things land in seconds, across brand, campaigns, motion, video and the web.</p>
         <div class="hero-cta"><button class="btn solid" onclick="goSection('apmp-s')">See the work &darr;</button><button class="btn" onclick="goSection('contact')">Get in touch</button></div>
@@ -2240,7 +2239,7 @@ html body :is(.er,.nm,.proc-call-quote,.proj-stat-n,.sn){font-family:var(--displ
 html body :is(h1,h2,h3,.sh,.ptitle,.pnt,.pct){font-weight:800}
 /* Opening page: signature replaces the name in the nav */
 body:has(#page-home.active) .nav-sig{display:block;height:34px}
-body:has(#page-home.active) #navLogoText{display:none}
+body:has(#page-home.active).nav-clear #navLogoText{display:none}
 @media(max-width:760px){html body #navLogoText{display:none}html body .nav-sig{display:block;height:32px}}
 /* About links and footer in normal type */
 html body a.tl{display:inline-flex;align-items:center;gap:10px;font-family:"Poppins",sans-serif;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;transition:color 180ms ease-out}
@@ -2300,8 +2299,6 @@ html body #home .hero-inner{z-index:1}
 html body #home .hero-sig #sigPath{stroke:#fff}
 html body #home .hero-sig g path{fill:#fff}
 html body #home .hero-sig{opacity:.92}
-@media(min-width:761px){html body #home .hero-sig{top:330px;right:2%;width:64%}}
-@media(max-width:760px){html body #home .hero-sig{top:292px;right:-8%;width:74%}html body #home .hero-title{margin-bottom:56px}}
 html body nav{background:var(--bg)}
 html body #home .hero-title{color:#fff}
 html body #home .hero-tag,html body #home .hero-jump span{color:rgba(255,255,255,.72)}
@@ -2343,6 +2340,16 @@ html body.nav-clear nav .nav-sig path{stroke:#fff}
 html body.nav-clear nav .nav-sig path.f{fill:#fff}
 html body.nav-clear nav .hamburger{background:transparent;border-color:rgba(255,255,255,.6)}
 html body.nav-clear nav .hamburger span{background:#fff}
+
+/* Hero fills the screen; content aligns with the nav edge and scales with it */
+html body #home{min-height:100svh;display:flex;align-items:center;padding:0}
+html body #home .hero-inner{max-width:none;width:100%;margin:0;padding:120px max(40px,calc((100vw - 1020px)/2)) 72px}
+html body #home .hero-title{font-size:clamp(64px,12vw,230px);width:fit-content;position:relative}
+html body #home .hero-title>span{position:relative;z-index:1}
+html body #home .hero-sig{position:absolute;z-index:0;left:50%;top:26%;right:auto;width:95%;pointer-events:none}
+@media(min-width:761px){html body #home .hero-title{margin-bottom:28px}}
+html body #home .hero-sub{max-width:560px;font-size:clamp(17px,1.2vw,20px)}
+@media(max-width:760px){html body #home .hero-inner{padding:112px 24px 48px}html body #home .hero-title{margin-bottom:48px}html body #home .hero-sig{left:36%;top:56%;width:88%}}
 </style>
 
     <div class="proj-stats" style="margin-bottom:60px;">
