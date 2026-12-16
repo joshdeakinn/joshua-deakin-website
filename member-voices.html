@@ -1,0 +1,2756 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>APMP Member Voices</title>
+        <style>
+            *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            }
+            :root {
+            --navy: #07111f;
+            --accent: #3d9bd1;
+            --gold: #f5c518;
+            --teal: #2cc4b0;
+            --sky: #6ec6e8;
+            --muted: #7a9ab6;
+            --border: rgba(61, 155, 209, 0.18);
+            --white: #ffffff;
+            --card-bg: rgba(245, 250, 255, 0.98);
+            --card-text: #23364b;
+            --card-line: rgba(61, 155, 209, 0.12);
+            --slate: #9cb0c6;
+            --slate-soft: rgba(156, 176, 198, 0.74);
+            --region-europe: #fdc60000;
+            --region-north-america: #fdc60000;
+            --region-latin-america: #fdc60000;
+            --region-asia-pacific: #fdc60000;
+            --region-middle-east: #fdc60000;
+            --region-africa: #fdc500;
+            --region-south-asia: #fdc500;
+            --region-oceania: #fdc500;
+            --region-canada: #fdc500;
+            --region-caribbean: #fdc500;
+            --card-region-europe: #18f548;
+            --card-region-north-america: #184ff5;
+            --card-region-latin-america: #f55a18;
+            --card-region-asia-pacific: #f518b6;
+            --card-region-middle-east: #18cdf5;
+            --card-region-africa: #f5c518;
+            --card-region-south-asia: #f5c518;
+            --card-region-oceania: #f5c518;
+            --card-region-canada: #f5c518;
+            --card-region-caribbean: #f5c518;
+            }
+            body {
+            background: #eef2f7;
+            margin: 0;
+            padding: 0;
+            }
+            .layout,
+            .layout *,
+            .layout *::before,
+            .layout *::after {
+            font-family: inherit;
+            }
+            .layout button,
+            .layout input,
+            .layout select,
+            .layout textarea {
+            font: inherit;
+            }
+            body {
+            background: #eef2f7;
+            margin: 0;
+            padding: 0;            }
+            .widget,
+            .widget *,
+            .widget *::before,
+            .widget *::after {
+            font-family: inherit;
+            }
+            button,
+            input,
+            select,
+            textarea {
+            font: inherit;
+            }
+            .intro {
+            max-width: 860px;
+            margin: 0 auto 40px;
+            text-align: center;
+            }
+            .pill-dot,
+            .wf-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--teal);
+            animation: blink 2.2s ease-in-out infinite;
+            flex-shrink: 0;
+            }
+            .intro h1 {
+            margin-bottom: 18px;
+            }
+            .intro h1 em {
+            font-style: normal;
+            color: var(--accent);
+            font-weight: 700;
+            }
+            .intro p {
+            margin: 0 auto;
+            }
+            .widget {
+            position: relative;
+            width: min(1180px, calc(100vw - 40px));
+            max-width: min(1180px, calc(100vw - 40px));
+            min-width: 320px;
+            margin: 0;
+            background: var(--navy);
+            border-radius: 24px;
+            overflow: visible;
+            box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 0 0 1px rgba(255, 255, 255, 0.04);
+            }
+            .wh {
+            display: none;
+            }
+            .stage {
+            position: relative;
+            height: 590px;
+            min-height: 540px;
+            overflow: hidden;
+            border-radius: 24px;
+            cursor: grab;
+            padding-bottom: 74px;
+            }
+            .stage.dragging {
+            cursor: grabbing;
+            }
+            #gc {
+            position: absolute;
+            inset: 0;
+            display: block;
+            width: 100%;
+            height: 100%;
+            touch-action: none;
+            }
+            .rtog {
+            position: absolute;
+            top: 14px;
+            right: 18px;
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            padding: 7px 13px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(156, 176, 198, 0.16);
+            border-radius: 10px;
+            color: var(--slate);
+            font-size: 0.74rem;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            transition: background 0.18s, border-color 0.18s;
+            user-select: none;
+            }
+            .rtog:hover {
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(156, 176, 198, 0.28);
+            color: rgba(232, 240, 248, 0.92);
+            }
+            .rtog .chev {
+            transition: transform 0.28s ease;
+            }
+            .rtog.open .chev {
+            transform: rotate(180deg);
+            }
+            .rpanel {
+            position: absolute;
+            top: 48px;
+            right: 18px;
+            z-index: 40;
+            background: rgba(7, 17, 36, 0.97);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 12px 0 8px;
+            min-width: 210px;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 22px 64px rgba(0, 0, 0, 0.65);
+            transform: translateY(8px) scale(0.97);
+            opacity: 0;
+            pointer-events: none;
+            transition: transform 0.2s ease, opacity 0.18s ease;
+            }
+            .rpanel.vis {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+            pointer-events: all;
+            }
+            .rpanel-hd {
+            padding: 0 16px 10px;
+            font-size: 0.64rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--muted);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            }
+            .ri {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 9px 16px;
+            cursor: pointer;
+            color: rgba(255, 255, 255, 0.82);
+            font-size: 0.81rem;
+            transition: background 0.13s;
+            }
+            .ri:hover {
+            background: rgba(255, 255, 255, 0.05);
+            }
+            .ri-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--gold);
+            flex-shrink: 0;
+            }
+            .ri-cnt {
+            margin-left: auto;
+            font-size: 0.69rem;
+            color: var(--slate);
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 10px;
+            padding: 2px 8px;
+            }
+            .tcard {
+            position: absolute;
+            z-index: 50;
+            width: 300px;
+            background: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: 0 1px 0 rgba(255, 255, 255, 0.92) inset, 0 24px 70px rgba(4, 14, 29, 0.34), 0 0 0 1px rgba(61, 155, 209, 0.12);
+            opacity: 0;
+            transform: scale(0.88) translateY(10px);
+            transition: opacity 0.25s ease, transform 0.32s cubic-bezier(0.34, 1.4, 0.64, 1);
+            pointer-events: none;
+            }
+            .tcard.on {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+            pointer-events: all;
+            }
+            .tc-handle-area {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+            padding: 10px 0 4px;
+            cursor: pointer;
+            flex-shrink: 0;
+            user-select: none;
+            }
+            .tc-handle {
+            width: 36px;
+            height: 4px;
+            border-radius: 999px;
+            background: rgba(0, 0, 0, 0.15);
+            flex-shrink: 0;
+            }
+            .tc-expand-chev {
+            color: rgba(0, 0, 0, 0.25);
+            transition: transform 0.28s ease;
+            }
+            .tcard.expanded .tc-expand-chev {
+            transform: rotate(180deg);
+            }
+            .tc-hd {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 14px 18px 12px;
+            border-bottom: 1px solid var(--card-line);
+            }
+            .tc-meta {
+            flex: 1;
+            min-width: 0;
+            }
+            .tc-name {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #12253d;
+            line-height: 1.2;
+            letter-spacing: -0.01em;
+            }
+            .tc-chapter {
+            display: inline-block;
+            font-size: 0.65rem;
+            font-weight: 700;
+            color: #8a6200;
+            background: rgba(245, 197, 24, 0.13);
+            border: 1px solid rgba(245, 197, 24, 0.28);
+            border-radius: 4px;
+            padding: 2px 7px;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+            margin-top: 6px;
+            }
+            .tc-location {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.72rem;
+            color: #68829b;
+            margin-top: 7px;
+            }
+            .tc-x {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(7, 17, 31, 0.06);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-left: 10px;
+            transition: background 0.14s;
+            }
+            .tc-x:hover {
+            background: rgba(7, 17, 31, 0.15);
+            }
+            .tc-body {
+            padding: 14px 18px 20px;
+            }
+            .tc-rule {
+            width: 36px;
+            height: 3px;
+            border-radius: 999px;
+            background: var(--region-color, var(--accent));
+            margin-bottom: 12px;
+            }
+            .tc-topic {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #0c1d35;
+            margin-bottom: 8px;
+            opacity: 0.85;
+            }
+            .tc-text {
+            font-size: 0.9rem;
+            color: var(--card-text);
+            line-height: 1.72;
+            font-style: normal;
+            font-weight: 400;
+            letter-spacing: -0.005em;
+            max-height: 200px;
+            overflow-y: auto;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(61, 155, 209, 0.3) transparent;
+            white-space: pre-wrap;
+            }
+            .hint {
+            position: absolute;
+            bottom: 24px;
+            left: calc(220px + (100% - 220px) / 2);
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: rgba(220, 238, 255, 0.95);
+            letter-spacing: 0.01em;
+            background: rgba(8, 20, 42, 0.88);
+            border: 1px solid rgba(110, 198, 232, 0.5);
+            border-radius: 999px;
+            padding: 12px 22px;
+            box-shadow: 0 0 0 1px rgba(110, 198, 232, 0.12), 0 8px 32px rgba(0, 0, 0, 0.48), 0 0 40px rgba(61, 155, 209, 0.12);
+            backdrop-filter: blur(16px);
+            pointer-events: none;
+            white-space: nowrap;
+            z-index: 5;
+            transition: opacity 0.4s;
+            }
+            .hint.hidden {
+            opacity: 0;
+            }
+            .wfoot {
+            position: absolute;
+            left: 22px;
+            right: 196px;
+            bottom: 20px;
+            z-index: 25;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 0;
+            padding: 0;
+            }
+            .wfoot-right {
+            gap: 6px;
+            padding: 0;
+            border: none;
+            border-radius: 0;
+            background: transparent;
+            box-shadow: none;
+            display: flex;
+            align-items: center;
+            }
+            .wf-txt {
+            font-size: 0.69rem;
+            color: var(--muted);
+            letter-spacing: 0.05em;
+            }
+            .footer-stats {
+            display: flex;
+            align-items: center;
+            margin-right: 0;
+            gap: 8px;
+            }
+            .footer-stats .stat {
+            padding: 5px 8px 4px;
+            border-left: none;
+            }
+            .footer-stats .stat:first-child {
+            border-left: none;
+            }
+            .footer-stats .stat .n {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--white);
+            line-height: 1;
+            }
+            .footer-stats .stat .l {
+            display: block;
+            font-size: 0.72rem;
+            color: var(--slate-soft);
+            text-transform: uppercase;
+            letter-spacing: 0.11em;
+            margin-top: 3px;
+            }
+            .footer-regions {
+            position: static;
+            top: auto;
+            right: auto;
+            z-index: auto;
+            margin-left: 12px;
+            padding: 8px 11px;
+            min-height: 34px;
+            font-size: 0.82rem;
+            letter-spacing: 0.04em;
+            }
+            @keyframes blink {
+            0%, 100% { opacity: 0.35; }
+            50% { opacity: 1; }
+            }
+            @media (min-width: 900px) {
+            .rtog {
+            display: none;
+            }
+            .rpanel {
+            left: 0;
+            top: 0;
+            right: auto;
+            bottom: 0;
+            width: 220px;
+            min-width: 0;
+            border-radius: 24px 0 0 24px;
+            background: rgba(7, 17, 36, 0.72);
+            border: none;
+            border-right: 1px solid rgba(61, 155, 209, 0.12);
+            box-shadow: none;
+            backdrop-filter: blur(16px);
+            padding: 20px 0 16px;
+            opacity: 1;
+            pointer-events: all;
+            transform: none;
+            transition: transform 0.38s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            }
+            .rpanel.collapsed {
+            transform: translateX(-220px);
+            }
+            .rpanel-hd {
+            padding: 0 16px 12px;
+            }
+            .rpanel-tab {
+            display: flex;
+            position: absolute;
+            left: 220px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 45;
+            width: 18px;
+            height: 52px;
+            background: rgba(7, 17, 36, 0.72);
+            border: 1px solid rgba(61, 155, 209, 0.12);
+            border-left: none;
+            border-radius: 0 8px 8px 0;
+            backdrop-filter: blur(16px);
+            cursor: pointer;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            transition: left 0.38s cubic-bezier(0.4, 0, 0.2, 1), background 0.15s;
+            }
+            .rpanel-tab:hover {
+            background: rgba(61, 155, 209, 0.12);
+            }
+            .rpanel-tab svg {
+            transition: transform 0.38s cubic-bezier(0.4, 0, 0.2, 1);
+            }
+            .rpanel-tab.collapsed {
+            left: 0;
+            }
+            .rpanel-tab.collapsed svg {
+            transform: rotate(180deg);
+            }
+            .wfoot {
+            display: none;
+            }
+            .rpanel-scroll {
+            flex: 1;
+            overflow-y: auto;
+            scrollbar-width: none;
+            }
+            .rpanel-scroll::-webkit-scrollbar {
+            display: none;
+            }
+            .rpanel-stats {
+            display: flex;
+            gap: 20px;
+            padding: 14px 16px;
+            flex-shrink: 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            }
+            .rpanel-stat {
+            display: flex;
+            flex-direction: column;
+            }
+            .rpanel-stat-n {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--white);
+            line-height: 1;
+            }
+            .rpanel-stat-l {
+            font-size: 0.72rem;
+            color: var(--slate-soft);
+            text-transform: uppercase;
+            letter-spacing: 0.11em;
+            margin-top: 3px;
+            }
+            .hint {
+            left: calc(220px + (100% - 220px) / 2);
+            }
+            }
+            @media (min-width: 900px) {
+            body {
+            margin: 0;
+            padding: 0;            }
+            .layout {
+            display: flex;
+            align-items: center;
+            gap: 48px;
+            max-width: 1300px;
+            margin: 0 auto;
+            }
+            .intro {
+            flex: 0 0 360px;
+            max-width: 360px;
+            margin: 0;
+            text-align: left;
+            }
+            .intro p {
+            margin: 0;
+            }
+            .widget {
+            flex: 1;
+            min-width: 0;
+            margin: 0;
+            width: auto;
+            max-width: none;
+            overflow: hidden;
+            }
+            }
+            .stage::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 110px;
+            background: linear-gradient(to top, rgba(7, 17, 31, 0.5) 0%, transparent 100%);
+            pointer-events: none;
+            z-index: 10;
+            }
+            .stage::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--navy);
+            z-index: 30;
+            border-radius: 24px;
+            transition: opacity 0.6s ease;
+            pointer-events: none;
+            }
+            .stage.loaded::before {
+            opacity: 0;
+            pointer-events: none;
+            }
+            .tc-cert {
+            display: inline-block;
+            font-size: 0.62rem;
+            font-weight: 600;
+            border-radius: 4px;
+            padding: 2px 7px;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            margin-top: 5px;
+            background: var(--cert-bg, rgba(61, 155, 209, 0.12));
+            color: var(--cert-color, var(--accent));
+            border: 1px solid var(--cert-border, rgba(61, 155, 209, 0.28));
+            }
+            .tc-cert--micro {
+            background: rgba(156, 100, 232, 0.1);
+            color: #c49ae8;
+            border-color: rgba(156, 100, 232, 0.28);
+            }
+            .mob-cert-card--empty {
+            opacity: 0.28;
+            pointer-events: none;
+            cursor: default;
+            }
+            .rpanel-reset-btn {
+            display: block;
+            width: calc(100% - 24px);
+            margin: 10px 12px 4px;
+            padding: 7px 12px;
+            background: rgba(61, 155, 209, 0.1);
+            border: 1px solid rgba(61, 155, 209, 0.28);
+            border-radius: 8px;
+            color: var(--sky);
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            cursor: pointer;
+            text-align: center;
+            transition: background 0.14s;
+            }
+            .rpanel-reset-btn:hover:not(:disabled) {
+            background: rgba(61, 155, 209, 0.18);
+            }
+            .rpanel-reset-btn--dim {
+            color: rgba(156, 176, 198, 0.35);
+            border-color: rgba(156, 176, 198, 0.08);
+            background: transparent;
+            cursor: default;
+            }
+            .rpanel-section-hd {
+            padding: 14px 16px 6px;
+            font-size: 0.63rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--slate);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+            }
+            .rpanel-section-hd::after {
+            content: '▾';
+            font-size: 0.8rem;
+            transition: transform 0.2s;
+            margin-right: 2px;
+            }
+            .rpanel-section-hd.collapsed::after {
+            transform: rotate(-90deg);
+            }
+            .rpanel-section-hd.collapsed + div {
+            display: none;
+            }
+            .rpanel-section-hd + .rpanel-section-hd,
+            .ri ~ .rpanel-section-hd {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            margin-top: 6px;
+            padding-top: 16px;
+            }
+            .ri.active {
+            background: rgba(61, 155, 209, 0.12);
+            color: var(--sky);
+            }
+            .ri.active .ri-cnt {
+            color: var(--sky);
+            }
+            .cert-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            padding: 4px 16px 10px;
+            }
+            .cert-tag {
+            font-size: 0.71rem;
+            font-weight: 500;
+            padding: 4px 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: rgba(255, 255, 255, 0.7);
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.04);
+            transition: background 0.13s, border-color 0.13s;
+            }
+            .cert-tag:hover {
+            background: rgba(255, 255, 255, 0.09);
+            border-color: rgba(255, 255, 255, 0.22);
+            }
+            .cert-tag.active {
+            background: rgba(61, 155, 209, 0.18);
+            border-color: var(--accent);
+            color: var(--sky);
+            }
+            .mob-region-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            padding: 8px 12px 4px;
+            }
+            .mob-region-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1.5px solid rgba(255, 255, 255, 0.07);
+            border-radius: 14px;
+            padding: 13px 12px 11px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+            transition: background 0.14s, border-color 0.14s;
+            }
+            .mob-region-all {
+            grid-column: 1 / -1;
+            flex-direction: row;
+            align-items: center;
+            padding: 11px 14px;
+            }
+            .mob-region-all .mob-region-count {
+            margin-left: auto;
+            }
+            .mob-region-card.active {
+            background: rgba(61, 155, 209, 0.14);
+            border-color: var(--sky);
+            }
+            .mob-region-dot {
+            display: none;
+            }
+            .mob-region-name {
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.78);
+            line-height: 1.25;
+            }
+            .mob-region-count {
+            font-size: 0.64rem;
+            color: rgba(255, 255, 255, 0.36);
+            }
+            .mob-region-card.active .mob-region-name {
+            color: rgba(255, 255, 255, 0.97);
+            }
+            .mob-region-card.active .mob-region-count {
+            color: rgba(255, 255, 255, 0.55);
+            }
+            .mob-cert-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            padding: 8px 12px 16px;
+            }
+            .mob-cert-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1.5px solid rgba(255, 255, 255, 0.07);
+            border-radius: 14px;
+            padding: 13px 12px 11px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            text-align: left;
+            -webkit-tap-highlight-color: transparent;
+            transition: background 0.14s, border-color 0.14s;
+            }
+            .mob-cert-abbr {
+            font-size: 0.64rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            color: rgba(255, 255, 255, 0.36);
+            text-transform: uppercase;
+            }
+            .mob-cert-name {
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.78);
+            line-height: 1.25;
+            white-space: pre-line;
+            }
+            .mob-cert-card.active {
+            background: rgba(61, 155, 209, 0.14);
+            border-color: var(--sky);
+            }
+            .mob-cert-card.active .mob-cert-abbr {
+            color: var(--sky);
+            }
+            .mob-cert-card.active .mob-cert-name {
+            color: rgba(255, 255, 255, 0.95);
+            }
+            @media (min-width: 761px) {
+            .rpanel-mob-bar {
+            display: none;
+            }
+            }
+            @media (max-width: 760px) {
+            .rpanel-stats {
+            display: none;
+            }
+            body {
+            margin: 0;
+            padding: 0;            }
+            .intro h1 {
+            font-size: clamp(1.5rem, 6vw, 2rem);
+            }
+            .intro p {
+            font-size: 0.9rem;
+            }
+            .widget {
+            overflow: hidden;
+            }
+            .stage {
+            height: 420px;
+            min-height: 360px;
+            padding-bottom: 64px;
+            }
+            .tcard {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            width: 100% !important;
+            max-height: 72%;
+            border-radius: 20px 20px 0 0;
+            transform: translateY(100%);
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 -8px 40px rgba(4, 14, 29, 0.28), 0 0 0 1px rgba(61, 155, 209, 0.1);
+            transition: transform 0.32s cubic-bezier(0.34, 1.2, 0.64, 1), max-height 0.3s ease;
+            }
+            .tcard.on {
+            transform: translateY(0);
+            opacity: 1;
+            }
+            .tcard.expanded {
+            max-height: 96%;
+            }
+            .tc-handle-area {
+            display: flex;
+            }
+            .tcard .tc-hd {
+            padding: 10px 16px 10px;
+            flex-shrink: 0;
+            }
+            .tcard .tc-name {
+            font-size: 0.92rem;
+            }
+            .tcard .tc-location {
+            display: flex;
+            }
+            .tcard .tc-body {
+            flex: 1;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding: 10px 16px 24px;
+            min-height: 0;
+            }
+            .tcard .tc-rule {
+            margin-bottom: 6px;
+            flex-shrink: 0;
+            }
+            .tcard .tc-topic {
+            flex-shrink: 0;
+            }
+            .tcard .tc-text {
+            font-size: 0.85rem;
+            line-height: 1.6;
+            max-height: none;
+            flex: 1;
+            overflow-y: auto;
+            }
+            .wfoot {
+            left: 14px;
+            right: 14px;
+            bottom: 14px;
+            flex-wrap: wrap;
+            gap: 8px;
+            }
+            .wf-txt {
+            display: none;
+            }
+            .rpanel-tab {
+            display: none !important;
+            }
+            .rpanel .rpanel-hd {
+            display: none;
+            }
+            .rtog {
+            display: flex;
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            bottom: auto;
+            left: auto;
+            background: rgba(7, 17, 36, 0.78);
+            border: 1px solid rgba(61, 155, 209, 0.28);
+            backdrop-filter: blur(14px);
+            color: rgba(203, 224, 246, 0.88);
+            border-radius: 999px;
+            padding: 8px 14px;
+            font-size: 0.76rem;
+            z-index: 30;
+            }
+            .rpanel {
+            display: flex !important;
+            flex-direction: column;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            min-width: 0;
+            border-radius: 24px;
+            background: rgba(6, 14, 28, 0.97);
+            border: none;
+            padding: 0;
+            transform: translateY(100%);
+            opacity: 1;
+            pointer-events: none;
+            transition: transform 0.26s cubic-bezier(0.32, 1.0, 0.64, 1);
+            z-index: 65;
+            overflow: hidden;
+            }
+            .rpanel.vis {
+            transform: translateY(0);
+            pointer-events: all;
+            }
+            .rpanel-mob-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 18px 12px;
+            flex-shrink: 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            }
+            .rpanel-mob-title {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: rgba(232, 240, 248, 0.95);
+            letter-spacing: -0.01em;
+            }
+            .rpanel-done-btn {
+            background: rgba(61, 155, 209, 0.18);
+            border: 1px solid rgba(61, 155, 209, 0.35);
+            border-radius: 999px;
+            color: var(--sky);
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 6px 16px;
+            cursor: pointer;
+            letter-spacing: 0.02em;
+            }
+            .rpanel-scroll {
+            flex: 1;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            }
+            .rpanel .rpanel-section-hd {
+            padding: 16px 14px 8px;
+            font-size: 0.66rem;
+            }
+            }
+            @media (max-width: 480px) {
+            .stage {
+            height: 360px;
+            min-height: 320px;
+            padding-bottom: 64px;
+            }
+            }
+            @media (max-width: 1240px) {
+            .stage {
+            padding-bottom: 104px;
+            }
+            .wfoot {
+            left: 20px;
+            right: 176px;
+            bottom: 18px;
+            }
+            .hint {
+            bottom: 64px;
+            max-width: min(420px, calc(100% - 240px));
+            }
+            }
+            @media (max-width: 1040px) {
+            .stage {
+            padding-bottom: 118px;
+            }
+            .wfoot {
+            left: 18px;
+            right: 18px;
+            bottom: 18px;
+            }
+            .hint {
+            left: 50%;
+            right: auto;
+            bottom: 68px;
+            width: max-content;
+            max-width: min(400px, calc(100% - 180px));
+            }
+            }
+            @media (max-width: 860px) {
+            .stage {
+            padding-bottom: 156px;
+            }
+            .wfoot {
+            left: 16px;
+            right: 16px;
+            bottom: 16px;
+            }
+            .wfoot-right {
+            gap: 10px;
+            }
+            .hint {
+            bottom: 112px;
+            max-width: min(420px, calc(100% - 32px));
+            padding: 9px 12px;
+            }
+            }
+            @media (max-width: 720px) {
+            .stage {
+            min-width: 0;
+            padding-bottom: 178px;
+            }
+            .wfoot {
+            left: 16px;
+            right: 16px;
+            bottom: 16px;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: space-between;
+            }
+            .wfoot-right {
+            width: 100%;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: 8px;
+            }
+            .footer-stats {
+            gap: 2px;
+            }
+            .footer-stats .stat {
+            padding-inline: 4px;
+            }
+            .footer-regions {
+            margin-left: 4px;
+            }
+            .hint {
+            bottom: 106px;
+            max-width: calc(100% - 32px);
+            padding: 9px 12px;
+            white-space: normal;
+            text-align: center;
+            }
+            }
+            @media (prefers-reduced-motion: reduce) {
+            .tcard, .rpanel {
+            transition: opacity 0.12s;
+            }
+            .wf-dot, .pill-dot {
+            animation: none;
+            }
+            }
+        
+            html,body{background:transparent!important;font-family:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+            .layout{display:block!important;max-width:none!important}
+            .widget{width:100%!important;max-width:none!important;min-width:0!important}
+        </style>
+        <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="layout">
+        <div class="widget" id="widget">
+        <div class="rpanel" id="rpanel" role="menu"></div>
+        <button type="button" class="rpanel-tab" id="rpaneltab" aria-label="Toggle filter panel">
+        <svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="rgba(156,176,198,0.8)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 1L1 6.5L6 12"></path>
+        </svg>
+        </button>
+        <div class="stage" id="stage">
+        <canvas id="gc"></canvas>
+        <div class="hint" id="hint">
+        <span class="pill-dot"></span>
+        Drag to explore. Pinch to zoom. Click a dot to read.
+        </div>
+        <div class="tcard" id="tcard">
+        <div class="tc-handle-area" id="tchandle">
+        <div class="tc-handle"></div>
+        <svg class="tc-expand-chev" width="12" height="7" viewBox="0 0 12 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1 6l5-5 5 5"></path>
+        </svg>
+        </div>
+        <div class="tc-hd">
+        <div class="tc-meta">
+        <div class="tc-name" id="tname"></div>
+        <div class="tc-chapter" id="tchap"></div>
+        <div class="tc-cert" id="tcert"></div>
+        <div class="tc-cert tc-cert--micro" id="tmicrocert"></div>
+        <div class="tc-location" id="tloc">
+        <svg width="9" height="9" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M8 1a5 5 0 0 1 5 5c0 3.5-5 9-5 9S3 9.5 3 6a5 5 0 0 1 5-5z"></path>
+        <circle cx="8" cy="6" r="1.5" fill="currentColor" stroke="none"></circle>
+        </svg>
+        <span id="tloctext"></span>
+        </div>
+        </div>
+        <button type="button" class="tc-x" id="tcx" aria-label="Close">
+        <svg width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="#0c1d35" stroke-width="2.2" stroke-linecap="round">
+        <path d="M1 1l8 8M9 1l-8 8"></path>
+        </svg>
+        </button>
+        </div>
+        <div class="tc-body">
+        <div class="tc-rule"></div>
+        <div class="tc-topic" id="ttopic"></div>
+        <p class="tc-text" id="ttext">&nbsp;</p>
+        </div>
+        </div>
+        </div>
+        <div class="wfoot">
+        <div class="wfoot-right">
+        <div class="footer-stats">
+        <div class="stat"><span class="n" id="sc">—</span><span class="l">Voices</span></div>
+        <div class="stat"><span class="n" id="rc">—</span><span class="l">Regions</span></div>
+        </div>
+        </div>
+        </div>
+        <button type="button" class="rtog" id="rtog" aria-expanded="false" aria-controls="rpanel">
+        <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="8" cy="8" r="6.5"></circle>
+        <path d="M8 1.5C8 1.5 5.5 4.5 5.5 8s2.5 6.5 2.5 6.5M8 1.5c0 0 2.5 3 2.5 6.5S8 14.5 8 14.5M1.5 8h13"></path>
+        </svg>
+        <span class="rtog-label">Regions</span>
+        <svg class="chev" width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M2 3.5l3 3 3-3"></path>
+        </svg>
+        </button>
+        </div>
+        </div>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+        <script>
+    const T = [
+      { id: 1, name: "Danelle Morrow, CF APMP", ch: "APMP Liberty Chapter", loc: "New York, USA", region: "North America", country: "US", lat: 40.724456362132095, lon: -74.00010194069489, topic: "APMP Leadership Academy", cert: "Foundation", leadershipAcademy: true },
+      { id: 2, name: "John Ritchie, CP APMP", ch: "APMP ANZ Chapter", loc: "New Zealand, NZ", region: "Oceania", country: "NZ", lat: -42.17, lon: 173.12, topic: "APMP Certification", cert: "Practitioner" },
+      { id: 3, name: "David Robson, CP APMP", ch: "APMP UK Chapter", loc: "Essex, UK", region: "Europe", country: "UK", lat: 51.81, lon: 0.51, topic: "APMP Certification", cert: "Practitioner" },
+      { id: 4, name: "Michelle DeFaria, CF APMP", ch: "APMP Western Chapter", loc: "Phoenix, Arizona", region: "North America", country: "US", lat: 34.26, lon: -111.81, topic: "APMP Certification", cert: "Foundation" },
+      { id: 5, name: "Kully Sangha, AI-M CP APMP", ch: "APMP UK", loc: "London, UK", region: "Europe", country: "UK", lat: 51.51, lon: -0.10, topic: "APMP Certification", cert: "Practitioner" },
+      { id: 6, name: "Melissa Kaufman, CF APMP", loc: "North Carolina, USA", region: "North America", country: "US", lat: 35.77, lon: -78.64, topic: "APMP Certification", cert: "Foundation" },
+      { id: 7, name: "Shubham Chopra, CF APMP", ch: "APMP India", loc: "Vadodara, India", region: "Asia Pacific", country: "IN", lat: 22.30, lon: 73.21, topic: "APMP Certification", cert: "Foundation" },
+      { id: 8, name: "Ryan Wagman, CF APMP", ch: "APMP Greater Midwest Chapter", loc: "New Mexico, USA", region: "North America", country: "US", lat: 34.05, lon: -105.75, topic: "APMP Certification", cert: "Foundation" },
+      { id: 9, name: "Raina Green, CF APMP", ch: "N/A", loc: "Richardson, Texas", region: "North America", country: "US", lat: 32.96, lon: -96.72, topic: "APMP Certification", cert: "Foundation" },
+      { id: 10, name: "Tiffany Pecoraro, CF APMP", ch: "APMP Carolinas Chapter", loc: "Richmond, Virginia", region: "North America", country: "US", lat: 37.52, lon: -77.13, topic: "APMP Certification", cert: "Foundation" },
+      { id: 11, name: "Ranjan Deb, CF APMP", ch: "APMP India Chapter", loc: "Mumbai, India", region: "Asia Pacific", country: "IN", lat: 18.96, lon: 72.83, topic: "APMP Certification", cert: "Foundation" },
+      { id: 12, name: "Heather Doyle, CF APMP", ch: "APMP Lone Star Chapter", loc: "Arlington, Texas", region: "North America", country: "US", lat: 32.67, lon: -97.18, topic: "APMP Certification", cert: "Foundation" },
+      { id: 13, name: "Brooke Barton, CF APMP", ch: "APMP Rocky Mountain chapter", loc: "Denver, Colorado", region: "North America", country: "US", lat: 39.74, lon: -104.98, topic: "APMP Certification", cert: "Foundation" },
+      { id: 14, name: "Jennie Arezzi, CP CL AI-M ES-M APMP", ch: "APMP Rocky Mountain chapter", loc: "Atlanta, Georgia", region: "North America", country: "US", lat: 33.93, lon: -84.23, topic: "APMP Certification", cert: "Practitioner" },
+      { id: 114, name: "James Farley, CAP CL BW-M ES-M GR-M PW-M AI-M APMP", ch: "APMP NCA chapter", loc: "Washington, DC", region: "North America", country: "US", lat: 38.87, lon: -77.08, topic: "APMP Certification", microcert: "Artificial Intelligence" },
+      { id: 15, name: "Scott Buel, CPP APMP", ch: "APMP NCA chapter", loc: "Washington, DC", region: "North America", country: "US", lat: 38.91, lon: -77.20, topic: "APMP Certification", cert: "Professional" },
+      { id: 16, name: "Elizabeth Thorpe, CF SRM-M APMP", loc: "Alberta, Canada", region: "North America", country: "CA", lat: 56.30, lon: -114.88, topic: "APMP Certification", microcert: "Strategic Response Management" },
+      { id: 17, name: "Nigel Smith, SRM-M APMP", loc: "Leicester, UK", region: "Europe", country: "UK", lat: 52.64, lon: -1.13, topic: "APMP Certification", microcert: "Strategic Response Management" },
+      { id: 18, name: "Carl Brogan-Wadley, CF SRM-M APMP", loc: "Scotland, UK", region: "Europe", country: "UK", lat: 58.93, lon: -2.77, topic: "APMP Certification", microcert: "Strategic Response Management" },
+      { id: 19, name: "Erin Blankenship, BPW-M SRM-M APMP", loc: "Sterling, Virginia", region: "North America", country: "US", lat: 38.93, lon: -77.20, topic: "APMP Certification", microcert: "Strategic Response Management" },
+      { id: 20, name: "Riccardo Calonaci, CF SRM-M APMP", loc: "Lombardy, Italy", region: "Europe", country: "IT", lat: 45.46, lon: 10.99, topic: "APMP Certification", microcert: "Strategic Response Management" },
+      { id: 21, name: "Corina Papuc, GR-M APMP", loc: "Toronto, Canada", ch: "APMP Maple Leaf Chapter", region: "North America", country: "CA", lat: 43.65, lon: -79.38, topic: "APMP Certification", microcert: "Graphics" },
+      { id: 22, name: "Giles Booth, CF PW-M APMP", loc: "Manchester, UK", ch: "APMP UK Chapter", region: "Europe", country: "UK", lat: 53.47, lon: -2.25, topic: "APMP Certification", cert: "Foundation", microcert: "Price To Win" },
+      { id: 23, name: "Matthew J. McVicar, CP APMP", loc: "Newcastle, UK", ch: "APMP UK Chapter", region: "Europe", country: "UK", lat: 54.96, lon: -1.50, topic: "APMP Certification", cert: "Practitioner" },
+      { id: 24, name: "Marly Theunisse, CF GR-M APMP", loc: "Norway, Norway", ch: "APMP Nederland", region: "Europe", country: "NL", lat: 61.41, lon: 9.55, topic: "APMP Certification", cert: "Foundation", microcert: "Graphics" },
+      { id: 25, name: "Doug Radzanowkski Jr, CF APMP", loc: "Jacksonville, North Carolina", ch: "APMP Carolina Chapter", region: "North America", country: "US", lat: 34.71, lon: -77.47, topic: "APMP Certification", cert: "Foundation" },
+      { id: 26, name: "Justin Greene, CF PW-M APMP", loc: "Alabama, USA", ch: "APMP Midsouth Chapter", region: "North America", country: "US", lat: 32.37, lon: -86.25, topic: "APMP Certification", cert: "Foundation", microcert: "Price To Win" },
+      { id: 27, name: "Letisia Cruz, CP APMP", loc: "Miami, Florida", ch: "APMP Florida Sunshine Chapter", region: "North America", country: "US", lat: 25.75, lon: -80.19, topic: "APMP Certification", cert: "Practitioner" },
+      { id: 28, name: "Railene Turner-Rose, CPP\u00A0CL\u00A0APMP", loc: "Sydney, Australia", ch: "APMP ANZ Chapter", region: "Oceania", country: "AU", lat: -33.87, lon: 151.21, topic: "APMP Certification", cert: "Professional" },
+    ];
+
+    T.forEach((m, i) => {
+      m._idx = i;
+    });
+
+    const Q = {
+    1:  "Achieving APMP Leadership Academy certification not only strengthens my leadership capabilities but also reinforces my commitment to driving strategic success in the bid and proposal industry. This was not my first leadership development program, but it certainly was one of the most rewarding ones. \n\nLearning, growth and development are ongoing throughout your career, not a one and done task. Programs like this are essential not just to stay ahead of the curve in an ever-evolving industry, but also to foster innovation and excellence. I’m grateful for the opportunity to continue growing and to contribute meaningfully to our profession.",
+    2:  "This certification represents another milestone in achieving proposal management proficiency. It represents value to both my company and to me as an individual. \n\nMy company can now have greater confidence that I am employing best practice techniques in developing proposals, that should help deliver them more competitive and successful outcomes. \n\nAs an individual, displaying the APMP certification on my Linkedin profile and on other platforms will help bring credibility to the job tile of Bid Manager, and this recognition can only benefit my future career prospects. I look forward to growing even further in this exciting and ever evolving space.",
+    3:  "Achievement of my APMP Practitioner Certification has been the culmination of 5 years’ hard work and experience in professional bidding, coupled with the application of best practice and knowledge obtained through APMP membership. \nI believe that certification will support my career development, opening up opportunities for progression and promotion in my current role. I pursued this certification because I wanted to validate my understanding and skills to APMP’s professional standards. It was a great opportunity to revisit the theory as contained in APMP’s BOK, which has become a core reference resource in my job. \nTo me, professional certification has given me the expertise, credibility and confidence in my role when working with virtual teams across my organisation, as we continue to bid and win more business.",
+    4:  "This certification also boosts my credibility and reputation in the industry, positioning me as a distinguished professional. It signifies my commitment to maintaining high standards and continuous improvement, which can open new career opportunities and increase my professional visibility. \n\nOverall, the APMP Foundation Certification strengthens my career by affirming my expertise, expanding my skillset, and enhancing my professional reputation in proposal management.",
+    5:  "Adding this micro-certification has strengthened my confidence in using AI platforms and tools effectively and responsibly. I pursued this certification to deepen my understanding of best practices for gathering and applying information when responding to client requests. Like all my APMP accreditations, this achievement not only expands my knowledge but also demonstrates my commitment to excellence in bid management. Ultimately, it equips me to showcase my skills and contribute to winning more work for the company.",
+    6:  "Earning my APMP Foundation certification is a true game-changer, igniting my passion for creating compelling proposals. This certification truly elevates my contributions, transforming our proposals into powerful drivers for achieving breakthroughs together.",
+    7:  "Having already worked in Proposal Management for more than 8 years, APMP Certification helped me in setting up best practices for myself for each area of proposal management as well as rolling these out to my organisation. \n\nI am sure this certification will help me in improving the effectiveness of my proposals and help increase the win rates for my organisation.",
+    8:  "I pursued this certification as a means of gaining better understanding of industry standards and trends and gauging my own experiences against ‘best practices’. \n\nAdditionally, access to the tools for ongoing personal development are a significant benefit.",
+    9:  "Earning the APMP Foundation level certification allows me to demonstrate my personal commitment to proposal management, professional growth and excellence in this field. Studying key principles and best practices beyond my scope of work has also been an eye opener in the process. I’m excited to “join the club”!",
+    10: "I am thrilled and appreciative to have been awarded the APMP Charlie Divine Certification Scholarship. This scholarship provides me with the financial support to pursue the APMP Foundation-level certification, a credential widely recognized in the industry. Earning this certification will enhance my professional credibility and open up new career opportunities, while also equipping me with valuable skills and knowledge in proposal management. \n\nI look forward to connecting with the APMP network, gaining mentorship from industry leaders, and applying the expertise I gain to perform more effectively in my current role. This opportunity is a significant step in my professional growth and future career advancement.",
+    11: "This will really help me with new opportunities and looking forward to contribute to the proposal development function.",
+    12: "I view this certification as the first step in my Proposal Management career. Achieving this certification sends a message to my team that I am dedicated to learning and implementing best practices throughout our BD lifecycle. ",
+    13: "The APMP Foundation certification is recognized industry-wide, and is found on most proposal job requisitions. It’s something I knew I needed in order to make myself more marketable. As soon as I joined APMP in July 2024, I set a goal to obtain my Foundation certification. \n\nNow, having passed my exam, I feel like I can truly say I am a proposal management professional and I know what it takes to produce compliant, responsive, WINNING proposal! I love that even at age 45, I am still learning and pushing myself to get certified. \n\nI am so grateful for an organization that “gets it” and creates relevant, up-to-date content together with continuing education opportunities. This has helped me become BETTER!",
+    14: "APMP has really been such a supportive community and I’m happy to be so involved in so many different affinity group meetings, my local chapter, a graduate of the Leadership Academy, etc. It’s given me more opportunities than I could have ever imagined. I’m forever grateful and looking forward to more advancement!",
+    114: "Completing the Artificial Intelligence Micro-Certification with APMP is more than a credential—it's a reflection of my ongoing commitment to shaping the future of our profession. As both a proposal leader and a contributing author to APMP’s AI Body of Knowledge, I’ve had the opportunity to explore how AI can drive efficiency, elevate content quality, and support more strategic decision-making throughout the proposal lifecycle.",
+    15: "I’ve found the CPP accreditation to be extremely valuable, particularly as the required CEUs/CPDs also contribute toward maintaining my CL APMP certification—an added benefit that makes the process even more worthwhile. \n\nThe digital badge and e-certificate are excellent for showcasing this achievement, and I’ve seen firsthand the impact it can have. Since highlighting my CPP certification on LinkedIn, I’ve received a significant increase in interest from organisations looking to engage or recruit me. \n\nWhile I’m very happy in my current role, it’s reassuring to know that this accreditation strengthens my professional profile and clearly demonstrates my expertise in a way that is recognised across the industry.",
+    16: "The APMP SRM Micro-Certification is a great addition. After working in proposal management for over a decade, I found the content really relevant and practical. It reflects how our role is changing. \n\nThe focus on using knowledge, AI, and working across teams really fits with the challenges we deal with in today’s competitive bidding world. This certification recognizes the important strategic value we bring.",
+    17: "The Strategic Response Management course is a good course on the benefits of Strategic Response Management and the strategies to employ to drive revenue growth. ",
+    18: "The SRM Micro-Certification is a great way to focus on the importance of a sound knowledge library, coupled with AI tools that will allow organisations to reduce effort and time, and to increase the chances of winning business that directly contributes to overall revenue.",
+    19: "The SRM BoK was well crafted to highlight current challenges, risks, and issues alongside constructive ways to improve the process using SRM tools and AI. I will refer back to this BoK to update our SOPs and share ideas for streamlining activity across our bid and proposal teams.",
+    20: "The exam is well-structured with clear, understandable questions. The time allocation is generous, allowing for thorough consideration of each question. The overall testing experience effectively assesses knowledge of Strategic Response Management concepts.",
+    21: "Pursuing the APMP Certification demonstrates my personal commitment to my career and profesion.",
+    22: "I wanted to expand my knowledge in commercials. Over the years, I've done very many pricing exercises. My motivation was to test my experience against the APMP standard and bolster my technique to play forward into future bids.",
+    23: "Achieving the APMP Practitioner certification marks a signification milestone in my career, underscoring my dedication to the highest standards of proposal management. I am eager to leverage the comprehensive insights and skills gained to bolster the Cabinet's office.",
+    24: "I wanted to benchmark my graphics knowledge accumulated over the past years. Mission accomplished :). ",
+    25: "My former proposal director and current mentor, Sarah Hearn, CF APMP, encouraged and enabled me to earn my Foundation certification. Earning this valuable certification enabled me to start a new company with increased responsibilites. ",
+    26: "In Federal services competitive proposals, pricing is always very competitive. This micro-certification will help me better analyze our pricing and PTW competitiveness for deals of all sizes.",
+    27: "Achieving my APMP Practitioner certification is an important milestone that demonstrates my commitment to excellence in proposal management and understand the industry's best practices.",
+    28: "By pursuing APMP Professional Certification, I learned how to speak the language of impact more fluently. It’s one thing to know you’re good at what you do; it’s another to be able to demonstrate that in a structured, evidence-based way. \n\nIt also deepened my appreciation for the proposal profession itself. We are change agents, problem solvers, and storytellers. We shape the way organisations win work and grow. That’s not an admin task—it’s a strategic function.",
+    };
+    const REGION_COLORS = (() => {
+      const s = getComputedStyle(document.documentElement);
+      const v = name => s.getPropertyValue(name).trim();
+      return {
+        "Europe": v("--region-europe"),
+        "North America": v("--region-north-america"),
+        "Latin America": v("--region-latin-america"),
+        "Asia Pacific": v("--region-asia-pacific"),
+        "Middle East": v("--region-middle-east"),
+        "Africa": v("--region-africa"),
+        "South Asia": v("--region-south-asia"),
+        "Oceania": v("--region-oceania"),
+        "Canada": v("--region-canada"),
+        "Caribbean": v("--region-caribbean")
+      };
+    })();
+
+    const REGION_CARD_COLORS = (() => {
+      const s = getComputedStyle(document.documentElement);
+      const v = name => s.getPropertyValue(name).trim();
+      return {
+        "Europe": v("--card-region-europe"),
+        "North America": v("--card-region-north-america"),
+        "Latin America": v("--card-region-latin-america"),
+        "Asia Pacific": v("--card-region-asia-pacific"),
+        "Middle East": v("--card-region-middle-east"),
+        "Africa": v("--card-region-africa"),
+        "South Asia": v("--card-region-south-asia"),
+        "Oceania": v("--card-region-oceania"),
+        "Canada": v("--card-region-canada"),
+        "Caribbean": v("--card-region-caribbean")
+      };
+    })();
+
+    function hexToRgb(hex) {
+      if (!hex || !hex.startsWith("#") || hex.length < 7) return [244, 244, 244];
+      return [
+        parseInt(hex.slice(1, 3), 16),
+        parseInt(hex.slice(3, 5), 16),
+        parseInt(hex.slice(5, 7), 16)
+      ];
+    }
+
+    const canvas = document.getElementById("gc");
+    const ctx = canvas.getContext("2d");
+    const widgetEl = document.getElementById("widget");
+    const stageEl = document.getElementById("stage");
+    const hintEl = document.getElementById("hint");
+    const card = document.getElementById("tcard");
+    const rtog = document.getElementById("rtog");
+    const rtogLabel = rtog.querySelector(".rtog-label");
+    const rpanel = document.getElementById("rpanel");
+    const tname = document.getElementById("tname");
+    const tchap = document.getElementById("tchap");
+    const ttext = document.getElementById("ttext");
+    const tloctext = document.getElementById("tloctext");
+    const tcx = document.getElementById("tcx");
+    const tcert = document.getElementById("tcert");
+    const tmicrocert = document.getElementById("tmicrocert");
+    const ttopic = document.getElementById("ttopic");
+
+    const DPR = Math.min(window.devicePixelRatio || 1, 2);
+    const HIT_R = 24;
+    const CLUSTER_THRESHOLD = 28;
+    const ZOOM_MIN = 1;
+    const ZOOM_MAX = 5;
+    const SPIDER_RADIUS = 52;
+    const DEFAULT_STAGE_HEIGHT = 590;
+    const FIXED_GLOBE_RADIUS = 200;
+
+    const stars = [];
+
+    const state = {
+      width: 0,
+      height: 0,
+      cx: 0,
+      cy: 0,
+      globeR: 0,
+      zoom: 1.5,
+      rotation: { lon: -24, lat: -8 },
+      velocity: { lon: 0, lat: 0 },
+      pulseT: 0,
+      dragging: false,
+      dragMoved: false,
+      activeId: null,
+      selectedRegion: null,
+      selectedSignatureCert: false,
+      selectedMicroCert: false,
+      selectedLeadershipAcademy: false,
+      hoverId: null,
+      lastPointer: { x: 0, y: 0 },
+      resizeStartX: 0,
+      resizeStartY: 0,
+      resizeStartWidth: 0,
+      resizeStartHeight: 0,
+      resizing: false,
+      spinAnimating: false,
+      idleRotating: true,
+      lastInteractionTs: performance.now() - 2001,
+      idleResumeTimer: 0,
+      pinchDist: 0,
+      spiderCluster: null,
+      spiderAnimStart: 0,
+      spiderCollapsing: false,
+      spiderCollapseStart: 0,
+      panelFraction: 1,
+      panelTarget: 1,
+      panelAnimStart: 0,
+      cardClosedOnDown: false,
+      raf: 0,
+      lastFrameTs: 0
+    };
+
+    const projection = d3.geoOrthographic();
+    const path = d3.geoPath(projection, ctx);
+    const graticule = d3.geoGraticule10();
+    let atlas110 = null;
+    let atlas50 = null;
+
+    function renderRadius() {
+      return state.globeR * state.zoom;
+    }
+
+    function frontCenter() {
+      return [-state.rotation.lon, -state.rotation.lat];
+    }
+
+    function seededRandom(seed) {
+      const x = Math.sin(seed) * 10000;
+      return x - Math.floor(x);
+    }
+
+    function buildStars() {
+      stars.length = 0;
+      const count = Math.max(260, Math.round((state.width * state.height) / 1320));
+      for (let i = 0; i < count; i++) {
+        const c = seededRandom(i + 31);
+        stars.push({
+          x: seededRandom(i + 1) * state.width,
+          y: seededRandom(i + 11) * state.height,
+          lat: -75 + seededRandom(i + 101) * 150,
+          lon: -180 + seededRandom(i + 151) * 360,
+          r: c > 0.97 ? 2.4 : c > 0.84 ? 1.65 : c > 0.48 ? 1.05 : 0.75,
+          alpha: 0.14 + seededRandom(i + 53) * 0.78,
+          drift: seededRandom(i + 79) * Math.PI * 2
+        });
+      }
+    }
+
+    function starPoint(lat, lon, radius) {
+      const lambda = (lon - state.rotation.lon) * Math.PI / 180;
+      const phi = lat * Math.PI / 180;
+      const rp = state.rotation.lat * Math.PI / 180;
+      const cp = Math.cos(phi), sp = Math.sin(phi), cl = Math.cos(lambda), sl = Math.sin(lambda);
+      const cr = Math.cos(rp), sr = Math.sin(rp);
+      const x = cp * sl;
+      const y = sp * cr - cp * cl * sr;
+      const z = sp * sr + cp * cl * cr;
+      if (z <= 0) return null;
+      return {
+        x: state.cx + radius * x,
+        y: state.cy - radius * y,
+        z
+      };
+    }
+
+    function resize() {
+      const rect = stageEl.getBoundingClientRect();
+      state.width = Math.round(rect.width);
+      state.height = Math.round(rect.height);
+      const panelOffset = window.innerWidth >= 900 ? 220 * state.panelFraction : 0;
+      state.cx = panelOffset + (state.width - panelOffset) / 2;
+      state.cy = state.height / 2;
+      state.globeR = state.width < 600
+        ? Math.round(state.width * 0.30)
+        : Math.min(FIXED_GLOBE_RADIUS, Math.round(state.width * 0.44));
+
+      canvas.width = Math.round(state.width * DPR);
+      canvas.height = Math.round(state.height * DPR);
+      canvas.style.width = state.width + "px";
+      canvas.style.height = state.height + "px";
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+
+      projection
+        .translate([state.cx, state.cy])
+        .clipAngle(90)
+        .precision(0.15);
+
+      buildStars();
+      scheduleRender();
+
+      if (state.activeId) {
+        const active = T.find(item => item.id === state.activeId);
+        if (active) positionCard(active);
+      }
+    }
+
+    const resizeObserver = new ResizeObserver(() => resize());
+
+    function clampWidgetWidth(w) {
+      return Math.max(320, Math.min(1180, Math.min(Math.max(320, window.innerWidth - 40), w)));
+    }
+
+    function clampStageHeight(h) {
+      return Math.max(320, Math.min(860, Math.min(Math.max(320, window.innerHeight - 200), h)));
+    }
+
+    function setWidgetSize(width, height = stageEl.getBoundingClientRect().height || DEFAULT_STAGE_HEIGHT) {
+      widgetEl.style.width = clampWidgetWidth(width) + "px";
+      stageEl.style.height = clampStageHeight(height) + "px";
+      if (rpanel.classList.contains("vis")) positionPanel();
+    }
+
+    function updateProjection() {
+      projection
+        .translate([state.cx, state.cy])
+        .scale(renderRadius())
+        .rotate([state.rotation.lon, state.rotation.lat])
+        .precision(0.5 / state.zoom);
+    }
+
+    function hasMomentum() {
+      return Math.abs(state.velocity.lon) > 0.001 || Math.abs(state.velocity.lat) > 0.001;
+    }
+
+    function visibleTestimonials() {
+      let members = state.selectedRegion ? T.filter(m => m.region === state.selectedRegion) : T;
+      if (state.selectedSignatureCert) members = members.filter(m => m.cert);
+      if (state.selectedMicroCert) members = members.filter(m => m.microcert);
+      if (state.selectedLeadershipAcademy) members = members.filter(m => m.leadershipAcademy);
+      return members;
+    }
+
+    function pointForMember(member) {
+      const angularDistance = d3.geoDistance(frontCenter(), [member.lon, member.lat]);
+      if (angularDistance >= Math.PI / 2) return null;
+
+      const coords = projection([member.lon, member.lat]);
+      if (!coords) return null;
+
+      const dx = coords[0] - state.cx;
+      const dy = coords[1] - state.cy;
+      if (Math.hypot(dx, dy) > renderRadius() - 1) return null;
+
+      const fadeBand = 0.38;
+      const edgeDistance = (Math.PI / 2) - angularDistance;
+      const t = Math.max(0, Math.min(1, edgeDistance / fadeBand));
+      const alpha = t * t * (3 - 2 * t);
+
+      return {
+        x: coords[0],
+        y: coords[1],
+        alpha
+      };
+    }
+
+    function computeClusters() {
+      const members = visibleTestimonials();
+      const points = members
+        .map(m => ({ member: m, point: pointForMember(m) }))
+        .filter(p => p.point);
+
+      const used = new Set();
+      const clusters = [];
+
+      for (let i = 0; i < points.length; i++) {
+        if (used.has(i)) continue;
+
+        const group = [points[i]];
+        used.add(i);
+
+        for (let j = i + 1; j < points.length; j++) {
+          if (used.has(j)) continue;
+
+          if (
+            points[i].member.country === points[j].member.country &&
+            Math.hypot(points[i].point.x - points[j].point.x, points[i].point.y - points[j].point.y) < CLUSTER_THRESHOLD
+          ) {
+            group.push(points[j]);
+            used.add(j);
+          }
+        }
+
+        const cx = group.reduce((s, p) => s + p.point.x, 0) / group.length;
+        const cy = group.reduce((s, p) => s + p.point.y, 0) / group.length;
+        const alpha = group.reduce((s, p) => s + p.point.alpha, 0) / group.length;
+
+        clusters.push({
+          members: group.map(g => g.member),
+          x: cx,
+          y: cy,
+          alpha
+        });
+      }
+
+      const MIN_SEP = 52;
+      for (let pass = 0; pass < 5; pass++) {
+        let anyOverlap = false;
+        for (let a = 0; a < clusters.length; a++) {
+          for (let b = a + 1; b < clusters.length; b++) {
+            const dx = clusters[b].x - clusters[a].x;
+            const dy = clusters[b].y - clusters[a].y;
+            const d = Math.hypot(dx, dy);
+
+            if (d < MIN_SEP) {
+              anyOverlap = true;
+              const angle = d < 0.1
+                ? ((clusters[a].members[0].id * 137) % 360) * Math.PI / 180
+                : Math.atan2(dy, dx);
+              const push = (MIN_SEP - d) / 2 + 1;
+              clusters[a].x -= Math.cos(angle) * push;
+              clusters[a].y -= Math.sin(angle) * push;
+              clusters[b].x += Math.cos(angle) * push;
+              clusters[b].y += Math.sin(angle) * push;
+            }
+          }
+        }
+        if (!anyOverlap) break;
+      }
+
+      return clusters;
+    }
+
+    function collapseSpider() {
+      if (!state.spiderCluster) return;
+      state.spiderCollapsing = true;
+      state.spiderCollapseStart = performance.now();
+      scheduleRender();
+    }
+
+    function checkAutoSpider() {
+      const minZoom = window.innerWidth < 760 ? 4.5 : 3.0;
+      if (state.zoom < minZoom - 0.1 && state.spiderCluster) {
+        collapseSpider();
+      }
+    }
+
+    function scheduleIdleResume() {
+      if (state.idleResumeTimer) clearTimeout(state.idleResumeTimer);
+      state.idleResumeTimer = window.setTimeout(() => {
+        if (state.activeId) return;
+        state.idleRotating = true;
+        scheduleRender();
+      }, 2000);
+    }
+
+    function markInteraction() {
+      state.lastInteractionTs = performance.now();
+      state.idleRotating = false;
+      if (state.idleResumeTimer) clearTimeout(state.idleResumeTimer);
+      scheduleIdleResume();
+      if (hintEl) hintEl.classList.add("hidden");
+    }
+
+    function scheduleRender() {
+      if (!state.raf) state.raf = requestAnimationFrame(loop);
+    }
+
+    function currentAtlas() {
+      return atlas110 || atlas50;
+    }
+
+    function drawStars() {
+      const bg = ctx.createLinearGradient(0, 0, 0, state.height);
+      bg.addColorStop(0, "#04101d");
+      bg.addColorStop(1, "#081423");
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, state.width, state.height);
+
+      const radius = renderRadius();
+      const glow = ctx.createRadialGradient(state.cx, state.cy, radius * 0.7, state.cx, state.cy, radius * 1.9);
+      glow.addColorStop(0, "rgba(12, 35, 66, 0)");
+      glow.addColorStop(1, "rgba(5, 16, 29, 0.6)");
+      ctx.fillStyle = glow;
+      ctx.fillRect(0, 0, state.width, state.height);
+
+      const skyRadius = Math.max(state.width, state.height) * 0.9 + radius * 0.2;
+      stars.forEach((star, index) => {
+        const point = starPoint(star.lat, star.lon, skyRadius);
+        if (!point) return;
+
+        const dx = point.x - state.cx;
+        const dy = point.y - state.cy;
+        if (Math.hypot(dx, dy) < radius + 12) return;
+
+        const twinkle = 0.72 + 0.28 * Math.sin(state.pulseT * 0.75 + star.drift + index * 0.1);
+
+        ctx.beginPath();
+        ctx.arc(point.x, point.y, star.r * (0.78 + point.z * 0.35), 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(240, 248, 255, ${star.alpha * twinkle * (0.45 + point.z * 0.55)})`;
+        ctx.fill();
+      });
+    }
+
+    function drawSphereShell() {
+      const radius = renderRadius();
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(state.cx, state.cy, radius, 0, Math.PI * 2);
+      ctx.clip();
+
+      const ocean = ctx.createRadialGradient(
+        state.cx - radius * 0.18,
+        state.cy - radius * 0.24,
+        radius * 0.08,
+        state.cx,
+        state.cy,
+        radius * 1.1
+      );
+      ocean.addColorStop(0, "#315e9d");
+      ocean.addColorStop(0.45, "#183a6b");
+      ocean.addColorStop(1, "#061021");
+      ctx.fillStyle = ocean;
+      ctx.fillRect(0, 0, state.width, state.height);
+
+      ctx.strokeStyle = "rgba(123, 173, 233, 0.07)";
+      ctx.lineWidth = 0.8;
+      ctx.beginPath();
+      path(graticule);
+      ctx.stroke();
+
+      const atlas = currentAtlas();
+      if (atlas) {
+        const land = ctx.createRadialGradient(
+          state.cx - radius * 0.28,
+          state.cy - radius * 0.32,
+          radius * 0.15,
+          state.cx,
+          state.cy,
+          radius
+        );
+        land.addColorStop(0, "#5b8fd1");
+        land.addColorStop(0.5, "#3265aa");
+        land.addColorStop(1, "#24497f");
+        ctx.fillStyle = land;
+        ctx.beginPath();
+        path(atlas.land);
+        ctx.fill();
+
+        if (atlas.borders) {
+          ctx.strokeStyle = state.zoom > 1.7 ? "rgba(140, 188, 245, 0.18)" : "rgba(140, 188, 245, 0.1)";
+          ctx.lineWidth = state.zoom > 1.7 ? 0.65 : 0.45;
+          ctx.beginPath();
+          path(atlas.borders);
+          ctx.stroke();
+        }
+      }
+
+      const sheen = ctx.createRadialGradient(
+        state.cx - radius * 0.34,
+        state.cy - radius * 0.42,
+        0,
+        state.cx - radius * 0.3,
+        state.cy - radius * 0.35,
+        radius * 0.95
+      );
+      sheen.addColorStop(0, "rgba(214, 239, 255, 0.18)");
+      sheen.addColorStop(1, "rgba(214, 239, 255, 0)");
+      ctx.fillStyle = sheen;
+      ctx.fillRect(0, 0, state.width, state.height);
+      ctx.restore();
+
+      const halo = ctx.createRadialGradient(state.cx, state.cy, radius * 0.92, state.cx, state.cy, radius * 1.5);
+      halo.addColorStop(0, "rgba(44, 196, 176, 0)");
+      halo.addColorStop(0.4, "rgba(44, 196, 176, 0.04)");
+      halo.addColorStop(1, "rgba(110, 198, 232, 0)");
+      ctx.beginPath();
+      ctx.arc(state.cx, state.cy, radius * 1.5, 0, Math.PI * 2);
+      ctx.fillStyle = halo;
+      ctx.fill();
+
+      const rim = ctx.createRadialGradient(state.cx, state.cy, radius * 0.82, state.cx, state.cy, radius * 1.02);
+      rim.addColorStop(0, "rgba(61, 155, 209, 0)");
+      rim.addColorStop(0.78, "rgba(61, 155, 209, 0.03)");
+      rim.addColorStop(1, "rgba(110, 198, 232, 0.08)");
+      ctx.beginPath();
+      ctx.arc(state.cx, state.cy, radius, 0, Math.PI * 2);
+      ctx.strokeStyle = rim;
+      ctx.lineWidth = 6;
+      ctx.stroke();
+    }
+
+    function getSpiderCluster(clusters) {
+      if (!state.spiderCluster) return null;
+      return clusters.find(c =>
+        c.members.length > 1 &&
+        c.members.length === state.spiderCluster.size &&
+        c.members.every(m => state.spiderCluster.has(m.id))
+      ) || null;
+    }
+
+    function spiderPositions(cluster, allClusters) {
+      const n = cluster.members.length;
+      const radius = Math.max(SPIDER_RADIUS, n * 13);
+      let startAngle = -Math.PI / 2;
+
+      if (allClusters) {
+        let nearestDist = Infinity;
+        let nearestAngle = null;
+
+        for (const other of allClusters) {
+          if (other === cluster) continue;
+          const d = Math.hypot(other.x - cluster.x, other.y - cluster.y);
+          if (d < nearestDist) {
+            nearestDist = d;
+            nearestAngle = Math.atan2(other.y - cluster.y, other.x - cluster.x);
+          }
+        }
+
+        if (nearestAngle !== null) startAngle = nearestAngle - Math.PI / n;
+      }
+
+      return cluster.members.map((member, i) => {
+        const angle = startAngle + (2 * Math.PI / n) * i;
+        const fx = cluster.x + radius * Math.cos(angle);
+        const fy = cluster.y + radius * Math.sin(angle);
+        const pt = pointForMember(member);
+        return {
+          member,
+          fx,
+          fy,
+          ox: pt ? pt.x : cluster.x,
+          oy: pt ? pt.y : cluster.y
+        };
+      });
+    }
+
+    function computeLayout() {
+      const clusters = computeClusters();
+      const spiderC = getSpiderCluster(clusters);
+
+      if (spiderC) {
+        const MIN_SEP = 52;
+        const spiderPts = spiderPositions(spiderC, clusters);
+
+        for (let pass = 0; pass < 4; pass++) {
+          let moved = false;
+
+          for (const cluster of clusters) {
+            if (cluster === spiderC) continue;
+
+            for (const { fx, fy } of spiderPts) {
+              const dx = cluster.x - fx;
+              const dy = cluster.y - fy;
+              const d = Math.hypot(dx, dy);
+
+              if (d < MIN_SEP) {
+                moved = true;
+                const angle = d < 0.1
+                  ? ((cluster.members[0].id * 137) % 360) * Math.PI / 180
+                  : Math.atan2(dy, dx);
+                const push = MIN_SEP - d + 1;
+                cluster.x += Math.cos(angle) * push;
+                cluster.y += Math.sin(angle) * push;
+              }
+            }
+          }
+
+          if (!moved) break;
+        }
+      }
+
+      return { clusters, spiderC };
+    }
+
+    function drawDots() {
+      const { clusters, spiderC } = computeLayout();
+
+      clusters.forEach(cluster => {
+        if (spiderC && cluster === spiderC) return;
+
+        const isCluster = cluster.members.length > 1;
+        const member = cluster.members[0];
+        const { x, y, alpha } = cluster;
+        const isActive = !isCluster && member.id === state.activeId;
+        const isHover = cluster.members.some(m => m._idx === state.hoverId);
+        const pulse = 0.88 + 0.12 * (0.5 + 0.5 * Math.sin(state.pulseT * 1.9 + member.id * 0.7));
+        const scale = isCluster ? 1 + 0.35 * Math.log2(cluster.members.length) : 1;
+        const ringBase = isCluster ? (isHover ? 16 : 13) * scale : isActive ? 13 : isHover ? 11 : 9;
+        const coreBase = isCluster ? (isHover ? 9 : 7.5) * scale : isActive ? 6.5 : isHover ? 5.6 : 4.8;
+        const ringRadius = ringBase * (0.72 + alpha * 0.28) * pulse;
+        const core = coreBase * (0.68 + alpha * 0.32) * (0.94 + (pulse - 0.88) * 0.45);
+        const dotColor = state.selectedRegion ? (REGION_COLORS[member.region] || "#f4f4f4") : "#f4f4f4";
+        const [dr, dg, db] = hexToRgb(dotColor);
+
+        ctx.beginPath();
+        ctx.arc(x, y, ringRadius, 0, Math.PI * 2);
+        ctx.strokeStyle = isActive
+          ? `rgba(${dr}, ${dg}, ${db}, ${0.5 * alpha})`
+          : isHover
+            ? `rgba(${dr}, ${dg}, ${db}, ${0.32 * alpha})`
+            : `rgba(${dr}, ${dg}, ${db}, ${0.18 * alpha})`;
+        ctx.lineWidth = isActive ? 2 : 1.3;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(x, y, core, 0, Math.PI * 2);
+        ctx.fillStyle = isActive
+          ? `rgba(${dr}, ${dg}, ${db}, ${alpha})`
+          : `rgba(${dr}, ${dg}, ${db}, ${alpha * 0.9})`;
+        ctx.fill();
+
+        if (isActive || isHover) {
+          ctx.strokeStyle = `rgba(255, 248, 210, ${0.9 * alpha})`;
+          ctx.lineWidth = 1.1;
+          ctx.stroke();
+        }
+
+        if (isCluster) {
+          ctx.fillStyle = `rgba(13, 31, 51, ${alpha * 0.95})`;
+          ctx.font = `bold ${Math.round(core * 0.9)}px ${getComputedStyle(document.body).fontFamily}`;
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(String(cluster.members.length), x, y + 0.5);
+          ctx.textAlign = "left";
+          ctx.textBaseline = "alphabetic";
+        }
+      });
+
+      if (spiderC) {
+        const { x: cx, y: cy, alpha } = spiderC;
+        const SPIDER_DURATION = 360;
+        let progress;
+
+        if (state.spiderCollapsing) {
+          const rawT = Math.min(1, (performance.now() - state.spiderCollapseStart) / SPIDER_DURATION);
+          const eased = rawT < 0.5 ? 2 * rawT * rawT : -1 + (4 - 2 * rawT) * rawT;
+          progress = 1 - eased;
+          if (rawT >= 1) {
+            state.spiderCluster = null;
+            state.spiderCollapsing = false;
+            scheduleRender();
+            return;
+          }
+          scheduleRender();
+        } else {
+          const rawT = Math.min(1, (performance.now() - state.spiderAnimStart) / SPIDER_DURATION);
+          progress = rawT < 0.5 ? 2 * rawT * rawT : -1 + (4 - 2 * rawT) * rawT;
+          if (rawT < 1) scheduleRender();
+        }
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, 3.5, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(244, 244, 244, ${alpha * 0.35 * progress})`;
+        ctx.fill();
+
+        spiderPositions(spiderC, clusters).forEach(({ member, fx, fy, ox, oy }) => {
+          const ix = cx + (fx - cx) * progress;
+          const iy = cy + (fy - cy) * progress;
+
+          const isActive = member.id === state.activeId;
+          const isHover = member._idx === state.hoverId;
+          const pulse = 0.88 + 0.12 * (0.5 + 0.5 * Math.sin(state.pulseT * 1.9 + member.id * 0.7));
+          const dotColor = state.selectedRegion ? (REGION_COLORS[member.region] || "#f4f4f4") : "#f4f4f4";
+          const [dr, dg, db] = hexToRgb(dotColor);
+
+          ctx.beginPath();
+          ctx.moveTo(ox, oy);
+          ctx.lineTo(ix, iy);
+          ctx.strokeStyle = `rgba(${dr}, ${dg}, ${db}, ${0.4 * alpha * progress})`;
+          ctx.lineWidth = 1.4;
+          ctx.setLineDash([3, 5]);
+          ctx.stroke();
+          ctx.setLineDash([]);
+
+          const ringR = (isActive ? 14 : isHover ? 13 : 9) * pulse;
+          ctx.beginPath();
+          ctx.arc(ix, iy, ringR, 0, Math.PI * 2);
+          ctx.strokeStyle = isActive
+            ? `rgba(${dr}, ${dg}, ${db}, ${0.55 * alpha})`
+            : isHover
+              ? `rgba(${dr}, ${dg}, ${db}, ${0.42 * alpha})`
+              : `rgba(${dr}, ${dg}, ${db}, ${0.18 * alpha})`;
+          ctx.lineWidth = isActive ? 2 : isHover ? 1.6 : 1.2;
+          ctx.stroke();
+
+          const core = (isActive ? 6.5 : isHover ? 6.2 : 4.8) * (0.68 + alpha * 0.32);
+          ctx.beginPath();
+          ctx.arc(ix, iy, core, 0, Math.PI * 2);
+          ctx.fillStyle = (isHover || isActive)
+            ? `rgba(${dr}, ${dg}, ${db}, ${alpha})`
+            : `rgba(${dr}, ${dg}, ${db}, ${alpha * 0.88})`;
+          ctx.fill();
+
+          if (isActive || isHover) {
+            ctx.strokeStyle = `rgba(255, 248, 210, ${(isActive ? 0.9 : 0.6) * alpha})`;
+            ctx.lineWidth = 1.2;
+            ctx.stroke();
+          }
+        });
+      }
+    }
+
+    function draw() {
+      state.pulseT += 0.025;
+      updateProjection();
+      ctx.clearRect(0, 0, state.width, state.height);
+      drawStars();
+      drawSphereShell();
+      drawDots();
+    }
+
+    function loop(timestamp = 0) {
+      state.raf = 0;
+
+      if (timestamp - state.lastFrameTs < 33) {
+        scheduleRender();
+        return;
+      }
+
+      state.lastFrameTs = timestamp;
+
+      if (state.panelFraction !== state.panelTarget) {
+        const PANEL_DUR = 380;
+        const pt = Math.min(1, (timestamp - state.panelAnimStart) / PANEL_DUR);
+        const pe = pt < 0.5 ? 2 * pt * pt : -1 + (4 - 2 * pt) * pt;
+        state.panelFraction = state.panelTarget === 1 ? pe : 1 - pe;
+        if (pt >= 1) state.panelFraction = state.panelTarget;
+
+        const po = window.innerWidth >= 900 ? 220 * state.panelFraction : 0;
+        state.cx = po + (state.width - po) / 2;
+        scheduleRender();
+      }
+
+      const idleFor = timestamp - state.lastInteractionTs;
+      if (!state.activeId && !state.dragging && !state.resizing && !state.spinAnimating && !hasMomentum() && idleFor > 2000) {
+        state.idleRotating = true;
+      }
+
+      if (!state.dragging) {
+        if (state.idleRotating) state.rotation.lon += 0.06;
+        state.rotation.lon += state.velocity.lon;
+        state.rotation.lat += state.velocity.lat;
+        state.rotation.lat = Math.max(-60, Math.min(60, state.rotation.lat));
+        state.velocity.lon *= 0.93;
+        state.velocity.lat *= 0.93;
+        if (Math.abs(state.velocity.lon) < 0.001) state.velocity.lon = 0;
+        if (Math.abs(state.velocity.lat) < 0.001) state.velocity.lat = 0;
+      }
+
+      draw();
+
+      if (state.dragging || state.spinAnimating || state.resizing || hasMomentum() || state.idleRotating) {
+        scheduleRender();
+      }
+    }
+
+    function pointerPos(event) {
+      const rect = canvas.getBoundingClientRect();
+      return {
+        x: (event.clientX - rect.left) * (state.width / rect.width),
+        y: (event.clientY - rect.top) * (state.height / rect.height)
+      };
+    }
+
+    function changedTouchPos(event) {
+      const rect = canvas.getBoundingClientRect();
+      const touch = event.changedTouches[0];
+      return {
+        x: (touch.clientX - rect.left) * (state.width / rect.width),
+        y: (touch.clientY - rect.top) * (state.height / rect.height)
+      };
+    }
+
+    function touchSpread(event) {
+      const [a, b] = event.touches;
+      return Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY);
+    }
+
+    function setHoverFromPoint(x, y) {
+      const { clusters, spiderC } = computeLayout();
+
+      if (spiderC) {
+        for (const { member, fx, fy } of spiderPositions(spiderC, clusters)) {
+          if (Math.hypot(x - fx, y - fy) < HIT_R) {
+            state.hoverId = member._idx;
+            canvas.style.cursor = "pointer";
+            return;
+          }
+        }
+        state.hoverId = null;
+        canvas.style.cursor = "grab";
+        return;
+      }
+
+      let found = null;
+      let bestDistance = Infinity;
+
+      clusters.forEach(cluster => {
+        const dist = Math.hypot(x - cluster.x, y - cluster.y);
+        if (dist < HIT_R && dist < bestDistance) {
+          bestDistance = dist;
+          found = cluster.members[0]._idx;
+        }
+      });
+
+      state.hoverId = found;
+      canvas.style.cursor = found ? "pointer" : state.dragging ? "grabbing" : "grab";
+    }
+
+    function findClusterAt(x, y) {
+      const { clusters } = computeLayout();
+      let best = null;
+      let bestDistance = Infinity;
+
+      clusters.forEach(cluster => {
+        const dist = Math.hypot(x - cluster.x, y - cluster.y);
+        if (dist < HIT_R && dist < bestDistance) {
+          bestDistance = dist;
+          best = cluster;
+        }
+      });
+
+      return best;
+    }
+
+    function positionCard(member) {
+      const pb = parseFloat(getComputedStyle(stageEl).paddingBottom) || 0;
+
+      if (window.innerWidth < 760) {
+        card.style.width = "";
+        card.style.left = "";
+        card.style.top = "";
+        card.style.bottom = "";
+        return;
+      }
+
+      card.style.bottom = "";
+
+      const point = pointForMember(member) || { x: state.cx, y: state.cy };
+      const cardWidth = Math.min(300, stageEl.clientWidth - 24);
+      const cardHeight = card.offsetHeight || 230;
+      const gap = 42;
+      const preferRight = point.x <= state.cx;
+      const panelOffset = window.innerWidth >= 900 ? 220 : 0;
+      const minLeft = panelOffset + 12;
+      const maxLeft = stageEl.clientWidth - cardWidth - 12;
+      let left = preferRight ? point.x + gap : point.x - cardWidth - gap;
+      left = Math.max(minLeft, Math.min(maxLeft, left));
+
+      const minTop = 10;
+      const maxTop = Math.max(10, stageEl.clientHeight - pb - cardHeight - 10);
+      let top = point.y - cardHeight / 2;
+      top = Math.max(minTop, Math.min(maxTop, top));
+
+      card.style.width = cardWidth + "px";
+      card.style.left = Math.round(left) + "px";
+      card.style.top = Math.round(top) + "px";
+    }
+
+    const CERT_STYLES = {
+      "Foundation": { bg: "rgba(110, 198, 232, 0.12)", color: "var(--sky)", border: "rgba(110, 198, 232, 0.3)" },
+      "Practitioner": { bg: "rgba(44, 196, 176, 0.12)", color: "var(--teal)", border: "rgba(44, 196, 176, 0.3)" },
+      "Capture Practitioner": { bg: "rgba(245, 197, 24, 0.12)", color: "#c49a00", border: "rgba(245, 197, 24, 0.3)" },
+      "Professional": { bg: "rgba(61, 155, 209, 0.12)", color: "var(--accent)", border: "rgba(61, 155, 209, 0.3)" }
+    };
+
+    function showCard(member) {
+      markInteraction();
+      state.idleRotating = false;
+      state.activeId = member.id;
+
+      tname.textContent = member.name;
+      const chapLabel = (member.ch && member.ch !== "N/A") ? member.ch : "";
+      tchap.textContent = chapLabel;
+      tchap.style.display = chapLabel ? "" : "none";
+
+      tcert.textContent = member.cert || "";
+      tcert.style.display = member.cert ? "" : "none";
+
+      const microcertLabel = member.leadershipAcademy ? "Leadership Academy" : (member.microcert || "");
+      tmicrocert.textContent = microcertLabel;
+      tmicrocert.style.display = microcertLabel ? "" : "none";
+
+      ttopic.textContent = member.topic || "";
+      ttext.textContent = Q[member.id] || "";
+      tloctext.textContent = member.loc || "";
+
+      const cs = member.cert
+        ? (CERT_STYLES[member.cert] || CERT_STYLES["Foundation"])
+        : { bg: "rgba(110, 198, 232, 0.08)", color: "var(--slate)", border: "rgba(156, 176, 198, 0.25)" };
+
+      card.style.setProperty("--cert-bg", cs.bg);
+      card.style.setProperty("--cert-color", cs.color);
+      card.style.setProperty("--cert-border", cs.border);
+      positionCard(member);
+      card.style.setProperty("--region-color", REGION_CARD_COLORS[member.region] || REGION_COLORS[member.region] || "var(--accent)");
+      card.className = "tcard on";
+      scheduleRender();
+    }
+
+    function hideCard() {
+  state.activeId = null;
+  card.classList.remove("on", "expanded");
+  scheduleRender();
+}
+
+    function animateToMember(member, callback) {
+      markInteraction();
+      const target = { lon: -member.lon, lat: -member.lat };
+      const start = { lon: state.rotation.lon, lat: state.rotation.lat };
+      let deltaLon = target.lon - start.lon;
+      while (deltaLon > 180) deltaLon -= 360;
+      while (deltaLon < -180) deltaLon += 360;
+      const deltaLat = target.lat - start.lat;
+      const frames = 60;
+      let frame = 0;
+
+      if (state.raf) cancelAnimationFrame(state.raf);
+      state.raf = 0;
+      state.spinAnimating = true;
+
+      function step() {
+        frame++;
+        const t = frame / frames;
+        const eased = t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
+
+        state.rotation.lon = start.lon + deltaLon * eased;
+        state.rotation.lat = Math.max(-60, Math.min(60, start.lat + deltaLat * eased));
+        state.velocity.lon = 0;
+        state.velocity.lat = 0;
+        draw();
+
+        if (frame < frames) {
+          requestAnimationFrame(step);
+        } else {
+          state.rotation.lon = start.lon + deltaLon;
+          state.rotation.lat = Math.max(-60, Math.min(60, start.lat + deltaLat));
+          state.spinAnimating = false;
+          draw();
+          if (callback) callback();
+        }
+      }
+
+      requestAnimationFrame(step);
+    }
+
+    function animateToCentroid(members) {
+      if (!members.length) return;
+      const lon = members.reduce((s, m) => s + m.lon, 0) / members.length;
+      const lat = members.reduce((s, m) => s + m.lat, 0) / members.length;
+      animateToMember({ lon, lat });
+    }
+
+    function handleTap(x, y) {
+      if (state.cardClosedOnDown) {
+        state.cardClosedOnDown = false;
+        if (!state.spiderCluster && !findClusterAt(x, y)) return;
+      }
+
+      if (state.spiderCluster) {
+        const { clusters, spiderC } = computeLayout();
+        if (spiderC) {
+          for (const { member, fx, fy } of spiderPositions(spiderC, clusters)) {
+            if (Math.hypot(x - fx, y - fy) < HIT_R) {
+              animateToMember(member, () => showCard(member));
+              return;
+            }
+          }
+        }
+        collapseSpider();
+        hideCard();
+        scheduleRender();
+        return;
+      }
+
+      const cluster = findClusterAt(x, y);
+      if (!cluster) {
+        hideCard();
+        return;
+      }
+
+      if (cluster.members.length > 1) {
+        const centerLon = cluster.members.reduce((s, m) => s + m.lon, 0) / cluster.members.length;
+        const centerLat = cluster.members.reduce((s, m) => s + m.lat, 0) / cluster.members.length;
+        const minZoom = window.innerWidth < 760 ? 4.5 : 3.0;
+        const targetZoom = Math.min(ZOOM_MAX, Math.max(state.zoom * 2.5, minZoom));
+
+        if (state.zoom >= minZoom - 0.1) {
+          state.spiderCluster = new Set(cluster.members.map(m => m.id));
+          state.spiderAnimStart = performance.now();
+          state.spiderCollapsing = false;
+          scheduleRender();
+        } else {
+          animateToMember({ lon: centerLon, lat: centerLat }, () => {
+            const startZoom = state.zoom;
+            const frames = 22;
+            let frame = 0;
+
+            function zoomStep() {
+              frame++;
+              const t = frame / frames;
+              const eased = t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
+              state.zoom = startZoom + (targetZoom - startZoom) * eased;
+              scheduleRender();
+
+              if (frame < frames) {
+                requestAnimationFrame(zoomStep);
+              } else {
+                const newClusters = computeClusters();
+                const stillGrouped = newClusters.find(c =>
+                  c.members.length > 1 &&
+                  c.members.some(m => cluster.members.some(cm => cm.id === m.id))
+                );
+                if (stillGrouped) {
+                  state.spiderCluster = new Set(stillGrouped.members.map(m => m.id));
+                  state.spiderAnimStart = performance.now();
+                  state.spiderCollapsing = false;
+                  scheduleRender();
+                }
+              }
+            }
+
+            requestAnimationFrame(zoomStep);
+          });
+        }
+      } else {
+        animateToMember(cluster.members[0], () => showCard(cluster.members[0]));
+      }
+    }
+
+    window.addEventListener("mousemove", event => {
+      const rect = canvas.getBoundingClientRect();
+      const overCanvas =
+        event.clientX >= rect.left &&
+        event.clientX <= rect.right &&
+        event.clientY >= rect.top &&
+        event.clientY <= rect.bottom;
+
+      if (overCanvas) {
+        const { x, y } = pointerPos(event);
+        const prev = state.hoverId;
+        setHoverFromPoint(x, y);
+        if (prev !== state.hoverId) scheduleRender();
+      } else if (!state.dragging) {
+        if (state.hoverId !== null) {
+          state.hoverId = null;
+          canvas.style.cursor = "grab";
+          scheduleRender();
+        }
+      }
+
+      if (!state.dragging) return;
+
+      markInteraction();
+      const dx = event.clientX - state.lastPointer.x;
+      const dy = event.clientY - state.lastPointer.y;
+
+      if (Math.abs(dx) + Math.abs(dy) > 1.5 && !state.dragMoved) {
+        state.dragMoved = true;
+        state.spiderCluster = null;
+        hideCard();
+      }
+
+      const sensitivity = 0.32 / state.zoom;
+      state.rotation.lon += dx * sensitivity;
+      state.rotation.lat -= dy * sensitivity;
+      state.rotation.lat = Math.max(-60, Math.min(60, state.rotation.lat));
+      state.velocity.lon = dx * sensitivity * 0.18;
+      state.velocity.lat = -dy * sensitivity * 0.18;
+      state.lastPointer.x = event.clientX;
+      state.lastPointer.y = event.clientY;
+      scheduleRender();
+    });
+
+    widgetEl.addEventListener("mousedown", event => {
+      state.cardClosedOnDown = card.classList.contains("on") && !card.contains(event.target);
+      if (state.cardClosedOnDown) {
+  hideCard();
+  return; // 🔑 stop everything else
+}
+      if (card.contains(event.target) || rpanel.contains(event.target) || rtog.contains(event.target)) return;
+
+      markInteraction();
+      state.dragging = true;
+      state.dragMoved = false;
+      state.lastPointer.x = event.clientX;
+      state.lastPointer.y = event.clientY;
+      state.velocity.lon = 0;
+      state.velocity.lat = 0;
+      stageEl.classList.add("dragging");
+      canvas.style.cursor = "grabbing";
+      scheduleRender();
+    });
+
+    window.addEventListener("mouseup", event => {
+      if (!state.dragging) return;
+
+      markInteraction();
+      state.dragging = false;
+      stageEl.classList.remove("dragging");
+      canvas.style.cursor = state.hoverId ? "pointer" : "grab";
+      if (hasMomentum()) scheduleRender();
+      if (state.dragMoved) return;
+
+      const rect = canvas.getBoundingClientRect();
+      const overCanvas =
+        event.clientX >= rect.left &&
+        event.clientX <= rect.right &&
+        event.clientY >= rect.top &&
+        event.clientY <= rect.bottom;
+
+      if (!overCanvas) return;
+      const { x, y } = pointerPos(event);
+      handleTap(x, y);
+    });
+
+    widgetEl.addEventListener("touchstart", event => {
+      state.cardClosedOnDown = card.classList.contains("on") && !card.contains(event.target);
+      if (state.cardClosedOnDown) hideCard();
+      if (card.contains(event.target) || rpanel.contains(event.target) || rtog.contains(event.target)) return;
+
+      event.preventDefault();
+      markInteraction();
+
+      if (event.touches.length === 2) {
+        state.pinchDist = touchSpread(event);
+        state.dragging = false;
+        return;
+      }
+
+      const touch = event.touches[0];
+      state.dragging = true;
+      state.dragMoved = false;
+      state.lastPointer.x = touch.clientX;
+      state.lastPointer.y = touch.clientY;
+      state.velocity.lon = 0;
+      state.velocity.lat = 0;
+      scheduleRender();
+    }, { passive: false });
+
+    widgetEl.addEventListener("touchmove", event => {
+      if (event.target.closest(".tc-text") || event.target.closest(".tc-handle-area") || event.target.closest(".rpanel")) return;
+
+      event.preventDefault();
+      markInteraction();
+
+      if (event.touches.length === 2) {
+        const spread = touchSpread(event);
+        if (state.pinchDist > 0) {
+          state.zoom *= spread / state.pinchDist;
+          state.zoom = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, state.zoom));
+          checkAutoSpider();
+        }
+        state.pinchDist = spread;
+        return;
+      }
+
+      if (!state.dragging) return;
+
+      const touch = event.touches[0];
+      const dx = touch.clientX - state.lastPointer.x;
+      const dy = touch.clientY - state.lastPointer.y;
+
+      if (Math.abs(dx) + Math.abs(dy) > 1.5 && !state.dragMoved) {
+        state.dragMoved = true;
+        state.spiderCluster = null;
+        hideCard();
+      }
+
+      const sensitivity = 0.32 / state.zoom;
+      state.rotation.lon += dx * sensitivity;
+      state.rotation.lat -= dy * sensitivity;
+      state.rotation.lat = Math.max(-60, Math.min(60, state.rotation.lat));
+      state.velocity.lon = dx * sensitivity * 0.18;
+      state.velocity.lat = -dy * sensitivity * 0.18;
+      state.lastPointer.x = touch.clientX;
+      state.lastPointer.y = touch.clientY;
+      scheduleRender();
+    }, { passive: false });
+
+    widgetEl.addEventListener("touchend", event => {
+      state.pinchDist = 0;
+      if (!state.dragging) return;
+
+      markInteraction();
+      state.dragging = false;
+      if (hasMomentum()) scheduleRender();
+      if (state.dragMoved) return;
+      const { x, y } = changedTouchPos(event);
+      handleTap(x, y);
+    });
+
+    stageEl.addEventListener("wheel", event => {
+      if (event.target.closest(".tc-text")) return;
+      if (!event.ctrlKey && !event.metaKey) return;
+      event.preventDefault();
+      markInteraction();
+      const factor = event.deltaY < 0 ? 1.12 : 0.89;
+      state.zoom *= factor;
+      state.zoom = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, state.zoom));
+      checkAutoSpider();
+      scheduleRender();
+    }, { passive: false });
+
+    stageEl.addEventListener("dblclick", event => {
+      if (card.contains(event.target)) return;
+      markInteraction();
+      state.zoom = 1;
+      scheduleRender();
+    });
+
+    tcx.addEventListener("click", event => {
+      event.stopPropagation();
+      hideCard();
+    });
+
+    const tchandle = document.getElementById("tchandle");
+    tchandle.addEventListener("click", () => {
+      if (window.innerWidth >= 760) return;
+      card.classList.toggle("expanded");
+    });
+
+    let cardDragStartY = 0;
+    let cardDragDeltaY = 0;
+    let cardIsDragging = false;
+
+    tchandle.addEventListener("touchstart", e => {
+      if (window.innerWidth >= 760) return;
+      cardDragStartY = e.touches[0].clientY;
+      cardDragDeltaY = 0;
+      cardIsDragging = true;
+      card.style.transition = "none";
+    }, { passive: true });
+
+    tchandle.addEventListener("touchmove", e => {
+      if (!cardIsDragging) return;
+      cardDragDeltaY = e.touches[0].clientY - cardDragStartY;
+      if (cardDragDeltaY > 0) {
+        card.style.transform = `translateY(${cardDragDeltaY}px)`;
+      } else {
+        card.style.transform = "";
+      }
+    }, { passive: true });
+
+    tchandle.addEventListener("touchend", () => {
+      if (!cardIsDragging) return;
+      cardIsDragging = false;
+      card.style.transition = "";
+      card.style.transform = "";
+      const isExpanded = card.classList.contains("expanded");
+
+      if (cardDragDeltaY < -50 && !isExpanded) {
+        card.classList.add("expanded");
+      } else if (cardDragDeltaY > 100) {
+        hideCard();
+      } else if (cardDragDeltaY > 50 && isExpanded) {
+        card.classList.remove("expanded");
+      }
+    }, { passive: true });
+
+    function getRegions() {
+      return [...new Set(T.map(m => m.region))].sort();
+    }
+
+    const sectionCollapsed = {
+      region: false,
+      cert: true,
+      micro: true,
+      leadershipAcademy: true
+    };
+
+    function closePanel() {
+      rpanel.classList.remove("vis");
+      rtog.classList.remove("open");
+      rtog.setAttribute("aria-expanded", "false");
+    }
+
+    function rebuildDataUI() {
+      const regions = getRegions();
+      const prevScroll = rpanel.querySelector(".rpanel-scroll")?.scrollTop || 0;
+      rpanel.innerHTML = "";
+
+      if (window.innerWidth < 760) {
+        const mobBar = document.createElement("div");
+        mobBar.className = "rpanel-mob-bar";
+mobBar.innerHTML = '<span class="rpanel-mob-title">Filter</span><button type="button" class="rpanel-done-btn">Done</button>';
+        mobBar.querySelector(".rpanel-done-btn").addEventListener("click", closePanel);
+        rpanel.appendChild(mobBar);
+      }
+
+      const scroll = document.createElement("div");
+      scroll.className = "rpanel-scroll";
+      rpanel.appendChild(scroll);
+
+      requestAnimationFrame(() => {
+        scroll.scrollTop = prevScroll;
+      });
+
+      const resetBtn = document.createElement("button");
+resetBtn.type = "button";
+      const hasFilter = !!(state.selectedRegion || state.selectedSignatureCert || state.selectedMicroCert || state.selectedLeadershipAcademy);
+      resetBtn.className = "rpanel-reset-btn" + (hasFilter ? "" : " rpanel-reset-btn--dim");
+      resetBtn.disabled = !hasFilter;
+      resetBtn.textContent = "Reset filters";
+      resetBtn.addEventListener("click", () => {
+        state.selectedRegion = null;
+        state.selectedSignatureCert = false;
+        state.selectedMicroCert = false;
+        state.selectedLeadershipAcademy = false;
+        state.hoverId = null;
+        hideCard();
+        scheduleRender();
+        rebuildDataUI();
+      });
+
+      const regionHd = document.createElement("div");
+      regionHd.className = "rpanel-section-hd";
+      regionHd.textContent = "Browse by region";
+      if (sectionCollapsed.region) regionHd.classList.add("collapsed");
+      regionHd.addEventListener("click", () => {
+        sectionCollapsed.region = !sectionCollapsed.region;
+        regionHd.classList.toggle("collapsed");
+      });
+      scroll.appendChild(regionHd);
+
+      const regionGrid = document.createElement("div");
+      regionGrid.className = "mob-region-grid";
+
+      const allCard = document.createElement("div");
+      allCard.className = "mob-region-card mob-region-all" + (!state.selectedRegion ? " active" : "");
+      allCard.innerHTML = `<span class="mob-region-name">All regions</span><span class="mob-region-count">${T.length} members</span>`;
+      allCard.addEventListener("click", () => {
+        state.selectedRegion = null;
+        state.hoverId = null;
+        rtogLabel.textContent = "Regions";
+        hideCard();
+        closePanel();
+        scheduleRender();
+        rebuildDataUI();
+      });
+      regionGrid.appendChild(allCard);
+
+      regions.forEach(region => {
+        const count = T.filter(m => m.region === region).length;
+        const color = REGION_COLORS[region] || "#f5c518";
+        const rCard = document.createElement("div");
+        rCard.className = "mob-region-card" + (state.selectedRegion === region ? " active" : "");
+        rCard.style.setProperty("--rclr", color);
+        rCard.innerHTML = `<span class="mob-region-name">${region}</span><span class="mob-region-count">${count}</span>`;
+        rCard.addEventListener("click", () => {
+          state.selectedRegion = region;
+          state.hoverId = null;
+          rtogLabel.textContent = region;
+          hideCard();
+          const member = T.find(e => e.region === region);
+          if (member) animateToMember(member);
+          closePanel();
+          scheduleRender();
+          rebuildDataUI();
+        });
+        regionGrid.appendChild(rCard);
+      });
+
+      scroll.appendChild(regionGrid);
+
+      const FILTER_TOGGLES = [
+        {
+          label: "Signature Certification",
+          isActive: () => state.selectedSignatureCert,
+          toggle: () => {
+            const newVal = !state.selectedSignatureCert;
+            state.selectedSignatureCert = newVal;
+            state.selectedMicroCert = false;
+            state.selectedLeadershipAcademy = false;
+            state.hoverId = null;
+            hideCard();
+            if (newVal) animateToCentroid(visibleTestimonials());
+            closePanel();
+            scheduleRender();
+            rebuildDataUI();
+          }
+        },
+        {
+          label: "Micro-Certification",
+          isActive: () => state.selectedMicroCert,
+          toggle: () => {
+            const newVal = !state.selectedMicroCert;
+            state.selectedSignatureCert = false;
+            state.selectedMicroCert = newVal;
+            state.selectedLeadershipAcademy = false;
+            state.hoverId = null;
+            hideCard();
+            if (newVal) animateToCentroid(visibleTestimonials());
+            closePanel();
+            scheduleRender();
+            rebuildDataUI();
+          }
+        },
+        {
+          label: "Leadership Academy",
+          isActive: () => state.selectedLeadershipAcademy,
+          toggle: () => {
+            const newVal = !state.selectedLeadershipAcademy;
+            state.selectedSignatureCert = false;
+            state.selectedMicroCert = false;
+            state.selectedLeadershipAcademy = newVal;
+            state.hoverId = null;
+            hideCard();
+            if (newVal) animateToCentroid(visibleTestimonials());
+            closePanel();
+            scheduleRender();
+            rebuildDataUI();
+          }
+        }
+      ];
+
+      const toggleGrid = document.createElement("div");
+      toggleGrid.className = "mob-region-grid";
+
+      FILTER_TOGGLES.forEach(({ label, isActive, toggle }) => {
+        const btn = document.createElement("button");
+btn.type = "button";
+        btn.className = "mob-region-card mob-region-all" + (isActive() ? " active" : "");
+        btn.innerHTML = `<span class="mob-region-name">${label}</span>`;
+        btn.addEventListener("click", toggle);
+        toggleGrid.appendChild(btn);
+      });
+
+      scroll.appendChild(toggleGrid);
+      scroll.appendChild(resetBtn);
+
+      document.getElementById("sc").textContent = T.length;
+      document.getElementById("rc").textContent = regions.length;
+
+      const statsDiv = document.createElement("div");
+      statsDiv.className = "rpanel-stats";
+      statsDiv.innerHTML = `<div class="rpanel-stat"><span class="rpanel-stat-n">${T.length}</span><span class="rpanel-stat-l">Voices</span></div><div class="rpanel-stat"><span class="rpanel-stat-n">${regions.length}</span><span class="rpanel-stat-l">Regions</span></div>`;
+      rpanel.appendChild(statsDiv);
+    }
+
+    function positionPanel() {
+      if (window.innerWidth >= 900) return;
+      const widgetRect = widgetEl.getBoundingClientRect();
+      const buttonRect = rtog.getBoundingClientRect();
+      const panelWidth = 210;
+      const left = Math.max(12, Math.min(widgetRect.width - panelWidth - 12, buttonRect.right - widgetRect.left - panelWidth));
+      const preferredTop = buttonRect.top - widgetRect.top - 8 - rpanel.offsetHeight;
+      const fallbackTop = buttonRect.bottom - widgetRect.top + 8;
+      const top = preferredTop > 12 ? preferredTop : fallbackTop;
+      rpanel.style.left = Math.round(left) + "px";
+      rpanel.style.top = Math.round(top) + "px";
+      rpanel.style.right = "auto";
+    }
+
+    rtog.addEventListener("click", event => {
+      event.stopPropagation();
+      markInteraction();
+      if (window.innerWidth >= 900) return;
+      const isOpen = rpanel.classList.contains("vis");
+      if (isOpen) {
+        closePanel();
+      } else {
+        rpanel.classList.add("vis");
+        rtog.classList.add("open");
+        rtog.setAttribute("aria-expanded", "true");
+      }
+    });
+
+    document.addEventListener("click", event => {
+      if (window.innerWidth >= 900) return;
+      if (!rpanel.contains(event.target) && event.target !== rtog) closePanel();
+    });
+
+    rebuildDataUI();
+    window.refreshMemberVoicesUI = rebuildDataUI;
+
+    const rpaneltab = document.getElementById("rpaneltab");
+    rpaneltab.addEventListener("click", () => {
+      if (window.innerWidth < 900) return;
+      const opening = state.panelTarget === 0;
+      state.panelTarget = opening ? 1 : 0;
+      state.panelAnimStart = performance.now();
+      rpanel.classList.toggle("collapsed", !opening);
+      rpaneltab.classList.toggle("collapsed", !opening);
+      scheduleRender();
+    });
+
+    window.addEventListener("resize", resize);
+    window.addEventListener("resize", () => {
+      widgetEl.style.width = "";
+      if (rpanel.classList.contains("vis")) positionPanel();
+    });
+
+    setWidgetSize(
+      widgetEl.getBoundingClientRect().width || 1180,
+      stageEl.getBoundingClientRect().height || DEFAULT_STAGE_HEIGHT
+    );
+
+    resizeObserver.observe(stageEl);
+
+    Promise.all([
+      fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json").then(r => r.json()),
+      fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json").then(r => r.json()).catch(() => null)
+    ]).then(([world110, world50]) => {
+      atlas110 = {
+        land: topojson.feature(world110, world110.objects.land),
+        borders: topojson.mesh(world110, world110.objects.countries, (a, b) => a !== b)
+      };
+
+      if (world50) {
+        atlas50 = {
+          land: topojson.feature(world50, world50.objects.land),
+          borders: topojson.mesh(world50, world50.objects.countries, (a, b) => a !== b)
+        };
+      }
+
+      resize();
+      scheduleRender();
+      stageEl.classList.add("loaded");
+    }).catch(() => {
+      resize();
+      scheduleRender();
+      stageEl.classList.add("loaded");
+    });
+  </script>
+    </body>
+</html>
