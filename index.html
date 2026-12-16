@@ -184,8 +184,8 @@
 </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="img/bpc-nashville-stage.webp" media="(min-width:761px)" />
-  <link rel="preload" as="image" href="img/bpc-nashville-stage-1200.webp" media="(max-width:760px)" />
+  <link rel="preload" as="image" href="bpc-nashville-stage.webp" media="(min-width:761px)" />
+  <link rel="preload" as="image" href="bpc-nashville-stage-1200.webp" media="(max-width:760px)" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
   <!-- Display face, separate request so it can be removed (or fail) without affecting the other fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap" rel="stylesheet" />
@@ -931,7 +931,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
   <div class="lead">
 <div class="hero-wrap">
       <a class="hero-work" href="#projects" onclick="event.preventDefault();goSection('projects')">
-        <div class="hero-bg"><video class="reel" src="img/work-reel.mp4?v=2" poster="img/work-reel-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Work reel: On the Record with APMP podcast motion graphics, and brand identities for Murray's Plant Hire, Freshbite, Nishikigoi with Oliver, Applewise Bakery, Rizen and Midgard Greenhouse"></video></div>
+        <div class="hero-bg"><video class="reel" src="work-reel.mp4?v=2" poster="work-reel-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Work reel: On the Record with APMP podcast motion graphics, and brand identities for Murray's Plant Hire, Freshbite, Nishikigoi with Oliver, Applewise Bakery, Rizen and Midgard Greenhouse"></video></div>
         <div class="hero-cap"><span>APMP video and brand identity work</span><span>See the brand work</span></div>
       </a>
       </div>
@@ -2294,7 +2294,7 @@ html body .nm{font-weight:800}
 html body a.tl,html body #contactForm label{font-weight:500}
 
 /* Full-bleed Nashville hero */
-html body #home{position:relative;isolation:isolate;background:#0d0b0a url(img/bpc-nashville-stage.webp) 60% 40%/cover no-repeat;margin-bottom:96px}
+html body #home{position:relative;isolation:isolate;background:#0d0b0a url(bpc-nashville-stage.webp) 60% 40%/cover no-repeat;margin-bottom:96px}
 html body #home::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(10,9,8,.94) 0%,rgba(10,9,8,.86) 42%,rgba(10,9,8,.35) 64%,rgba(10,9,8,.1) 100%),linear-gradient(0deg,rgba(10,9,8,.6) 0%,rgba(10,9,8,0) 45%)}
 html body #home .hero-inner{z-index:1}
 html body #home .hero-sig #sigPath{stroke:#fff}
@@ -2310,7 +2310,7 @@ html body #home .hero-cta .btn:not(.solid){color:#fff;border-color:rgba(255,255,
 html body #home .hero-cta .btn:not(.solid):hover{background:rgba(255,255,255,.1);border-color:#fff}
 html body #home .hero-jump a{color:#fff;text-decoration-color:rgba(255,255,255,.35)}
 html body #home .hero-jump a:hover,html body #home .hero-jump a:focus-visible{color:#fff;text-decoration-color:#fff}
-@media(max-width:760px){html body #home{background-image:url(img/bpc-nashville-stage-1200.webp);background-position:72% 50%;margin-bottom:56px}html body #home::before{background:linear-gradient(0deg,rgba(10,9,8,.92) 0%,rgba(10,9,8,.7) 55%,rgba(10,9,8,.45) 100%)}}
+@media(max-width:760px){html body #home{background-image:url(bpc-nashville-stage-1200.webp);background-position:72% 50%;margin-bottom:56px}html body #home::before{background:linear-gradient(0deg,rgba(10,9,8,.92) 0%,rgba(10,9,8,.7) 55%,rgba(10,9,8,.45) 100%)}}
 
 /* Nashville results-led story */
 html body .nash-story{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:0 0 48px}
@@ -2505,8 +2505,8 @@ html body .live-i p{margin:0;font-size:15px;line-height:1.65;color:var(--body);m
 
 
     <section class="bs"><div class="bs-h"><h2>Now live</h2><p>Two member tools I designed and built, both launched during Member December.</p></div><div class="live">
-      <figure class="live-i"><video class="loopv" autoplay muted loop playsinline preload="metadata" poster="img/apmp-member-dashboard-poster.jpg" style="aspect-ratio:16/9" aria-label="Member Dashboard launch film"><source src="img/apmp-member-dashboard.mp4" type="video/mp4"></video><figcaption><h3>Member Dashboard</h3><p>A personalized home for every member, with live membership details, quick links and upcoming events in a layout they can customize and save. I also made the launch film.</p></figcaption></figure>
-      <figure class="live-i"><video class="loopv" autoplay muted loop playsinline preload="metadata" poster="img/apmp-toolkit-poster.jpg" style="aspect-ratio:4/5" aria-label="Bid, Proposal and Capture Toolkit launch post"><source src="img/apmp-toolkit.mp4" type="video/mp4"></video><figcaption><h3>Bid, Proposal &amp; Capture Toolkit</h3><p>A members-only library of interactive templates from APMP&rsquo;s Body of Knowledge, ready to search, filter and download. I also made the social launch.</p></figcaption></figure>
+      <figure class="live-i"><video class="loopv" autoplay muted loop playsinline preload="metadata" poster="apmp-member-dashboard-poster.jpg" style="aspect-ratio:16/9" aria-label="Member Dashboard launch film"><source src="apmp-member-dashboard.mp4" type="video/mp4"></video><figcaption><h3>Member Dashboard</h3><p>A personalized home for every member, with live membership details, quick links and upcoming events in a layout they can customize and save. I also made the launch film.</p></figcaption></figure>
+      <figure class="live-i"><video class="loopv" autoplay muted loop playsinline preload="metadata" poster="apmp-toolkit-poster.jpg" style="aspect-ratio:4/5" aria-label="Bid, Proposal and Capture Toolkit launch post"><source src="apmp-toolkit.mp4" type="video/mp4"></video><figcaption><h3>Bid, Proposal &amp; Capture Toolkit</h3><p>A members-only library of interactive templates from APMP&rsquo;s Body of Knowledge, ready to search, filter and download. I also made the social launch.</p></figcaption></figure>
     </div></section>
 
     <section class="bs"><div class="bs-h"><h2>Bringing the team with me</h2><p>The most useful thing I did with AI wasn&rsquo;t for my own work. I helped the whole marketing team use it well too.</p></div><div class="dir2 dir3"><div class="dir2-c"><h3>I made the case for a team plan.</h3><p>I showed our CEO what AI could do for the whole marketing team, not just design, and made the case for a shared team subscription. She approved the investment.</p></div><div class="dir2-c"><h3>We work from one shared workspace.</h3><p>I set the team up in one Claude workspace with our brand package and reusable skills built in, so everyone starts from APMP&rsquo;s standards.</p></div><div class="dir2-c in"><h3>The whole team, elevated.</h3><p>My marketing colleagues now use it for strategy, campaign planning, email campaigns, schedules and release dates.</p></div></div></section>
