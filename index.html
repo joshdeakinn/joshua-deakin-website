@@ -2346,10 +2346,18 @@ html body #home{min-height:100svh;display:flex;align-items:center;padding:0}
 html body #home .hero-inner{max-width:none;width:100%;margin:0;padding:120px max(40px,calc((100vw - 1020px)/2)) 72px}
 html body #home .hero-title{font-size:clamp(64px,12vw,230px);width:fit-content;position:relative}
 html body #home .hero-title>span{position:relative;z-index:1}
-html body #home .hero-sig{position:absolute;z-index:0;left:50%;top:26%;right:auto;width:95%;pointer-events:none}
+html body #home .hero-sig{position:absolute;z-index:2;left:50%;top:26%;right:auto;width:95%;pointer-events:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6)) drop-shadow(0 2px 3px rgba(0,0,0,.45))}
 @media(min-width:761px){html body #home .hero-title{margin-bottom:28px}}
 html body #home .hero-sub{max-width:560px;font-size:clamp(17px,1.2vw,20px)}
-@media(max-width:760px){html body #home .hero-inner{padding:112px 24px 48px}html body #home .hero-title{margin-bottom:48px}html body #home .hero-sig{left:36%;top:56%;width:88%}}
+@media(max-width:760px){html body #home .hero-inner{padding:112px 24px 48px}html body #home .hero-title{margin-bottom:.5em;font-size:clamp(56px,calc(21vw - 10px),150px)}html body #home .hero-sig{left:36%;top:52%;width:88%}}
+
+/* Phones: the photo is its own band at the top, the text sits below it on solid dark */
+html body #home .hero-tag{text-wrap:balance}
+@media(max-width:760px){
+html body #home{min-height:0;display:block;margin-bottom:56px;background:linear-gradient(180deg,rgba(13,11,10,0) 34vw,#0d0b0a 70vw) no-repeat,url(bpc-nashville-stage-1200.webp) 84% 4vw/175% auto no-repeat,#0d0b0a}
+html body #home::before{background:linear-gradient(180deg,rgba(10,9,8,.7) 0,rgba(10,9,8,0) 96px)}
+html body #home .hero-inner{padding:calc(64vw + 16px) 24px 48px}
+}
 </style>
 
     <div class="proj-stats" style="margin-bottom:60px;">
