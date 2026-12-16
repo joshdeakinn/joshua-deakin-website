@@ -29,7 +29,7 @@
   "@type": "Person",
   "name": "Joshua Deakin",
   "jobTitle": "Senior Creative Designer",
-  "description": "Senior Creative Designer working across brand identity, print, motion, video and digital since 2013. Based in Glasgow, Scotland.",
+  "description": "Senior Creative Designer in Glasgow, Scotland, designing since 2013. The only designer at APMP (Association of Proposal Management Professionals) since 2023, running brand, event identity, print, motion and video, including the annual Bid & Proposal Con (BPC).",
   "alternateName": "Joshua Deakin, Graphic Designer",
   "url": "https://www.joshuadeakin.co.uk",
   "email": "joshdeakinn@gmail.com",
@@ -59,7 +59,10 @@
     "Adobe InDesign",
     "Print Design",
     "Digital Marketing",
-    "Visual Communication"
+    "Visual Communication",
+    "Conference and Event Identity",
+    "Association Marketing",
+    "Campaign Design"
   ],
   "alumniOf": {
     "@type": "CollegeOrUniversity",
@@ -72,12 +75,117 @@
   "worksFor": {
     "@type": "Organization",
     "name": "APMP",
+    "alternateName": "Association of Proposal Management Professionals",
     "url": "https://www.apmp.org"
-    }
+  },
+  "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Multimedia Designer",
+    "occupationLocation": {
+      "@type": "Country",
+      "name": "United Kingdom"
+    },
+    "description": "Sole designer at APMP since 2023, responsible for the brand across digital, print, motion and video."
   }
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Selected work by Joshua Deakin",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "CreativeWork",
+        "name": "BPC Nashville 2025 event identity",
+        "description": "Neon-script identity, 12-post campaign, venue signage, guides and a hand-drawn gig poster for APMP's Bid & Proposal Con in Nashville. The conference sold out.",
+        "url": "https://www.joshuadeakin.co.uk/?p=bpc",
+        "creator": {
+          "@type": "Person",
+          "name": "Joshua Deakin"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "CreativeWork",
+        "name": "BPC Denver 2026 event identity",
+        "description": "Mountain-mark identity for APMP's Bid & Proposal Con in Denver, replacing an earlier badge mid-campaign.",
+        "url": "https://www.joshuadeakin.co.uk/?p=bpc",
+        "creator": {
+          "@type": "Person",
+          "name": "Joshua Deakin"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "CreativeWork",
+        "name": "APMP brand, video and publications",
+        "description": "Brand, video, podcast (On the Record with APMP), publications and member communications for APMP.",
+        "url": "https://www.joshuadeakin.co.uk/?p=apmp",
+        "creator": {
+          "@type": "Person",
+          "name": "Joshua Deakin"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "CreativeWork",
+        "name": "Murray's Plant Hire brand identity",
+        "description": "One mark with three readings: an M, a screw thread and a bolt.",
+        "url": "https://www.joshuadeakin.co.uk/?p=murrays",
+        "creator": {
+          "@type": "Person",
+          "name": "Joshua Deakin"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "CreativeWork",
+        "name": "Applewise Bakery brand identity",
+        "description": "Pie lattice and MacLeod tartan fused into a single mark.",
+        "url": "https://www.joshuadeakin.co.uk/?p=applewise",
+        "creator": {
+          "@type": "Person",
+          "name": "Joshua Deakin"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "CreativeWork",
+        "name": "Freshbite brand identity",
+        "description": "A meal-kit rebrand that is premium without the cold.",
+        "url": "https://www.joshuadeakin.co.uk/?p=freshbite",
+        "creator": {
+          "@type": "Person",
+          "name": "Joshua Deakin"
+        }
+      }
+    }
+  ]
+}
 </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="img/bpc-nashville-stage.webp" media="(min-width:761px)" />
+  <link rel="preload" as="image" href="img/bpc-nashville-stage-1200.webp" media="(max-width:760px)" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
   <!-- Display face, separate request so it can be removed (or fail) without affecting the other fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap" rel="stylesheet" />
@@ -133,8 +241,6 @@
     .hero-inner{position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:0 40px 80px;width:100%;}
 
     .hero-bg{position:absolute;inset:0;overflow:hidden;z-index:0}
-    .hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;filter:grayscale(35%);transform:scale(1.05);transition:opacity 1.8s ease-in-out,transform 9s ease-out}
-    .hero-slide.active{opacity:0.2;transform:scale(1)}
     .hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(245,245,243,0.3) 0%,transparent 40%,var(--bg) 100%);z-index:1;pointer-events:none}
     .hero-tag{font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.15em;color:var(--accent);text-transform:uppercase;margin-bottom:16px;position:relative;z-index:2}
     .hero-title{font-size:clamp(72px,14vw,180px);font-weight:900;line-height:0.9;letter-spacing:-0.03em;position:relative;z-index:2}
@@ -167,9 +273,9 @@
     #apmp-s p{font-size:16px;line-height:1.75;color:rgba(17,17,17,0.8);margin-bottom:20px;width:100%;max-width:100%}
 
     .badge{display:inline-flex;align-items:center;gap:10px;background:color-mix(in srgb,var(--accent) 10%,transparent);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);padding:10px 20px;border-radius:100px;font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.1em;color:var(--accent);margin-bottom:32px}
-    .badge-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex-shrink:0;animation:badge-pulse 2.4s ease-in-out infinite}
-    @keyframes badge-pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 50%,transparent)}60%{opacity:.7;box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 0%,transparent)}}
-@keyframes badge-ring{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 40%,transparent),0 0 0 0 color-mix(in srgb,var(--accent) 20%,transparent)}100%{box-shadow:0 0 0 8px color-mix(in srgb,var(--accent) 0%,transparent),0 0 0 16px color-mix(in srgb,var(--accent) 0%,transparent)}}
+
+    
+
     .acard{background:var(--bg);border:1px solid var(--border);padding:32px;border-radius:2px;transition:border-color .2s,transform .2s}
     .at{font-size:18px;font-weight:700;margin-bottom:8px;line-height:1.3}
     .ai{font-family:"DM Mono",monospace;font-size:11px;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
@@ -248,9 +354,9 @@
     /* Selection */
     ::selection{background:var(--accent);color:#fff}
     /* Nav availability indicator */
-    .nav-avail{display:flex;align-items:center;gap:8px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
-    .nav-avail-dot{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade80;animation:pulse-green 2.5s ease-in-out infinite}
-    @keyframes pulse-green{0%,100%{opacity:1;box-shadow:0 0 8px #4ade80}50%{opacity:.6;box-shadow:0 0 3px #4ade80}}
+
+
+    
     /* Improved form placeholder */
     ::placeholder{color:rgba(17,17,17,0.55);font-family:'DM Mono',monospace;font-size:13px;letter-spacing:.06em}
     /* Image hover overlay glow on project cards */
@@ -267,7 +373,7 @@
       .nav-logo{display:flex;align-items:center;}
       nav{background:linear-gradient(to bottom,rgba(245,245,243,0.98) 0%,rgba(245,245,243,0.7) 60%,transparent 100%);}
       #btt{display:none}
-      .nav-avail{display:none !important}
+
       /* Hide custom cursor on touch devices */
       .cursor,.cursor-ring{display:none}
       body{cursor:auto}
@@ -384,8 +490,6 @@
     .hero-title{font-size:clamp(56px,7vw,96px);line-height:.92}
     .hero-work{display:block;text-decoration:none;color:inherit;opacity:0;animation:fadeIn 1s ease .3s forwards}
     .hero-bg{position:relative;inset:auto;aspect-ratio:4/3;background:var(--surface)}
-    .hero-slide{filter:none}
-    .hero-slide.active{opacity:1}
     .hero-cap{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
     .hero-cap span{transition:color .2s}
     .hero-cap span:last-child{color:var(--accent);white-space:nowrap}
@@ -433,7 +537,7 @@
     .hero-tag,.hero-title{position:relative;z-index:2}
     .hero-sig #sigPath{stroke:var(--accent)}
     .hero-sig g path{fill:var(--accent)}
-    .hero-tag{margin:0;color:var(--muted);max-width:340px;line-height:1.9}
+    .hero-tag{margin:0;color:var(--muted);line-height:1.9}
     .hero-title{font-family:var(--display);font-weight:800;font-size:clamp(64px,11.5vw,168px);line-height:.9;letter-spacing:-.03em;text-transform:uppercase}
     .hero-row{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px 64px}
     .hero-sub{margin:0;flex:1 1 360px;max-width:520px;font-size:18px;line-height:1.65;color:var(--body)}
@@ -665,11 +769,6 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
     .hero-sig #sigPath{pointer-events:stroke}
     /* Hero slideshow: 16:9 frame that eases to square for the (square) trailer slide */
     .hero-wrap{position:relative;container-type:inline-size}
-    .hero-sound{position:absolute;top:14px;right:calc(21.875cqw + 14px);z-index:3;padding:9px 14px;border:none;border-radius:999px;background:rgba(17,17,17,.72);color:#fff;font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s ease-out,background .2s}
-    .hero-work.sq + .hero-sound{opacity:1;pointer-events:auto;transition-delay:.6s,0s}
-    .hero-sound:active{transform:scale(.97)}
-    @media(hover:hover) and (pointer:fine){.hero-sound:hover{background:rgba(17,17,17,.9)}}
-    @media(max-width:600px){.hero-sound{top:8px;right:calc(21.875cqw + 8px);padding:7px 10px;font-size:10px}}
     .lead .hero-bg{aspect-ratio:16/9;width:100%;height:56.25cqw;margin:0 auto;transition:width .9s cubic-bezier(0.65,0,0.35,1)}
     .lead .hero-cap{width:100%;margin-left:auto;margin-right:auto;transition:width .9s cubic-bezier(0.65,0,0.35,1)}
     .hero-work.sq .hero-bg,.hero-work.sq .hero-cap{width:56.25cqw}
@@ -831,17 +930,9 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
   </div>
   <div class="lead">
 <div class="hero-wrap">
-      <a class="hero-work" id="heroWork" href="?p=bpc" data-p="bpc" onclick="cardNav(event,this.dataset.p)">
-        <div class="hero-bg" id="heroBg">
-          <div class="hero-slide" data-p="bpc" data-title="Bid &amp; Proposal Con" data-bg="img/bid-proposal-con.webp"></div>
-          <div class="hero-slide" data-p="murrays" data-title="Murray's Plant Hire" data-bg="murrays-5.webp"></div>
-          <div class="hero-slide" data-p="applewise" data-title="Applewise Bakery" data-bg="img/applewise-bakery.webp"></div>
-          <div class="hero-slide" data-p="freshbite" data-title="Freshbite" data-bg="img/freshbite.webp"></div>
-          <div class="hero-slide" data-p="nishikigoi" data-title="Nishikigoi with Oliver" data-bg="img/nishikigoi-with-oliver.webp"></div>
-          <div class="hero-slide" data-p="midgard" data-title="Midgard Greenhouse &amp; Nursery" data-bg="img/midgard-greenhouse-nursery.webp"></div>
-          <div class="hero-slide" data-p="rizen" data-title="Rizen" data-bg="img/rizen.webp"></div>
-        </div>
-        <div class="hero-cap"><span id="heroCap">Bid &amp; Proposal Con</span><span>View project</span></div>
+      <a class="hero-work" href="#projects" onclick="event.preventDefault();goSection('projects')">
+        <div class="hero-bg"><video class="reel" src="img/work-reel.mp4?v=2" poster="img/work-reel-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Work reel: On the Record with APMP podcast motion graphics, and brand identities for Murray's Plant Hire, Freshbite, Nishikigoi with Oliver, Applewise Bakery, Rizen and Midgard Greenhouse"></video></div>
+        <div class="hero-cap"><span>APMP video and brand identity work</span><span>See the brand work</span></div>
       </a>
       </div>
   </div>
@@ -849,17 +940,16 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
     <div class="inner">
       <div class="apmp-head">
         <div>
-          <div class="sl">Multimedia Designer at APMP since 2023</div>
-          <h2 class="sh">I design everything APMP puts its name on.</h2>
+                    <h2 class="sh">I design everything APMP puts its name on.</h2>
         </div>
         <div>
-          <p>One designer, six disciplines: brand, video, publications, signage, digital campaigns and member experience, across marketing, events and membership.</p>
+          <p>Since 2023 I've been APMP's only designer, across six disciplines: brand, video, publications, signage, digital campaigns and member experience.</p>
           <div class="statrow">
             <div><b>900 &rarr; 1,350</b><span>BPC attendees in two years</span></div>
-            <div><b>100%+</b><span>YouTube subscriber growth</span></div>
+            <div><b>2x</b><span>YouTube subscribers</span></div>
             
           </div>
-          <button class="btn" style="margin-top:32px;" onclick="showProj('apmp')">Full APMP case study &rarr;</button>
+          <button class="btn" style="margin-top:32px;" onclick="showProj('apmp')">Full APMP case study</button>
         </div>
       </div>
       <div class="pg">
@@ -878,7 +968,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       <div class="bld-t reveal">
         <h2 class="sh">Beyond the mockup.</h2>
         <p>I design every product end to end. AI helps me turn those designs into working products, so more ideas make it off the page, for me and the teams I work with.</p>
-        <a class="btn" href="?p=ai" onclick="cardNav(event,'ai')">See how I build &rarr;</a>
+        <a class="btn" href="?p=ai" onclick="cardNav(event,'ai')">See how I build</a>
       </div>
       <div class="bld-v bld-one reveal" style="transition-delay:.12s">
         <a href="?p=ai" onclick="cardNav(event,'ai')" aria-label="See how I build: the Modern Leadership Summit 2027 event page"><div class="bw" style="--end:-77.17%"><div class="bw-bar" aria-hidden="true"><i></i><i></i><i></i><span>apmp.org</span></div><div class="bw-v"><img src="ai-now-scroll.webp" alt="Scrolling preview of the Modern Leadership Summit 2027 event page" loading="lazy" style="--ar:794/2174"></div></div></a>
@@ -901,6 +991,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
     <div class="ag">
       <div class="reveal">
         <h2 class="sh">Obsessed with why things look the way they do.</h2>
+        <p>I'm a senior creative designer based in Glasgow, Scotland. Since 2023 I've been the only designer at APMP, the Association of Proposal Management Professionals, running its brand across digital, print, motion and video, including a new identity every year for Bid &amp; Proposal Con, its annual conference. Before that I spent four years at Park's Motor Group, designing for 27 automotive brands.</p>
         <p>It started with a game cover. At 14, the Saints Row box showed me that a single image could tell you a whole world before you'd opened it. I've been chasing that ever since.</p>
         
         <p>Outside work, I'm the person who finishes a show and falls into four hours of theory breakdowns: film edits, typefaces, whatever's new in VR. To switch off, I get out on my Kawasaki and let Scotland do the rest.</p>
@@ -969,12 +1060,12 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
         <div class="edesc">Mascot logos and brand identities for eSports teams: paying clients and live deadlines while I was still studying.</div>
       </div>
     </div>
-    <a class="btn reveal" href="Joshua Deakin - Designer - CV.pdf" download style="margin-top:32px;text-decoration:none;">Download CV &darr;</a>
+    <a class="btn reveal" href="Joshua Deakin - Designer - CV.pdf" download style="margin-top:32px;text-decoration:none;">Download CV</a>
   </section>
   <div class="divider"></div>
   <section id="contact">
     <h2 class="sh reveal" style="transition-delay:.08s">Let's talk.</h2>
-    <p class="csub reveal" style="transition-delay:.16s">Whether it's a project, a collaboration, or just a conversation about design - I'm always happy to connect.</p>
+    <p class="csub reveal" style="transition-delay:.16s">Tell me about the project, or the problem you're trying to solve.</p>
     <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="reveal" style="transition-delay:.24s;max-width:560px;margin:0 auto;text-align:left;">
       <input type="hidden" name="form-name" value="contact">
       <p style="display:none;"><input name="bot-field"></p>
@@ -1016,7 +1107,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
 
     <!-- Stats -->
     <div class="proj-stats" id="apmp-stats">
-      <div class="proj-stat"><div class="proj-stat-n" data-target="100" data-suffix="%+">100%+</div><div class="proj-stat-l">YouTube subscriber growth</div></div>
+      <div class="proj-stat"><div class="proj-stat-n" data-target="2" data-suffix="x">2x</div><div class="proj-stat-l">YouTube subscribers</div></div>
       <div class="proj-stat"><div class="proj-stat-n" data-target="2" data-suffix="">2</div><div class="proj-stat-l">Industry awards - Association Trends</div></div>
       <div class="proj-stat"><div class="proj-stat-n">6</div><div class="proj-stat-l">Disciplines - sole designer across all</div></div>
     </div>
@@ -1151,7 +1242,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
     <section class="bs" id="apmp-bpc">
       <div class="bs-h">
         <div><h2>Bid &amp; Proposal Con.</h2></div>
-        <div><p style="margin-bottom:24px">APMP's annual conference for 1,350 people. A new identity every year, carried through social, email, web, print and the venue itself.</p><button class="btn" onclick="window._navBackPage='apmp';showProj('bpc')">Open the BPC case study &rarr;</button></div>
+        <div><p style="margin-bottom:24px">APMP's annual conference for 1,350 people. A new identity every year, carried through social, email, web, print and the venue itself.</p><button class="btn" onclick="window._navBackPage='apmp';showProj('bpc')">Open the BPC case study</button></div>
       </div>
       <a class="bb" href="?p=bpc" onclick="window._navBackPage='apmp';cardNav(event,'bpc')" aria-label="Open the BPC case study"><img class="a" src="BPC%20Denver%202026%20Fine%20Focus%20Studios%20(2).jpg" loading="lazy" alt="BPC attendees at the ribbon wall, Denver 2026" style="--ar:1024/683"><img class="b" src="bpc-nash-poster.jpg" loading="lazy" alt="BPC Nashville 2025 gig poster" style="--ar:1000/1410"><img class="" src="BPCDen.png" loading="lazy" alt="BPC Denver 2026 identity" style="--ar:1601/1200"><img class="" src="dub-c08.jpg" loading="lazy" alt="BPC Dublin countdown post in Irish" style="--ar:760/760"><img class="" src="nash-c11.jpg" loading="lazy" alt="BPC Nashville sold out post" style="--ar:760/760"><img class="" src="den-cd4.jpg" loading="lazy" alt="BPC Denver four weeks to go post" style="--ar:760/948"></a>
     </section>
@@ -1625,6 +1716,12 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
           <div class="ev-logo"><img src="BPCNas.png" loading="lazy" alt="BPC Nashville 2025 event logo" onclick="openLightbox(this.src)" style="--ar:1601/1200"></div>
           <div><div class="ev-meta">BPC Nashville, 2025</div><h3>Nashville</h3><p>Music City: a neon-script mark, and a gig poster that became the talk of the exhibitor hall.</p></div>
         </div>
+        <div class="nash-story" aria-label="Nashville in four steps">
+          <div><h4>The brief</h4><p>Make APMP's flagship conference feel like Nashville while staying unmistakably APMP, and fill the room.</p></div>
+          <div><h4>The idea</h4><p>Treat BPC like a show in Music City: a neon-script mark, a wood-and-neon system, and a gig poster in the tradition of Hatch Show Print.</p></div>
+          <div><h4>What I made</h4><p>The identity, a 12-post campaign, the neon logo reveal and announcement film, venue signage from wayfinding to the main stage, and 30 pages of speaker and exhibitor guides.</p></div>
+          <div class="r"><h4>What happened</h4><p>BPC sold out, making Nashville APMP's most successful BPC to date. The limited-run poster turned into a hunt across the exhibitor hall, and attendees asked me to sign theirs.</p></div>
+        </div>
         <div class="bx-tabs sub" role="tablist" aria-label="Nashville chapters">
         <button role="tab" aria-selected="true" data-t="story"><b>01</b>The poster</button>
         <button role="tab" aria-selected="false" data-t="cmp"><b>02</b>Campaign</button>
@@ -1731,7 +1828,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
               <figure class="bpc-f "><img src="den-before-presenter.jpg" loading="lazy" alt="Original BPC Denver identity, call for presenters" onclick="openLightbox(this.src)" style="--ar:800/800"><figcaption><b>Before</b>call for presenters</figcaption></figure>
               <figure class="bpc-f "><img src="den-before-attending.jpg" loading="lazy" alt="Original BPC Denver identity, I am attending" onclick="openLightbox(this.src)" style="--ar:800/800"><figcaption><b>Before</b>I am attending</figcaption></figure>
             </div>
-            <figure class="bpc-f "><img src="bpc-denver-concept1.jpg" loading="lazy" alt="BPC Denver rebrand, the mountain mark" onclick="openLightbox(this.src)" style="--ar:800/428"><figcaption><b>After</b>the mountain mark, taken forward</figcaption></figure>
+            <figure class="bpc-f wipe"><img src="bpc-denver-concept1.jpg" loading="lazy" alt="BPC Denver rebrand, the mountain mark" onclick="openLightbox(this.src)" style="--ar:800/428"><figcaption><b>After</b>the mountain mark, taken forward</figcaption></figure>
             <figure class="bpc-f " style="width:min(100%,360px)"><img src="bpc-denver-concept2.jpg" loading="lazy" alt="BPC Denver rebrand concept 2, Red Rocks badge" onclick="openLightbox(this.src)" style="--ar:800/428"><figcaption>Also explored: a Red Rocks badge</figcaption></figure>
           </div>
         </div>
@@ -1963,13 +2060,13 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
   <div class="pbody" style="padding-top:48px;">
     <style>
       /* Accordion toggle */
-      .proc-toggle{display:flex;align-items:center;gap:14px;cursor:pointer;width:100%;background:color-mix(in srgb,var(--accent) 6%,transparent);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-left:3px solid var(--accent);padding:20px 28px;margin-bottom:64px;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);transition:background .25s,border-color .25s,box-shadow .25s;box-shadow:0 0 24px color-mix(in srgb,var(--accent) 8%,transparent);position:relative}
-      .proc-toggle:hover{background:color-mix(in srgb,var(--accent) 12%,transparent);border-color:color-mix(in srgb,var(--accent) 70%,transparent);box-shadow:0 0 32px color-mix(in srgb,var(--accent) 18%,transparent)}
-      .proc-toggle-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex-shrink:0;position:relative}
-      .proc-toggle-dot::before{content:'';position:absolute;inset:-4px;border-radius:50%;background:var(--accent);opacity:.35;animation:proc-pulse 2s ease-out infinite}
-      @keyframes proc-pulse{0%{transform:scale(1);opacity:.35}70%{transform:scale(2.2);opacity:0}100%{transform:scale(1);opacity:0}}
-      .proc-toggle-caret{margin-left:auto;font-size:14px;transition:transform .35s ease;display:inline-block}
-      .proc-toggle.open .proc-toggle-caret{transform:rotate(180deg)}
+
+
+
+
+      
+
+
       /* Accordion body */
       .proc-body{overflow:hidden;max-height:0;transition:max-height .45s cubic-bezier(0.23,1,0.32,1)}
       .proc-section{margin-bottom:96px}
@@ -1983,31 +2080,31 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       .proc-brief-title{font-size:clamp(18px,2.2vw,24px);font-weight:900;letter-spacing:-0.02em;line-height:1.2;margin-bottom:16px;font-family:'Poppins',sans-serif}
       .proc-brief-body{font-size:15px;line-height:1.75;color:rgba(17,17,17,0.72)}
       /* Directions */
-      .proc-dirs{display:grid;grid-template-columns:1fr 1fr;gap:2px}
-      .proc-dir{padding:36px;position:relative;overflow:hidden;transition:opacity .35s ease,border-color .25s ease}
-      .proc-dir.rejected{background:var(--surface);border:1px solid var(--border);opacity:1}
-      .proc-dir.chosen{background:var(--bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);border-left:3px solid var(--accent);opacity:1}
+
+
+
+
       /* Hover - hovering one dims the other */
-      .proc-dirs:has(.proc-dir.rejected:hover) .proc-dir.chosen{opacity:0.35}
-      .proc-dirs:has(.proc-dir.chosen:hover) .proc-dir.rejected{opacity:0.35}
-      .proc-dir.rejected:hover{border-color:rgba(17,17,17,0.15)}
-      .proc-dir.chosen:hover{border-color:color-mix(in srgb,var(--accent) 50%,transparent)}
-      .proc-dir-status{display:inline-flex;align-items:center;gap:8px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:24px;padding:6px 12px}
-      .proc-dir.rejected .proc-dir-status{background:rgba(17,17,17,0.04);color:rgba(17,17,17,0.62)}
-      .proc-dir.chosen .proc-dir-status{background:color-mix(in srgb,var(--accent) 8%,transparent);color:var(--accent)}
-      .proc-dir-indicator{width:6px;height:6px;border-radius:50%;flex-shrink:0}
-      .proc-dir.rejected .proc-dir-indicator{background:rgba(17,17,17,0.62)}
-      .proc-dir.chosen .proc-dir-indicator{background:var(--accent);box-shadow:0 0 6px var(--accent)}
-      .proc-dir-title{font-size:18px;font-weight:700;margin-bottom:12px;line-height:1.3}
-      .proc-dir.rejected .proc-dir-title{color:rgba(17,17,17,0.7)}
-      .proc-dir.chosen .proc-dir-title{color:var(--ink)}
-      .proc-dir-body{font-size:15px;line-height:1.75}
-      .proc-dir.rejected .proc-dir-body{color:rgba(17,17,17,0.62)}
-      .proc-dir.chosen .proc-dir-body{color:rgba(17,17,17,0.8)}
-      .proc-dir-verdict{margin-top:24px;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding-top:20px;border-top:1px solid var(--border)}
-      .proc-dir.rejected .proc-dir-verdict{color:rgba(17,17,17,0.62)}
-      .proc-dir.chosen .proc-dir-verdict{color:var(--accent)}
-      .proc-dir-ghost{font-family:'DM Mono',monospace;font-size:100px;font-weight:900;position:absolute;bottom:-20px;right:16px;line-height:1;pointer-events:none;user-select:none;opacity:0.035}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
       /* The Call */
       .proc-call{background:var(--surface);border:1px solid var(--border);border-top:2px solid var(--accent);padding:56px 48px;position:relative;overflow:hidden}
       .proc-call-tag{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:28px}
@@ -2017,8 +2114,8 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       .proc-call-bg{position:absolute;top:-40px;right:-20px;font-size:220px;font-weight:900;font-family:'Poppins',sans-serif;color:color-mix(in srgb,var(--accent) 3%,transparent);line-height:1;pointer-events:none;user-select:none;letter-spacing:-0.05em}
       @media(max-width:768px){
         .proc-brief{grid-template-columns:1fr}
-        .proc-dirs{grid-template-columns:1fr}
-        .proc-dir.chosen{border-left:3px solid var(--accent);border-top:1px solid color-mix(in srgb,var(--accent) 25%,transparent)}
+
+
         .proc-call{padding:36px 28px}
         .proc-call-bg{font-size:120px;top:-10px}
       }
@@ -2111,7 +2208,6 @@ html body .hero-jump span{font-family:"Poppins",sans-serif;text-transform:none;l
 /* Touch targets: at least 44px */
 html body a.tl{min-height:44px}
 html body .menu-cv{min-height:44px;display:inline-flex;align-items:center}
-html body .hero-sound{min-height:44px;min-width:44px}
 html body .nav-logo{min-height:44px}
 html body #apmp #apmpJump.bx-tabs button{min-height:44px}
 .swatches button{position:relative}
@@ -2124,7 +2220,7 @@ html body .swatches{gap:16px}
   #projects .ix img{flex:none;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;margin-bottom:12px;transition:transform 300ms cubic-bezier(.23,1,.32,1)}
   #projects .ix .n{flex:none;font-size:22px}
   #projects .ix .d{flex:none;font-size:15px}
-  #projects .ix .t{order:-1;margin-top:0}
+  #projects .ix .t{order:3;margin-top:0}
 }
 @media(min-width:1024px){#projects div.reveal{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:761px) and (hover:hover) and (pointer:fine){#projects .ix:hover img{transform:translateY(-4px)}#projects .ix:hover .n{color:var(--accent)}}
@@ -2185,6 +2281,58 @@ html body #bpc .bx-tabs.sub button b{display:none}
 
 /* More work replaces back/next on case studies */
 html body .proj-page .pnav{display:none}
+
+/* unslop polish */
+html body .btn.solid{box-shadow:none}
+html body .hero-row{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:32px}
+html body .hero-row>*{flex:none}
+html body .hero-jump{gap:4px 20px;margin-top:32px}
+html body .hero-jump a{padding:0;border:0;border-radius:0;background:none;font-weight:500;color:var(--body);text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:4px}
+html body .hero-jump a:hover,html body .hero-jump a:focus-visible{color:var(--accent);text-decoration-color:currentColor}
+html body .reveal,html body .pc{opacity:1;transform:none}
+html body .nm{font-weight:800}
+html body a.tl,html body #contactForm label{font-weight:500}
+
+/* Full-bleed Nashville hero */
+html body #home{position:relative;isolation:isolate;background:#0d0b0a url(img/bpc-nashville-stage.webp) 60% 40%/cover no-repeat;margin-bottom:96px}
+html body #home::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(10,9,8,.94) 0%,rgba(10,9,8,.86) 42%,rgba(10,9,8,.35) 64%,rgba(10,9,8,.1) 100%),linear-gradient(0deg,rgba(10,9,8,.6) 0%,rgba(10,9,8,0) 45%)}
+html body #home .hero-inner{z-index:1}
+html body #home .hero-sig #sigPath{stroke:#fff}
+html body #home .hero-sig g path{fill:#fff}
+html body #home .hero-sig{opacity:.92}
+@media(min-width:761px){html body #home .hero-sig{top:330px;right:2%;width:64%}}
+@media(max-width:760px){html body #home .hero-sig{top:292px;right:-8%;width:74%}html body #home .hero-title{margin-bottom:56px}}
+html body nav{background:var(--bg)}
+html body #home .hero-title{color:#fff}
+html body #home .hero-tag,html body #home .hero-jump span{color:rgba(255,255,255,.72)}
+html body #home .hero-sub{color:rgba(255,255,255,.88)}
+html body #home .hero-cta .btn:not(.solid){color:#fff;border-color:rgba(255,255,255,.6);background:transparent}
+html body #home .hero-cta .btn:not(.solid):hover{background:rgba(255,255,255,.1);border-color:#fff}
+html body #home .hero-jump a{color:#fff;text-decoration-color:rgba(255,255,255,.35)}
+html body #home .hero-jump a:hover,html body #home .hero-jump a:focus-visible{color:#fff;text-decoration-color:#fff}
+@media(max-width:760px){html body #home{background-image:url(img/bpc-nashville-stage-1200.webp);background-position:72% 50%;margin-bottom:56px}html body #home::before{background:linear-gradient(0deg,rgba(10,9,8,.92) 0%,rgba(10,9,8,.7) 55%,rgba(10,9,8,.45) 100%)}}
+
+/* Nashville results-led story */
+html body .nash-story{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:0 0 48px}
+html body .nash-story>div{border-top:1px solid var(--border);padding-top:16px}
+html body .nash-story>div.r{border-top:2px solid var(--accent)}
+html body .nash-story h4{font-family:"Poppins",sans-serif;font-size:15px;font-weight:600;color:var(--ink);margin:0 0 8px}
+html body .nash-story p{margin:0;font-size:15px;line-height:1.65;color:var(--body)}
+@media(max-width:1023px){html body .nash-story{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){html body .nash-story{grid-template-columns:1fr;gap:20px}}
+
+/* After image wipes in once, left to right */
+@media(prefers-reduced-motion:no-preference){html body .bpc-f.wipe img{clip-path:inset(0 100% 0 0);transition:clip-path 700ms cubic-bezier(0.23,1,0.32,1)}html body .bpc-f.wipe.in img{clip-path:inset(0 0 0 0)}}
+html body .hero-bg video.reel{display:block;width:100%;height:100%;object-fit:cover}
+
+/* AI page: Now live pair, equal heights (16:9 beside 4:5) */
+html body .live{display:grid;grid-template-columns:2.22fr 1fr;gap:24px;align-items:start}
+html body .live-i{margin:0}
+html body .live-i video{display:block;width:100%;border-radius:var(--r);background:#0b1b2e}
+html body .live-i figcaption{margin-top:16px}
+html body .live-i h3{font-size:20px;margin:0 0 6px}
+html body .live-i p{margin:0;font-size:15px;line-height:1.65;color:var(--body);max-width:560px}
+@media(max-width:760px){html body .live{grid-template-columns:1fr;gap:40px}html body .live-i:last-child video{max-width:360px}}
 </style>
 
     <div class="proj-stats" style="margin-bottom:60px;">
@@ -2344,19 +2492,26 @@ html body .proj-page .pnav{display:none}
     </div>
   </div>
   <div class="pbody" style="padding-top:48px;">
-    <section class="bs" style="border-top:0;padding-top:0"><div class="bs-h"><h2>How I work</h2><p>AI is part of my day, not the centre of it. Every step has an owner, and the design is always mine.</p></div>
+    <section class="bs" style="border-top:0;padding-top:0"><div class="bs-h"><h2>How I work</h2><p>AI is part of my day, not the center of it. Every step has an owner, and the design is always mine.</p></div>
     <ol class="flow" aria-label="How a project moves from idea to launch">
       <li><h3>Idea</h3><p class="fl-who">Me + ChatGPT</p><p>Directions explored fast, with a sparring partner.</p></li>
       <li class="key"><h3>Design</h3><p class="fl-who">Me</p><p>Every layout, type choice and detail. This part is all mine.</p></li>
       <li><h3>Build</h3><p class="fl-who">Me + Claude</p><p>My designs turned into working code.</p></li>
       <li><h3>Live</h3><p class="fl-who">With APMP&rsquo;s team</p><p>Refined with feedback from the team and leadership, then launched.</p></li>
     </ol>
-    <div class="dir2 dir3"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Before</div><h3>Some ideas stayed on the page.</h3><p>APMP&rsquo;s website runs on a platform with strict technical limits. Interactive features needed time and budget the team didn&rsquo;t always have, so good ideas often stopped at a static design.</p></div><div class="dir2-c"><div class="bp-k">Now</div><h3>Design it, then build it.</h3><p>I still design everything the way I always have. Then AI helps me turn those designs into working pages, so web and event pages that took days upon days now take a fraction of the time. I&rsquo;m taking the same approach to new member tools, from mockup to something members actually use.</p></div><div class="dir2-c in"><div class="bp-k">What doesn&rsquo;t change</div><h3>The judgement is mine.</h3><p>AI never decides what&rsquo;s good. I review every output against the design, fix what&rsquo;s off and throw away what doesn&rsquo;t meet the bar.</p></div></div><div class="ba"><div class="ba-h"><div class="bp-k">Building on what worked</div><h3>A website you visit, grown into a membership that knows you.</h3><p class="ba-i">APMP&rsquo;s event template has served members reliably for years: clear, consistent and easy to maintain. It gave me a solid foundation. My aim was to keep everything that worked and build on it.</p></div><div class="bw-pair"><figure class="bw-f is-before"><div class="bw" style="--end:-73.26%"><div class="bw-bar" aria-hidden="true"><i></i><i></i><i></i><span>apmp.org</span></div><div class="bw-v"><img src="ai-before-scroll.webp" alt="Scrolling preview of an APMP event page built on the established event template" loading="lazy" style="--ar:794/1856"></div></div><figcaption><b>The foundation</b>APMP&rsquo;s established event template</figcaption></figure><figure class="bw-f is-now"><div class="bw" style="--end:-77.17%"><div class="bw-bar" aria-hidden="true"><i></i><i></i><i></i><span>apmp.org</span></div><div class="bw-v"><img src="ai-now-scroll.webp" alt="Scrolling preview of the redesigned Modern Leadership Summit 2027 event page" loading="lazy" style="--ar:794/2174"></div></div><figcaption><b>Built on it</b>Modern Leadership Summit 2027</figcaption></figure></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">The foundation</div><h3>Clear and reliable, built to repeat.</h3><ul class="ba-l"><li>All the key event details in one place</li><li>Straightforward registration links</li><li>Pricing and policies set out clearly</li><li>One consistent layout across events</li></ul></div><div class="dir2-c in"><div class="bp-k">Built on it</div><h3>A page that knows you.</h3><ul class="ba-l"><li>Greets you by name</li><li>Recognises when you&rsquo;ve registered</li><li>Adds the event to your calendar in one click</li><li>Interactive, modern UI throughout</li></ul></div></div><p class="ba-f">The content and structure stayed. What&rsquo;s new is how personal and interactive it feels. I&rsquo;m bringing this to event pages, the homepage and Member Home, so APMP feels less like a website you go to and more like a membership that fits into your life.</p></div></section>
+    <div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Before</div><h3>Some ideas stayed on the page.</h3><p>APMP&rsquo;s website runs on a platform with strict technical limits. Interactive features needed time and budget the team didn&rsquo;t always have, so good ideas often stopped at a static design.</p></div><div class="dir2-c"><div class="bp-k">Now</div><h3>Design it, then build it.</h3><p>I still design everything the way I always have. Then AI helps me turn those designs into working pages, so web and event pages that took days upon days now take a fraction of the time. AI never decides what&rsquo;s good: I review every output, fix what&rsquo;s off and throw away what doesn&rsquo;t meet the bar.</p></div></div></section>
+
+    <section class="bs"><div class="bs-h"><h2>Event pages that know you</h2><p>APMP&rsquo;s event template has served members reliably for years: clear, consistent and easy to maintain. I kept everything that worked and built on it.</p></div><div class="ba" style="margin-top:0"><div class="bw-pair"><figure class="bw-f is-before"><div class="bw" style="--end:-73.26%"><div class="bw-bar" aria-hidden="true"><i></i><i></i><i></i><span>apmp.org</span></div><div class="bw-v"><img src="ai-before-scroll.webp" alt="Scrolling preview of an APMP event page built on the established event template" loading="lazy" style="--ar:794/1856"></div></div><figcaption><b>The foundation</b>APMP&rsquo;s established event template</figcaption></figure><figure class="bw-f is-now"><div class="bw" style="--end:-77.17%"><div class="bw-bar" aria-hidden="true"><i></i><i></i><i></i><span>apmp.org</span></div><div class="bw-v"><img src="ai-now-scroll.webp" alt="Scrolling preview of the redesigned Modern Leadership Summit 2027 event page" loading="lazy" style="--ar:794/2174"></div></div><figcaption><b>Built on it</b>Modern Leadership Summit 2027</figcaption></figure></div><div class="dir2"><div class="dir2-c out"><h3>Clear and reliable, built to repeat.</h3><ul class="ba-l"><li>All the key event details in one place</li><li>Straightforward registration links</li><li>Pricing and policies set out clearly</li><li>One consistent layout across events</li></ul></div><div class="dir2-c in"><h3>A page that knows you.</h3><ul class="ba-l"><li>Greets you by name</li><li>Recognizes when you&rsquo;ve registered</li><li>Adds the event to your calendar in one click</li><li>Interactive, modern UI throughout</li></ul></div></div><p class="ba-f">The content and structure stayed. What&rsquo;s new is how personal and interactive it feels. The same thinking now runs through the Member Dashboard, so APMP feels less like a website you visit and more like a membership that fits into your life.</p></div></section>
 
 
-    <section class="bs"><div class="bs-h"><h2>Bringing the team with me</h2><p>The most useful thing I did with AI wasn&rsquo;t for my own work. I helped the whole marketing team use it well too.</p></div><div class="dir2 dir3"><div class="dir2-c"><div class="bp-k">The pitch</div><h3>I made the case for a team plan.</h3><p>I showed our CEO what AI could do for the whole marketing team, not just design, and made the case for a shared team subscription. She approved the investment.</p></div><div class="dir2-c"><div class="bp-k">The setup</div><h3>We work from one shared workspace.</h3><p>I set the team up in one Claude workspace with our brand package and reusable skills built in, so everyone starts from APMP&rsquo;s standards.</p></div><div class="dir2-c in"><div class="bp-k">The result</div><h3>The whole team, elevated.</h3><p>My marketing colleagues now use it for strategy, campaign planning, email campaigns, schedules and release dates.</p></div></div></section>
+    <section class="bs"><div class="bs-h"><h2>Now live</h2><p>Two member tools I designed and built, both launched during Member December.</p></div><div class="live">
+      <figure class="live-i"><video class="loopv" autoplay muted loop playsinline preload="metadata" poster="img/apmp-member-dashboard-poster.jpg" style="aspect-ratio:16/9" aria-label="Member Dashboard launch film"><source src="img/apmp-member-dashboard.mp4" type="video/mp4"></video><figcaption><h3>Member Dashboard</h3><p>A personalized home for every member, with live membership details, quick links and upcoming events in a layout they can customize and save. I also made the launch film.</p></figcaption></figure>
+      <figure class="live-i"><video class="loopv" autoplay muted loop playsinline preload="metadata" poster="img/apmp-toolkit-poster.jpg" style="aspect-ratio:4/5" aria-label="Bid, Proposal and Capture Toolkit launch post"><source src="img/apmp-toolkit.mp4" type="video/mp4"></video><figcaption><h3>Bid, Proposal &amp; Capture Toolkit</h3><p>A members-only library of interactive templates from APMP&rsquo;s Body of Knowledge, ready to search, filter and download. I also made the social launch.</p></figcaption></figure>
+    </div></section>
 
-    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-tag">The Call</div><div class="proc-call-quote">AI hasn&rsquo;t replaced my design skills. It&rsquo;s let me take them further than a static mockup.</div><p class="proc-call-body">AI doesn't do my designing. It helps me build what I've designed, so more of my ideas reach the people they're meant for.</p></div>
+    <section class="bs"><div class="bs-h"><h2>Bringing the team with me</h2><p>The most useful thing I did with AI wasn&rsquo;t for my own work. I helped the whole marketing team use it well too.</p></div><div class="dir2 dir3"><div class="dir2-c"><h3>I made the case for a team plan.</h3><p>I showed our CEO what AI could do for the whole marketing team, not just design, and made the case for a shared team subscription. She approved the investment.</p></div><div class="dir2-c"><h3>We work from one shared workspace.</h3><p>I set the team up in one Claude workspace with our brand package and reusable skills built in, so everyone starts from APMP&rsquo;s standards.</p></div><div class="dir2-c in"><h3>The whole team, elevated.</h3><p>My marketing colleagues now use it for strategy, campaign planning, email campaigns, schedules and release dates.</p></div></div></section>
+
+    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">AI hasn&rsquo;t replaced my design skills. It&rsquo;s let me take them further than a static mockup.</div><p class="proc-call-body">AI doesn't do my designing. It helps me build what I've designed, so more of my ideas reach the people they're meant for.</p></div>
   </div>
   <div class="pnav"><button class="pnb" onclick="showProj('apmp')"><div class="pnl">&larr; Previous</div><div class="pnt">APMP</div></button><button class="pnb r" onclick="showProj('bpc')"><div class="pnl">Next &rarr;</div><div class="pnt">Bid &amp; Proposal Con</div></button></div>
   <footer><span>&copy; <span class="yr">2026</span> Joshua Deakin</span><span>Senior Creative Designer, Glasgow</span></footer>
@@ -2427,7 +2582,10 @@ html body .proj-page .pnav{display:none}
     const page = document.getElementById(pageId);
     if (!page) return;
     const counters = page.querySelectorAll('.proj-stat-n[data-target]');
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     counters.forEach(el => {
+      if (el.dataset.done || still) return; // count up once per visit, never for reduced motion
+      el.dataset.done = '1';
       const target = parseInt(el.dataset.target);
       const suffix = el.dataset.suffix || '';
       let start = 0;
@@ -2905,45 +3063,10 @@ html body .proj-page .pnav{display:none}
 
   document.querySelectorAll('.yr').forEach(el => el.textContent = new Date().getFullYear());
 
-  // Slideshow: images hold for 4s; the trailer slide eases the frame to square and plays through
-  const slides = document.querySelectorAll('.hero-slide');
-  const heroWork = document.getElementById('heroWork'), heroCap = document.getElementById('heroCap');
-  const heroStill = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let ci = 0, heroTimer;
-  function heroLoad(i) {
-    const s = slides[i % slides.length];
-    if (s.tagName === 'VIDEO') { if (s.preload !== 'auto') { s.preload = 'auto'; s.load(); } }
-    else if (!s.style.backgroundImage) s.style.backgroundImage = `url('${s.dataset.bg}')`;
-  }
-  function heroShow(i) {
-    heroLoad(i); heroLoad(i + 1); // only fetch the current and next slide
-    slides.forEach((s, k) => s.classList.toggle('active', k === i));
-    heroWork.classList.toggle('sq', slides[i].tagName === 'VIDEO');
-    heroWork.dataset.p = slides[i].dataset.p;
-    heroWork.href = '?p=' + slides[i].dataset.p;
-    heroCap.innerHTML = slides[i].dataset.title;
-  }
-  function heroNext() {
-    const prev = slides[ci];
-    if (prev.tagName === 'VIDEO') { prev.onended = null; prev.pause(); }
-    ci = (ci + 1) % slides.length; heroShow(ci); heroPlan();
-  }
-  function heroPlan() {
-    clearTimeout(heroTimer);
-    const s = slides[ci];
-    if (s.tagName === 'VIDEO' && !heroStill) {
-      s.currentTime = 0; s.onended = heroNext;
-      s.play().catch(() => { heroTimer = setTimeout(heroNext, 4000); });
-    } else heroTimer = setTimeout(heroNext, 4000);
-  }
-  heroShow(0); heroPlan();
-  const heroSound = document.getElementById('heroSound'), heroVid = document.querySelector('.hero-vid');
-  if (heroSound && heroVid) heroSound.addEventListener('click', () => {
-    heroVid.muted = !heroVid.muted;
-    if (!heroVid.muted && heroVid.paused) heroVid.play().catch(() => {});
-    heroSound.textContent = heroVid.muted ? 'Sound on' : 'Sound off';
-    heroSound.setAttribute('aria-pressed', !heroVid.muted);
-  });
+  // Work reel: hold on the poster for reduced motion
+  const reel = document.querySelector('video.reel');
+  if (reel && matchMedia('(prefers-reduced-motion: reduce)').matches) { reel.removeAttribute('autoplay'); reel.pause(); }
+
 
 </script>
 
@@ -3068,6 +3191,10 @@ document.querySelectorAll('img:not(#lightbox-img), video').forEach(function(m){
   },true);
   list.querySelectorAll('.ix').forEach(function(r){ r.setAttribute('aria-expanded','false'); });
 })();
+</script>
+<script>
+(function(){var els=document.querySelectorAll('.bpc-f.wipe');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.4});els.forEach(function(e){io.observe(e)})})();
 </script>
 </body>
 </html>
