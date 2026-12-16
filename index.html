@@ -952,9 +952,9 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
         </div>
       </div>
       <div class="pg">
-        <a class="pc" href="?p=bpc" onclick="cardNav(event,'bpc')"><img src="BPC%20Denver%202026%20Fine%20Focus%20Studios%20(2).jpg" alt="Bid and Proposal Con stage branding, Denver 2026" loading="lazy" style="--ar:1024/683"><div class="pco"><div><div class="pct">Bid &amp; Proposal Con</div><div class="pcl">Event identity, signage and campaign</div><div class="pcd">A new identity every year for a 1,350-person conference.</div></div></div></a>
-        <a class="pc" href="?p=apmp" onclick="window._anchor='apmp-podcast';cardNav(event,'apmp')"><img src="otr-th-jamie.jpg" alt="APMP On the Record podcast episode thumbnail" loading="lazy" style="--ar:960/540"><div class="pco"><div><div class="pct">On The Record podcast</div><div class="pcl">Video production and channel growth</div><div class="pcd">Edited and branded the series. Subscribers more than doubled.</div></div></div></a>
-        <a class="pc" href="?p=apmp" onclick="window._anchor='apmp-pubs';cardNav(event,'apmp')"><img src="Infographic2.png" alt="APMP infographic" loading="lazy" style="--ar:1456/2000"><div class="pco"><div><div class="pct">Publications &amp; infographics</div><div class="pcl">Editorial and social</div><div class="pcd">Two award-winning interactive guides, plus infographics for LinkedIn.</div></div></div></a>
+        <a class="pc" href="?p=bpc" onclick="cardNav(event,'bpc')"><img src="BPC%20Denver%202026%20Fine%20Focus%20Studios%20(5).jpg" alt="The BPC Denver 2026 main stage and audience" loading="lazy" style="--ar:1024/683;object-position:72% 15%"><div class="pco"><div><div class="pct"><span class="pct-f">Bid &amp; Proposal Con</span><span class="pct-s">BPC</span></div><div class="pcl">Event identity, signage and campaign</div><div class="pcd">A new identity every year for a 1,350-person conference.</div></div></div></a>
+        <a class="pc" href="?p=apmp" onclick="window._anchor='apmp-podcast';cardNav(event,'apmp')"><video class="pc-vid" src="otr-card.mp4" poster="otr-card-poster.jpg" muted loop playsinline preload="none" data-lazyplay aria-label="Guests on the On the Record with APMP set"></video><div class="pco"><div><div class="pct"><span class="pct-f">On The Record podcast</span><span class="pct-s">Podcast</span></div><div class="pcl">Video production and channel growth</div><div class="pcd">Edited and branded the series. Subscribers more than doubled.</div></div></div></a>
+        <a class="pc" href="?p=apmp" onclick="window._anchor='apmp-pubs';cardNav(event,'apmp')"><img src="home-pubs-card.webp" alt="Three APMP infographics for LinkedIn" loading="lazy" style="--ar:1800/1000;object-position:50% 30%"><div class="pco"><div><div class="pct"><span class="pct-f">Publications &amp; infographics</span><span class="pct-s">Publications</span></div><div class="pcl">Editorial and social</div><div class="pcd">Two award-winning interactive guides, plus infographics for LinkedIn.</div></div></div></a>
       </div>
       <div class="awards">
         <div class="award"><span class="lv">Gold</span><span class="nm">Advertising Media Kit</span><span class="by">Association Trends, 2025</span></div>
@@ -2404,6 +2404,13 @@ html body .id-c figcaption{font-size:14px;font-weight:600;color:var(--ink);margi
 
 /* phones: keep the opening art small so the name stays near the top */
 @media(max-width:760px){html body .apw-open-mark{display:flex;justify-content:center}html body .apw-open-mark>svg{width:auto;max-width:62%;max-height:150px}html body .apw-open-mark .cs-photo,html body .apw-open-mark .id-cycle{width:100%;max-width:230px}html body .apw-open-mark .cs-spin{max-width:120px}html body .id-c figcaption{margin-top:8px;font-size:13px}}
+
+/* narrow accordion cards swap to a short title instead of truncating */
+html body #apmp-s .pct-s{display:none}
+@media(min-width:761px){html body #apmp-s .pg:hover>.pc:not(:hover) .pct-f{display:none}html body #apmp-s .pg:hover>.pc:not(:hover) .pct-s{display:inline}}
+
+html body #apmp-s .pc .pc-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;pointer-events:none}
+@media(max-width:760px){html body #apmp-s .pg>.pc .pc-vid{position:static;aspect-ratio:16/10;height:auto}}
 </style>
 
     
