@@ -2446,6 +2446,10 @@ html body #quote-s blockquote{margin:0;font-family:var(--display);font-weight:80
 html body #quote-s blockquote span{color:var(--accent)}
 html body #quote-s figcaption{margin-top:28px;font-size:16px;line-height:1.5;color:var(--muted)}
 html body #quote-s figcaption b{display:block;color:var(--ink);font-weight:600;font-size:17px}
+
+/* Nav: solid instead of blurred; the blur flickers over embedded players while scrolling */
+html body nav{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(245,245,243,.97)}
+html body.nav-clear nav{background:transparent}
 </style>
 
     
