@@ -2492,6 +2492,10 @@ html body #apmp .proj-stat-l{font-size:13px !important;line-height:1.3;margin:0}
 html body #apmp .proj-stat-d{display:none}
 }
 
+
+/* "All work" link at the top of each case study */
+html body .pback{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:0 0 12px;padding:0;background:none;border:0;font-family:inherit;font-size:15px;font-weight:600;line-height:1;color:var(--muted);cursor:pointer;transition:color 160ms ease-out}
+html body .pback:hover{color:var(--ink)}
 </style>
 
     
@@ -3354,6 +3358,15 @@ vs.forEach(function(v){io.observe(v)})})();
 // Replays each time the Applewise page opens: hidden pages stop intersecting, so the class resets
 (function(){var ms=document.querySelectorAll('.apw-mark-anim,[data-anim]');if(!('IntersectionObserver' in window)){ms.forEach(function(m){m.classList.add('play')});return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target._anim.classList.toggle('play',e.isIntersecting)})},{threshold:.2});ms.forEach(function(m){var w=m.parentElement;w._anim=m;io.observe(w)})})();
+</script>
+<script>
+// "All work" link above every case study title, so a visitor who lands on one can find the rest
+document.querySelectorAll('.proj-page').forEach(function(pg){
+  var t=pg.querySelector('h1'); if(!t) return;
+  var b=document.createElement('button'); b.type='button'; b.className='pback';
+  b.innerHTML='&larr; All work'; b.onclick=function(){ goSection('apmp-s'); };
+  t.parentNode.insertBefore(b,t);
+});
 </script>
 </body>
 </html>
