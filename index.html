@@ -2462,14 +2462,16 @@ html body #quote-s figcaption{margin-top:28px;font-size:16px;line-height:1.5;col
 html body #quote-s figcaption b{display:block;color:var(--ink);font-weight:600;font-size:17px}
 
 /* Nav: solid instead of blurred; the blur flickers over embedded players while scrolling */
-html body nav{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(245,245,243,.97)}
+html body nav{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}
 html body.nav-clear nav{background:transparent}
 
 /* Digital events has six tabs: tighter spacing keeps them on one line on desktop */
 @media(min-width:761px){html body #apmp-digital>.bx-tabs{column-gap:28px}}
 
 /* Celebration of Excellence: winner posts drift past in a loop, pausing on hover or focus */
-html body .coe-mq{overflow:hidden;border-radius:12px}
+html body .coe-mq{overflow:hidden;border-radius:12px;width:100%;contain:inline-size}
+/* The carousel strip is wider than the screen; keep it from stretching the layout */
+html body .bp>*,html body .bpc-stack{min-width:0}
 html body .coe-mq ul{display:flex;gap:12px;width:max-content;margin:0;padding:0;list-style:none;animation:coe-mq 48s linear infinite}
 html body .coe-mq li{flex:none;width:clamp(170px,22vw,240px)}
 html body .coe-mq li:nth-child(8){margin-right:0}
@@ -2502,6 +2504,10 @@ html body .pback:hover{color:var(--ink)}
 
 /* Section headers: heading and its copy start on the same line, so the copy never sits above the heading */
 html body .bs-h,html body :is(#bpc,#apmp,#murrays,#applewise,#freshbite,#nishikigoi,#rizen,#midgard,#ai) .bs-h{align-items:start}
+
+/* APMP section bar on phones and tablets: a solid strip tucked under the nav, so content never shows through it */
+@media(max-width:1199px){html body #apmp #apmpJump{position:sticky;top:var(--navh,72px);z-index:50;display:flex;flex-wrap:nowrap;gap:4px;margin:0 -24px 40px;padding:0 24px;background:var(--bg);border:0;border-bottom:1px solid var(--border);border-radius:0;box-shadow:none;-webkit-mask-image:none;mask-image:none;overflow-x:auto}
+html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:nowrap}}
 </style>
 
     
