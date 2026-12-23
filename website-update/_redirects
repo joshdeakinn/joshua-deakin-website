@@ -1,0 +1,46 @@
+# Old ?p= links go to the clean addresses
+/  p=apmp  /apmp  301!
+/  p=bpc  /bpc  301!
+/  p=ai  /ai  301!
+/  p=murrays  /murrays  301!
+/  p=applewise  /applewise  301!
+/  p=freshbite  /freshbite  301!
+/  p=nishikigoi  /nishikigoi  301!
+/  p=rizen  /rizen  301!
+/  p=midgard  /midgard  301!
+
+# Old standalone pages now live inside the main site
+/freshbite.html  /freshbite  301!
+/rizen.html  /rizen  301!
+/midgard-greenhouse.html  /midgard  301!
+/nishikigoi-with-oliver.html  /nishikigoi  301!
+/rodger-casement.html  /  301!
+/adrian-frutiger.html  /  301!
+
+# Old CVs point to the current one
+/Josh_Deakin_-_CV.pdf  /Joshua%20Deakin%20-%20Designer%20-%20CV.pdf  301!
+/Joshua%20Deakin%20-%20Multimedia%20Designer%20-%20CV.pdf  /Joshua%20Deakin%20-%20Designer%20-%20CV.pdf  301!
+
+# Each case study's clean address serves the one-page site
+/apmp  /index.html  200!
+/bpc  /index.html  200!
+/ai  /index.html  200!
+/murrays  /index.html  200!
+/applewise  /index.html  200!
+/freshbite  /index.html  200!
+/nishikigoi  /index.html  200!
+/rizen  /index.html  200!
+/midgard  /index.html  200!
+
+# Leftover files, hidden even if they are still in the repo
+/about-and-brand-pages.patch  /404.html  404!
+/about-and-murrays.patch  /404.html  404!
+/about-rewrite-and-photo.patch  /404.html  404!
+/about-rewrite.patch  /404.html  404!
+/senior-title-and-experience.patch  /404.html  404!
+/ai-verify.webp  /404.html  404!
+/ai-my-badge.webp  /404.html  404!
+/nash-announce.mp4  /404.html  404!
+/nash-announce-poster.jpg  /404.html  404!
+/nash-reveal.mp4  /404.html  404!
+/gitignore  /404.html  404!
