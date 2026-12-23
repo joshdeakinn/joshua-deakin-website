@@ -23,7 +23,48 @@
   <meta name="twitter:title" content="Joshua Deakin | Senior Creative Designer">
   <meta name="twitter:description" content="Award-winning Senior Creative Designer based in Glasgow: brand, print, motion and video, creating since 2013.">
   <meta name="twitter:image" content="https://www.joshuadeakin.co.uk/share.png">
-<script type="application/ld+json">
+<!-- Titles and descriptions for each case study: used by the page and by netlify/edge-functions/share-meta.js -->
+  <script type="application/json" id="page-meta">
+{
+  "murrays": {
+    "title": "Murray's Plant Hire | Joshua Deakin",
+    "desc": "Brand identity for Murray's Plant Hire by Joshua Deakin: a geometric M that also reads as a screw thread and a bolt."
+  },
+  "applewise": {
+    "title": "Applewise Bakery | Joshua Deakin",
+    "desc": "Brand identity for Applewise Bakery, Stirling, by Joshua Deakin: an apple pie lattice and the MacLeod tartan fused into one mark."
+  },
+  "freshbite": {
+    "title": "Freshbite | Joshua Deakin",
+    "desc": "Brand identity for Freshbite, a meal-kit company, by Joshua Deakin: organic warmth with enough restraint to feel premium."
+  },
+  "nishikigoi": {
+    "title": "Nishikigoi with Oliver | Joshua Deakin",
+    "desc": "YouTube channel branding for Nishikigoi with Oliver by Joshua Deakin: logo, thumbnail templates and channel art from one system."
+  },
+  "rizen": {
+    "title": "Rizen | Joshua Deakin",
+    "desc": "eSports mascot logo for Rizen by Joshua Deakin: a hand-illustrated phoenix built for stream overlays, merchandise and social."
+  },
+  "midgard": {
+    "title": "Midgard Greenhouse & Nursery | Joshua Deakin",
+    "desc": "Brand identity for Midgard Greenhouse & Nursery by Joshua Deakin: a Norse-rooted mark built for uniforms, bags and flags."
+  },
+  "apmp": {
+    "title": "APMP: brand, video and event design | Joshua Deakin",
+    "desc": "Joshua Deakin's work as Multimedia Designer at APMP: event identities, video and podcast production, award-winning publications, signage and digital campaigns."
+  },
+  "bpc": {
+    "title": "Bid & Proposal Con (BPC) event identities | Joshua Deakin",
+    "desc": "Identity, signage, print and digital campaign design for Bid & Proposal Con, APMP's annual conference of 1,350 proposal professionals."
+  },
+  "ai": {
+    "title": "Beyond the mockup: designer-led, AI-assisted | Joshua Deakin",
+    "desc": "Designer-led, AI-assisted: how Joshua Deakin takes his designs beyond the mockup into working products."
+  }
+}
+</script>
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
@@ -33,7 +74,7 @@
   "alternateName": "Joshua Deakin, Graphic Designer",
   "url": "https://www.joshuadeakin.co.uk",
   "email": "joshdeakinn@gmail.com",
-  "image": "https://www.joshuadeakin.co.uk/img/rizen.webp",
+  "image": "https://www.joshuadeakin.co.uk/img/attendees-with-signed-bpc-nashville-posters.webp",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Glasgow",
@@ -69,8 +110,8 @@
     "name": "City of Glasgow College"
   },
   "award": [
-    "Gold, Advertising Media Kit - Association Trends (2025)",
-    "Silver, Membership Welcome Guide - Association Trends (2026)"
+    "Gold, Advertising Media Kit, Association Trends (2025)",
+    "Silver, Best Advocacy Campaign, for the Membership Welcome Guide, Association Trends (2026)"
   ],
   "worksFor": {
     "@type": "Organization",
@@ -461,7 +502,7 @@
     .medal.silver{color:#5C5C58}
     .iw img{cursor:zoom-in}
     #lightbox{opacity:0;visibility:hidden;transition:opacity .2s ease-out,visibility .2s}
-    #lightbox.open{opacity:1;visibility:visible}
+    #lightbox.open{opacity:1;visibility:visible;transition:opacity .2s ease-out}
     #lightbox img{transform:scale(.97);transition:transform .2s cubic-bezier(0.23,1,0.32,1)}
     #lightbox.open img{transform:none}
     .menu-overlay.open .mnl{animation:mnlIn .4s cubic-bezier(0.23,1,0.32,1) backwards}
@@ -874,7 +915,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
         <div style="width:48px;height:1px;background:var(--accent);opacity:0.5;margin-bottom:40px;"></div>
         <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;margin-bottom:16px;">Currently</div>
         <div style="font-size:20px;font-weight:900;font-family:'Hanken Grotesk',sans-serif;color:var(--ink);margin-bottom:4px;letter-spacing:-0.02em;">Multimedia Designer</div>
-        <div style="font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:.06em;margin-bottom:48px;">APMP ,  Remote</div>
+        <div style="font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:.06em;margin-bottom:48px;">APMP, Remote</div>
         <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;margin-bottom:16px;">Based in</div>
         <div style="font-size:20px;font-weight:900;font-family:'Hanken Grotesk',sans-serif;color:var(--ink);margin-bottom:4px;letter-spacing:-0.02em;">Glasgow, Scotland</div>
         <div style="font-family:'DM Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:.06em;margin-bottom:48px;">Creating since 2013</div>
@@ -929,9 +970,9 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
   </div>
   <div class="lead">
 <div class="hero-wrap">
-      <a class="hero-work" href="#projects" onclick="event.preventDefault();goSection('projects')">
-        <div class="hero-bg"><video class="reel" src="work-reel.mp4?v=2" poster="work-reel-poster.jpg" muted loop playsinline preload="none" data-lazyplay aria-label="Work reel: On the Record with APMP podcast motion graphics, and brand identities for Murray's Plant Hire, Freshbite, Nishikigoi with Oliver, Applewise Bakery, Rizen and Midgard Greenhouse"></video></div>
-        <div class="hero-cap"><span>APMP video and brand identity work</span><span>See the brand work</span></div>
+      <a class="hero-work" href="/apmp" onclick="cardNav(event,'apmp')">
+        <div class="hero-bg"><video class="reel" src="work-reel.mp4?v=3" poster="work-reel-poster.jpg" muted loop playsinline preload="none" data-lazyplay aria-label="APMP work reel: On the Record podcast titles and guests, BPC Nashville and Denver event films, and the Member Dashboard launch film"></video></div>
+        <div class="hero-cap"><span>APMP video, motion and event work</span><span>See the APMP work</span></div>
       </a>
       </div>
   </div>
@@ -953,12 +994,12 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       </div>
       <div class="pg">
         <a class="pc" href="/bpc" onclick="cardNav(event,'bpc')"><img src="BPC%20Denver%202026%20Fine%20Focus%20Studios%20(5).jpg" alt="The BPC Denver 2026 main stage and audience" loading="lazy" style="--ar:1024/683;object-position:72% 15%"><div class="pco"><div><div class="pct"><span class="pct-f">Bid &amp; Proposal Con</span><span class="pct-s">BPC</span></div><div class="pcl">Event identity, signage and campaign</div><div class="pcd">A new identity every year for a 1,350-person conference.</div></div></div></a>
-        <a class="pc" href="/apmp" onclick="window._anchor='apmp-podcast';cardNav(event,'apmp')"><video class="pc-vid" src="otr-card.mp4" poster="otr-card-poster.jpg" muted loop playsinline preload="none" data-lazyplay aria-label="Guests on the On the Record with APMP set"></video><div class="pco"><div><div class="pct"><span class="pct-f">On The Record podcast</span><span class="pct-s">Podcast</span></div><div class="pcl">Video production and channel growth</div><div class="pcd">Edited and branded the series. Subscribers more than doubled.</div></div></div></a>
+        <a class="pc" href="/apmp" onclick="window._anchor='apmp-podcast';cardNav(event,'apmp')"><video class="pc-vid" src="otr-card.mp4" poster="otr-card-poster.jpg" muted loop playsinline preload="none" data-lazyplay aria-label="Guests on the On the Record with APMP set"></video><div class="pco"><div><div class="pct"><span class="pct-f">On the Record podcast</span><span class="pct-s">Podcast</span></div><div class="pcl">Video production and channel growth</div><div class="pcd">Edited and branded the series. Subscribers more than doubled.</div></div></div></a>
         <a class="pc" href="/apmp" onclick="window._anchor='apmp-pubs';cardNav(event,'apmp')"><img src="home-pubs-card.webp" alt="Three APMP infographics for LinkedIn" loading="lazy" style="--ar:1800/1000;object-position:50% 30%"><div class="pco"><div><div class="pct"><span class="pct-f">Publications &amp; infographics</span><span class="pct-s">Publications</span></div><div class="pcl">Editorial and social</div><div class="pcd">Two award-winning interactive guides, plus infographics for LinkedIn.</div></div></div></a>
       </div>
       <div class="awards">
         <div class="award"><span class="lv">Gold</span><span class="nm">Advertising Media Kit</span><span class="by">Association Trends, 2025</span></div>
-        <div class="award"><span class="lv">Silver</span><span class="nm">Membership Welcome Guide</span><span class="by">Association Trends, 2026</span></div>
+        <div class="award"><span class="lv">Silver</span><span class="nm">Membership Welcome Guide</span><span class="by">Best Advocacy Campaign, Association Trends, 2026</span></div>
       </div>
     </div>
   </div>
@@ -1021,13 +1062,9 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
           <div class="ab-slide" style="position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease-in-out;"></div>
           <div class="ab-slide" style="position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease-in-out;"></div>
           <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(245,245,243,0.4) 0%,transparent 50%);pointer-events:none;z-index:1;"></div>
-          <!-- Placeholder shown until images are added -->
-          <div id="about-slide-placeholder" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;z-index:2;">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(17,17,17,0.15)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.15em;color:rgba(17,17,17,0.15);text-transform:uppercase;">Photos coming soon</span>
-          </div>
           <!-- Slide dots -->
           <div id="about-dots" style="position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:none;gap:6px;z-index:3;"></div>
+          <button id="about-pause" type="button" aria-label="Pause slideshow" style="position:absolute;right:12px;bottom:12px;z-index:3;width:44px;height:44px;border:0;border-radius:12px;background:rgba(17,17,17,.65);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
         </div>
         
       </div>
@@ -1041,7 +1078,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
         <div class="ed" style="margin-bottom:12px;">2023 - Present</div>
         <div class="er" style="font-size:22px;margin-bottom:4px;">Multimedia Designer</div>
         <div class="ec" style="margin-bottom:16px;">APMP</div>
-        <div class="edesc">Sole designer for a global association, owning the brand across events, membership and media. I create a new Bid &amp; Proposal Con identity each year, and was part of the marketing team that grew attendance from 900 to 1,350 in two years. I edit and brand the On The Record podcast (YouTube subscribers more than doubled), brand and edit the annual Celebration of Excellence awards, and designed two award-winning publications.</div>
+        <div class="edesc">Sole designer for a global association, owning the brand across events, membership and media. I create a new Bid &amp; Proposal Con identity each year, and was part of the marketing team that grew attendance from 900 to 1,350 in two years. I edit and brand the On the Record podcast (YouTube subscribers more than doubled), brand and edit the annual Celebration of Excellence awards, and designed two award-winning publications.</div>
       </div>
       <div class="stat" style="padding:36px 32px;">
         <div class="ed" style="margin-bottom:12px;">2019 - 2023</div>
@@ -1056,7 +1093,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
         <div class="edesc">Designed the brochures, flyers and social campaigns that sold holidays to thousands of customers, keeping the brand consistent across print and digital.</div>
       </div>
       <div class="stat" style="padding:36px 32px;">
-        <div class="ed" style="margin-bottom:12px;">2015 - 2016</div>
+        <div class="ed" style="margin-bottom:12px;">2013 - 2017</div>
         <div class="er" style="font-size:22px;margin-bottom:4px;">Freelance Graphic Designer</div>
         <div class="ec" style="margin-bottom:16px;">eSports</div>
         <div class="edesc">Mascot logos and brand identities for eSports teams: paying clients and live deadlines while I was still studying.</div>
@@ -1108,8 +1145,8 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
 
     <!-- Stats -->
     <div class="proj-stats" id="apmp-stats">
-      <div class="proj-stat"><div class="proj-stat-n">2x</div><div class="proj-stat-l">YouTube subscribers</div><p class="proj-stat-d">APMP&rsquo;s YouTube channel has more than doubled since On The Record launched. I brand and edit every episode.</p></div>
-      <div class="proj-stat"><div class="proj-stat-n">2</div><div class="proj-stat-l">Industry awards</div><p class="proj-stat-d">Gold for the Advertising Media Kit (2025) and Silver for Best Advocacy Campaign (2026), both from Association Trends.</p></div>
+      <div class="proj-stat"><div class="proj-stat-n">2x</div><div class="proj-stat-l">YouTube subscribers</div><p class="proj-stat-d">APMP&rsquo;s YouTube channel has more than doubled since On the Record launched. I brand and edit every episode.</p></div>
+      <div class="proj-stat"><div class="proj-stat-n">2</div><div class="proj-stat-l">Industry awards</div><p class="proj-stat-d">Gold for the Advertising Media Kit (2025) and Silver, Best Advocacy Campaign, for the Membership Welcome Guide (2026), both from Association Trends.</p></div>
       <div class="proj-stat"><div class="proj-stat-n">6</div><div class="proj-stat-l">Disciplines, one designer</div><p class="proj-stat-d">Brand, video, publications, signage, digital campaigns and member experience, all designed by me as APMP&rsquo;s only designer.</p></div>
     </div>
 
@@ -1157,11 +1194,11 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
         <!-- Main player -->
         <div style="background:#000;display:flex;flex-direction:column;">
           <div style="position:relative;width:100%;padding-bottom:56.25%;flex-shrink:0;">
-            <iframe id="apmp-player" loading="lazy" title="APMP On The Record podcast episode" src="https://www.youtube.com/embed/JGLDMUn6ilY?rel=0&modestbranding=1" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+            <iframe id="apmp-player" loading="lazy" title="APMP On the Record podcast episode" src="https://www.youtube.com/embed/JGLDMUn6ilY?rel=0&modestbranding=1" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allowfullscreen allow="autoplay; encrypted-media"></iframe>
           </div>
           <div style="padding:16px 20px;background:var(--surface);border:1px solid var(--border);border-top:none;flex:1;">
             <div id="apmp-active-title" style="font-size:14px;font-weight:700;color:var(--ink);line-height:1.4;margin-bottom:4px;">Loading...</div>
-            <div style="font-family:'DM Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;">On The Record by APMP</div>
+            <div style="font-family:'DM Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;">On the Record by APMP</div>
           </div>
         </div>
 
@@ -1393,7 +1430,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
         <div class="bp"><div class="bp-t"><h3>Advertising Media Kit</h3><p>An interactive guide that showcases sponsorship opportunities with APMP. Gold, Association Trends, 2025.</p></div><iframe loading="lazy" title="APMP publication (Flipsnack)" src="https://player.flipsnack.com?hash=RkZDOTc3RUVGQjUrMWs4b21wdW83aw==" width="100%" height="480" seamless="seamless" scrolling="no" frameBorder="0" allowFullScreen allow="autoplay; clipboard-read; clipboard-write" class="flipsnack-embed" style="display:block;width:100%;border:0;border-radius:var(--r);background:var(--surface)"></iframe></div>
       </div>
       <div class="bx-panel" data-t="silver">
-        <div class="bp"><div class="bp-t"><h3>Membership Welcome Guide</h3><p>Designed to bridge the gap between joining the association and discovering everything membership unlocks. Silver, Association Trends, 2026.</p></div><iframe loading="lazy" title="APMP publication (Flipsnack)" src="https://player.flipsnack.com?hash=RkZDOTc3RUVGQjUrY2ZxZHFxMDk1ZQ==" width="100%" height="480" seamless="seamless" scrolling="no" frameBorder="0" allowFullScreen allow="autoplay; clipboard-read; clipboard-write" class="flipsnack-embed" style="display:block;width:100%;border:0;border-radius:var(--r);background:var(--surface)"></iframe></div>
+        <div class="bp"><div class="bp-t"><h3>Membership Welcome Guide</h3><p>Designed to bridge the gap between joining the association and discovering everything membership unlocks. Silver, Best Advocacy Campaign, Association Trends, 2026.</p></div><iframe loading="lazy" title="APMP publication (Flipsnack)" src="https://player.flipsnack.com?hash=RkZDOTc3RUVGQjUrY2ZxZHFxMDk1ZQ==" width="100%" height="480" seamless="seamless" scrolling="no" frameBorder="0" allowFullScreen allow="autoplay; clipboard-read; clipboard-write" class="flipsnack-embed" style="display:block;width:100%;border:0;border-radius:var(--r);background:var(--surface)"></iframe></div>
       </div>
       <div class="bx-panel" data-t="info">
         <div class="bp" style="margin-bottom:28px"><h3 style="margin:0">Infographics</h3><p style="margin:0">Made for LinkedIn to reinforce APMP as the profession's leader. Tap one to view it full size.</p></div>
@@ -1428,7 +1465,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       </div>
       <div class="proj-stat" style="border-top:2px solid var(--accent);padding:32px 28px;">
         <div class="proj-stat-n">5</div>
-        <div class="proj-stat-l">Event identities - Barcelona to Anaheim, 2024&ndash;2027</div>
+        <div class="proj-stat-l">Event identities, Barcelona to Anaheim, 2024&ndash;2027</div>
       </div>
       <div class="proj-stat" style="border-top:2px solid var(--accent);padding:32px 28px;">
         <div class="proj-stat-n">3</div>
@@ -1626,7 +1663,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       <div class="bx-panel bx" data-t="dub">
         <div class="ev-h">
           <div class="ev-logo"><img src="BPCDub.png" loading="lazy" alt="BPC Dublin 2025 event logo" onclick="openLightbox(this.src)" style="--ar:1600/1200"></div>
-          <div><div class="ev-meta">BPC Dublin 2025</div><h3>Dublin</h3><p>Greens, shamrocks and a bit of Irish humour, carried from the logo through to the social content.</p></div>
+          <div><div class="ev-meta">BPC Dublin 2025</div><h3>Dublin</h3><p>Greens, shamrocks and a bit of Irish humor, carried from the logo through to the social content.</p></div>
         </div>
         <div class="bx-tabs sub" role="tablist" aria-label="Dublin chapters">
         <button role="tab" aria-selected="true" data-t="story"><b>01</b>Phrase cards</button>
@@ -1641,7 +1678,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
           <figure class="bpc-f "><img src="bpc-dublin-local.jpg" loading="lazy" alt="Heading to BPC Dublin? How to sound like a local, Irish phrase cards" onclick="openLightbox(this.src)" style="--ar:1000/1577"></figure>
           <div>
             <h3>How to sound like a local</h3>
-            <p>Most attendees were American and the venue was Irish. To give people a feel for Dublin before they landed, the team wanted something playful, so I designed a set of phrase cards that doubled as a social post, ending with a prompt for attendees to add their own favourite phrases in the comments.</p>
+            <p>Most attendees were American and the venue was Irish. To give people a feel for Dublin before they landed, the team wanted something playful, so I designed a set of phrase cards that doubled as a social post, ending with a prompt for attendees to add their own favorite phrases in the comments.</p>
           </div>
         </div>
       </div>
@@ -1682,9 +1719,9 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       <div class="bx-panel" data-t="guides">
         <div class="bp" style="margin-bottom:28px">
           <h3 style="margin:0">Guides for speakers and partners</h3>
-          <p style="margin:0">The printed and digital event programme attendees carried through the conference, and the guide that prepared every speaker. Flip through either one.</p>
+          <p style="margin:0">The printed and digital event program attendees carried through the conference, and the guide that prepared every speaker. Flip through either one.</p>
         </div>
-        <div class="bpc-g c2" style="align-items:start"><figure class="bpc-f"><iframe class="fsn" src="https://player.flipsnack.com/index.html?hash=RkZDOTc3RUVGQjUreHA1Nm5jaGJkYw==" title="BPC Dublin event programme" loading="lazy" seamless="seamless" scrolling="no" frameborder="0" allowfullscreen allow="autoplay; clipboard-read; clipboard-write"></iframe><figcaption>Event programme, 22 pages</figcaption></figure><figure class="bpc-f"><iframe class="fsn" src="https://player.flipsnack.com/index.html?hash=RkZDOTc3RUVGQjUrem4wdnFhbHBtYQ==" title="BPC Dublin speaker guide" loading="lazy" seamless="seamless" scrolling="no" frameborder="0" allowfullscreen allow="autoplay; clipboard-read; clipboard-write"></iframe><figcaption>Speaker guide, 11 pages</figcaption></figure></div>
+        <div class="bpc-g c2" style="align-items:start"><figure class="bpc-f"><iframe class="fsn" src="https://player.flipsnack.com/index.html?hash=RkZDOTc3RUVGQjUreHA1Nm5jaGJkYw==" title="BPC Dublin event program" loading="lazy" seamless="seamless" scrolling="no" frameborder="0" allowfullscreen allow="autoplay; clipboard-read; clipboard-write"></iframe><figcaption>Event program, 22 pages</figcaption></figure><figure class="bpc-f"><iframe class="fsn" src="https://player.flipsnack.com/index.html?hash=RkZDOTc3RUVGQjUrem4wdnFhbHBtYQ==" title="BPC Dublin speaker guide" loading="lazy" seamless="seamless" scrolling="no" frameborder="0" allowfullscreen allow="autoplay; clipboard-read; clipboard-write"></iframe><figcaption>Speaker guide, 11 pages</figcaption></figure></div>
       </div>
 
       <div class="bx-panel" data-t="film">
@@ -1709,7 +1746,7 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
         <div class="nash-story" aria-label="Nashville in four steps">
           <div><h4>The brief</h4><p>Make APMP's flagship conference feel like Nashville while staying unmistakably APMP, and fill the room.</p></div>
           <div><h4>The idea</h4><p>Treat BPC like a show in Music City: a neon-script mark, a wood-and-neon system, and a gig poster in the tradition of Hatch Show Print.</p></div>
-          <div><h4>What I made</h4><p>The identity, a 12-post campaign, the neon logo reveal and announcement film, venue signage from wayfinding to the main stage, and 30 pages of speaker and exhibitor guides.</p></div>
+          <div><h4>What I made</h4><p>The identity, a 12-post campaign, the looping main stage visual, venue signage from wayfinding to the main stage, and 30 pages of speaker and exhibitor guides.</p></div>
           <div class="r"><h4>What happened</h4><p>BPC sold out, making Nashville APMP's most successful BPC to date. The limited-run poster turned into a hunt across the exhibitor hall, and attendees asked me to sign theirs.</p></div>
         </div>
         <div class="bx-tabs sub" role="tablist" aria-label="Nashville chapters">
@@ -1729,8 +1766,8 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
             <p style="margin-bottom:32px">Printed in limited numbers, it became a game: attendees had to track one down through the exhibitor hall. People carried them through the venue, others stopped to ask what they were, and conversations and exhibitor visits followed. By the end, attendees were asking me to sign theirs.</p>
             <div class="bpc-g c3 tall">
               <figure class="bpc-f "><img src="bpc-nash-poster-alt.jpg" loading="lazy" alt="BPC Nashville 2025 poster, earlier direction" onclick="openLightbox(this.src)" style="--ar:700/987"><figcaption>Earlier direction</figcaption></figure>
-              <figure class="bpc-f "><img src="img/signing-bpc-nashville-posters-for-attendees.webp" loading="lazy" alt="Signing BPC Nashville posters for attendees" onclick="openLightbox(this.src)" style="--ar:1022/1045"><figcaption>Signing</figcaption></figure>
-              <figure class="bpc-f "><img src="img/attendees-with-signed-bpc-nashville-posters.webp" loading="lazy" alt="Attendees with signed BPC Nashville posters" onclick="openLightbox(this.src)" style="--ar:1200/1600"><figcaption>Signed</figcaption></figure>
+              <figure class="bpc-f "><img src="img/attendees-with-signed-bpc-nashville-posters.webp" loading="lazy" alt="Signing BPC Nashville posters for attendees" onclick="openLightbox(this.src)" style="--ar:1200/1600"><figcaption>Signing</figcaption></figure>
+              <figure class="bpc-f "><img src="img/signing-bpc-nashville-posters-for-attendees.webp" loading="lazy" alt="Attendees with signed BPC Nashville posters" onclick="openLightbox(this.src)" style="--ar:1022/1045"><figcaption>Signed</figcaption></figure>
             </div>
           </div>
         </div>
@@ -1780,15 +1817,11 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
       <div class="bx-panel" data-t="film">
         <div class="bp">
           <div class="bp-t">
-            <h3>Logo reveal and announcement</h3>
-            <p>The animated neon logo reveal that announced Nashville, the announcement film it opened, and the looping visual made for the main stage screen.</p>
+            <h3>The main stage loop</h3>
+            <p>The looping visual I made for the main stage screen.</p>
           </div>
           <div class="bpc-stack">
-            <figure class="bpc-f"><video style="width:100%;display:block;background:#111" controls preload="none" playsinline poster="nash-announce-poster.jpg"><source src="nash-announce.mp4" type="video/mp4"></video><figcaption>Announcement film</figcaption></figure>
-            <div class="bpc-g c2">
-              <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" muted loop playsinline preload="none" data-lazyplay><source src="nash-reveal.mp4" type="video/mp4"></video><figcaption>Logo reveal</figcaption></figure>
-              <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" muted loop playsinline preload="none" data-lazyplay><source src="nash-stage.mp4" type="video/mp4"></video><figcaption>Stage screen loop</figcaption></figure>
-            </div>
+            <figure class="bpc-f"><video class="loopv" style="width:100%;display:block" muted loop playsinline preload="none" data-lazyplay><source src="nash-stage.mp4" type="video/mp4"></video><figcaption>Stage screen loop</figcaption></figure>
           </div>
         </div>
       </div>
@@ -2001,10 +2034,10 @@ img.sk-in,video.sk-in{animation:sk-in 400ms ease-out}
         ['den-eblast.jpg','Early bird: last chance','The final early-bird push.'],
         ['den-cert-earn.jpg','Certification Day','Promoting the add-on day: earn your CF APMP in person.'],
         ['den-cert-sold.jpg','Certification Day: almost sold out','A scarcity follow-up for the remaining seats.'],
-        ['den-agenda.jpg','The agenda is here','Announcing the full programme.'],
+        ['den-agenda.jpg','The agenda is here','Announcing the full program.'],
         ['den-hotel.jpg','Hotel offer','Pointing attendees to the on-site room rate.'],
         ['den-cd4.jpg','4 weeks to go','The countdown series, built around what the event delivers.'],
-        ['den-cd7.jpg','7 days to go','The last push before doors open.']],nash:[["nash-c01.jpg", "Call for presenters", "The campaign opens with the logo and an invitation to speak."],["nash-c02.jpg", "Registrations open", "The same lock-up, with one clear action."],["nash-c03.jpg", "5 months of early bird", "The first early-bird post, on the wood-panel system."],["nash-c04.jpg", "1 month of early bird left", "Same layout, new number."],["nash-c05.jpg", "Early bird: last chance", "A vintage number plate carries the final push."],["nash-c06.jpg", "The agenda is here", "Another plate, announcing the programme."],["nash-c07.jpg", "Earn 14 CEUs/CPDs", "A practical reason to attend, for certified members."],["nash-c08.jpg", "2 months to go", "The event countdown begins."],["nash-c09.jpg", "1 week to go", "A retro sunburst plate for the final week."],["nash-c10.jpg", "28 spots left", "Scarcity, with the remaining places as the headline."],["nash-c11.jpg", "Sold out", "The campaign reaches its goal."],["nash-c12.jpg", "That's a wrap", "Closing out day one, live from the event."]],dub:[["dub-c01.jpg", "The announcement", "The Dublin mark, launched on its own."],["dub-c02.jpg", "Call for presenters", "Inviting speakers to submit a topic."],["dub-c03.jpg", "Registrations open", "The theme line and one clear action."],["dub-c04.jpg", "The agenda is here", "Announcing the programme."],["dub-c05.jpg", "Earn 12 CEUs/CPDs", "A practical reason to attend, for certified members."],["dub-c06.jpg", "Member savings", "Turning the member discount into the headline."],["dub-c07.jpg", "63 days, 9 weeks or 2 months", "The countdown opens, three ways."],["dub-c08.jpg", "2 mh\u00ed le dul", "Two months to go, in Irish first."],["dub-c09.jpg", "The calendar", "Days crossed off, with the event marked."],["dub-c10.jpg", "N\u00ed fada anois", "Not long now."],["dub-c11.jpg", "T\u00e1 s\u00e9 beagnach am", "It's almost time."],["dub-c12.jpg", "That's a wrap", "Closing the event and thanking sponsors."]]};
+        ['den-cd7.jpg','7 days to go','The last push before doors open.']],nash:[["nash-c01.jpg", "Call for presenters", "The campaign opens with the logo and an invitation to speak."],["nash-c02.jpg", "Registrations open", "The same lock-up, with one clear action."],["nash-c03.jpg", "5 months of early bird", "The first early-bird post, on the wood-panel system."],["nash-c04.jpg", "1 month of early bird left", "Same layout, new number."],["nash-c05.jpg", "Early bird: last chance", "A vintage number plate carries the final push."],["nash-c06.jpg", "The agenda is here", "Another plate, announcing the program."],["nash-c07.jpg", "Earn 14 CEUs/CPDs", "A practical reason to attend, for certified members."],["nash-c08.jpg", "2 months to go", "The event countdown begins."],["nash-c09.jpg", "1 week to go", "A retro sunburst plate for the final week."],["nash-c10.jpg", "28 spots left", "Scarcity, with the remaining places as the headline."],["nash-c11.jpg", "Sold out", "The campaign reaches its goal."],["nash-c12.jpg", "That's a wrap", "Closing out day one, live from the event."]],dub:[["dub-c01.jpg", "The announcement", "The Dublin mark, launched on its own."],["dub-c02.jpg", "Call for presenters", "Inviting speakers to submit a topic."],["dub-c03.jpg", "Registrations open", "The theme line and one clear action."],["dub-c04.jpg", "The agenda is here", "Announcing the program."],["dub-c05.jpg", "Earn 12 CEUs/CPDs", "A practical reason to attend, for certified members."],["dub-c06.jpg", "Member savings", "Turning the member discount into the headline."],["dub-c07.jpg", "63 days, 9 weeks or 2 months", "The countdown opens, three ways."],["dub-c08.jpg", "2 mh\u00ed le dul", "Two months to go, in Irish first."],["dub-c09.jpg", "The calendar", "Days crossed off, with the event marked."],["dub-c10.jpg", "N\u00ed fada anois", "Not long now."],["dub-c11.jpg", "T\u00e1 s\u00e9 beagnach am", "It's almost time."],["dub-c12.jpg", "That's a wrap", "Closing the event and thanking sponsors."]]};
       document.querySelectorAll('.cmp[data-k]').forEach(function(c){
         var posts=CMP[c.dataset.k],ci=0,img=c.querySelector('.cmp-img'),steps=c.querySelector('.cmp-steps');
         function set(i){ci=(i+posts.length)%posts.length;var p=posts[ci];img.src=p[0];img.alt=p[1]+', BPC social post';
@@ -2424,9 +2457,11 @@ html body .id-cycle{display:grid;width:100%;max-width:500px;margin-left:auto}
 html body .id-c{grid-area:1/1;margin:0;opacity:0;animation:idC 12.5s infinite;animation-delay:calc(var(--i)*2.5s - .01s)}
 html body .id-c img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
 html body .id-c.pad img{object-fit:contain;background:var(--surface);padding:5%;box-sizing:border-box}
-html body .id-c figcaption{font-size:14px;font-weight:600;color:var(--ink);margin-top:14px}
+html body .id-c figcaption{font-size:14px;font-weight:600;color:var(--ink);margin-top:14px;animation:idCap 12.5s infinite;animation-delay:inherit}
+html body .id-cycle.n6 .id-c figcaption{animation-duration:15s}
+@keyframes idCap{0%,2%{opacity:0}5%,13.5%{opacity:1}16.5%,100%{opacity:0}}
 @keyframes idC{0%{opacity:0;transform:translateY(10px)}4%{opacity:1;transform:none}20%{opacity:1;transform:none}24%{opacity:0;transform:translateY(-6px)}100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){html body .id-c{animation:none}html body .id-c[style*="--i:3"]{opacity:1}}
+@media(prefers-reduced-motion:reduce){html body .id-c,html body .id-c figcaption{animation:none}html body .id-c[style*="--i:3"]{opacity:1}}
 @media(max-width:760px){html body .id-cycle{margin:0 auto}}
 
 /* phones: keep the opening art small so the name stays near the top */
@@ -2517,25 +2552,25 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
     
     <section class="bs"><div class="bs-h">
 <h2>The brief</h2>
-<p>Stand out from the competition. The plant hire sector leans on the literal: tool icons, trade-standard palettes, logos that describe a service and are forgotten.</p>
+<p>The plant hire sector leans on the literal: tool icons, trade-standard palettes, logos that describe a service and are forgotten.</p>
 </div><div class="bp"><div class="bp-t">
 <div class="bp-k">What they asked for</div>
 <h3>Look different from the rest of the sector.</h3>
-<p>Murray's wanted something that commands attention in a sector where everyone looks the same.</p>
+<p>They wanted to command attention on site and on paper.</p>
 <div class="bp-k">What it really meant</div>
 <h3>Be smarter, not louder.</h3>
-<p>The industry default is to show what you do. The opportunity was to make people think about it instead. The tone had to be direct and hard-wearing: no softness, no excess.</p>
+<p>The sector shows people what it does. I wanted to make them look twice, in a tone as direct and hard-wearing as the work.</p>
 </div></div></section>
     <section class="bs"><div class="bs-h">
 <h2>The direction</h2>
 <p>Two routes: follow the industry playbook, or build one mark with several hidden readings.</p>
-</div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>The industry playbook</h3><p>Tool-based marks and trade palettes communicate, but they don't stick. Going that way meant blending in, the opposite of the brief.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>One mark, three readings</h3><p>The M is geometric and ownable, but its form is drawn from the threads of a wood screw: repeat it vertically and it becomes a thread pattern. Flip the negative space and a bolt appears.</p></div></div><div class="bpc-g sys"><figure class="bpc-f"><img alt="Murray's Plant Hire: On site, Hard hat" loading="lazy" onclick="openLightbox(this.src)" src="murrays-5.webp" style="--ar:1024/1024"/><figcaption><b>On site</b>Hard hat</figcaption></figure></div></section>
+</div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>The industry playbook</h3><p>Tool-based marks and trade palettes communicate, but they don't stick. Going that way meant blending in, the opposite of the brief.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>One mark, three readings</h3><p>A geometric M drawn from the threads of a wood screw. Flip the negative space and a bolt appears.</p></div></div><div class="bpc-g sys"><figure class="bpc-f"><img alt="Murray's Plant Hire: On site, Hard hat" loading="lazy" onclick="openLightbox(this.src)" src="murrays-5.webp" style="--ar:1024/1024"/><figcaption><b>On site</b>Hard hat</figcaption></figure></div></section>
     <section class="bs"><div class="bs-h"><h2>The system</h2><p>Built to work as hard on plant machinery and hi-vis as it does in print and on screen.</p></div><div class="apw-store"><figure class="bpc-f"><img alt="Murray's Plant Hire: Print, 2023 catalogue" loading="lazy" onclick="openLightbox(this.src)" src="murrays-3.webp" style="--ar:1024/683"/><figcaption><b>Print</b>2023 catalogue</figcaption></figure></div><div class="apw-grid" style="--cols:3"><figure class="bpc-f"><img alt="Murray's Plant Hire: Print, Catalogue spreads" loading="lazy" onclick="openLightbox(this.src)" src="murrays-1.webp" style="--ar:1188/891"/><figcaption><b>Print</b>Catalogue spreads</figcaption></figure><figure class="bpc-f"><img alt="Murray's Plant Hire: The mark, On site" loading="lazy" onclick="openLightbox(this.src)" src="img/murray-s-plant-hire-the-mark-on-site.webp" style="--ar:2000/2000"/><figcaption><b>The mark</b>On site</figcaption></figure><figure class="bpc-f fit"><img alt="Murray's Plant Hire: Logo suite, Full, secondary and alternative" loading="lazy" onclick="openLightbox(this.src)" src="img/murray-s-plant-hire-logo-suite-full-secondary-an.webp" style="--ar:2000/2000"/><figcaption><b>Logo suite</b>Full, secondary and alternative</figcaption></figure></div></section>
     <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;">
 <div class="proc-call-bg">"</div>
 
 <div class="proc-call-quote">The best trade logos don&rsquo;t picture the service; Murray&rsquo;s mark lets you discover the M, the screw thread and the bolt yourself.</div>
-<p class="proc-call-body">The bolt was never meant to hit you immediately. Neither was the screw thread. Both are rewards for looking, which is exactly the kind of brand Murray's needed to become.</p>
+<p class="proc-call-body">You see the M first. The thread and the bolt are there for anyone who keeps looking.</p>
 </div>
   </div>
   <div class="pnav"><div></div><button class="pnb r" onclick="showProj('applewise')"><div class="pnl">Next &rarr;</div><div class="pnt">Applewise Bakery</div></button></div>
@@ -2562,10 +2597,10 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
         <figure class="m"><img src="applewise-bakery-the-mark.webp" alt="The Applewise mark" loading="lazy" onclick="openLightbox(this.src)"><figcaption><b>The mark</b>One shape that holds both</figcaption></figure>
       </div>
     </section>
-    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>Applewise Bakery is a Scottish institution - rooted in Stirling, built on family heritage, and famous for its apple pies. But the brief wasn't about celebrating what they had. It was about making sure what they looked like matched what they stood for.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>A refreshed identity that told the whole story.</h3><p>Applewise had the heritage, the product, and the artisan values. The brief was to bring all of it forward - Scottish roots, handcrafted quality, the apple pies they were famous for. Everything, visible, in one place.</p><div class="bp-k">What it really meant</div><h3>Don't include everything. Find the one thing.</h3><p>The challenge was reducing, not adding. A stronger identity wouldn't come from accumulation. It would come from finding the single idea that contained everything else.</p></div><div class="bpc-stack"><figure class="bpc-f"><img alt="Applewise Bakery: Inspiration, The spirit of Scottish culture" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-inspiration-the-spirit-of-scott.webp" style="--ar:1000/1000"/><figcaption><b>Inspiration</b>The spirit of Scottish culture</figcaption></figure></div></div></section>
-    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Five directions, and none of them landed.</h3><p>Five routes were explored in full. Heritage-led (tartan shield, Scottish crest) communicated origin but buried the product. Product-led (illustrated pie) was clear but flat - nothing to make it stick. Craft aesthetics (rolling pins, wheat, rustic type) felt borrowed. Combining everything - tartan, pie, thistle, apple - answered the brief literally and failed it creatively. A modern minimal mark was clean but had no story. Each direction worked on its own terms. None unified the brand.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>Two ideas in one mark.</h3><p>The apple pie lattice and the MacLeod tartan share the same underlying geometry - a repeating grid of interlocking lines. Overlaid, they don't compete: they become one cohesive form. Product and heritage, resolved into a single mark that needs no explanation, but rewards the eye. The answer wasn't to include more. It was to find where two things were already the same thing.</p></div></div><div class="bpc-g sys"><figure class="bpc-f fit"><img alt="Applewise Bakery: Exploration, Early wordmark, owl and lattice routes" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-exploration-early-wordmark-owl.webp" style="--ar:1600/686"/><figcaption><b>Exploration</b>Early wordmark, owl and lattice routes</figcaption></figure></div>
+    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>Rooted in Stirling and built on family heritage, Applewise needed a look that matched what it stands for.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>A refreshed identity that told the whole story.</h3><p>Scottish roots, handcrafted quality and the famous apple pies, all visible in one place.</p><div class="bp-k">What it really meant</div><h3>Don't include everything. Find the one thing.</h3><p>A mark that tries to say everything says very little, so I looked for a single idea that could carry the rest.</p></div><div class="bpc-stack"><figure class="bpc-f"><img alt="Applewise Bakery: Inspiration, The spirit of Scottish culture" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-inspiration-the-spirit-of-scott.webp" style="--ar:1000/1000"/><figcaption><b>Inspiration</b>The spirit of Scottish culture</figcaption></figure></div></div></section>
+    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Five directions, and none of them landed.</h3><p>A tartan shield and crest buried the product. An illustrated pie was clear but flat. Rolling pins and rustic type felt borrowed. Combining tartan, pie, thistle and apple answered the brief literally and crowded the mark. A modern minimal mark was clean but had no story.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>Two ideas in one mark.</h3><p>The lattice and the MacLeod tartan are both repeating grids of interlocking lines. Overlaid, product and heritage become one cohesive form.</p></div></div><div class="bpc-g sys"><figure class="bpc-f fit"><img alt="Applewise Bakery: Exploration, Early wordmark, owl and lattice routes" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-exploration-early-wordmark-owl.webp" style="--ar:1600/686"/><figcaption><b>Exploration</b>Early wordmark, owl and lattice routes</figcaption></figure></div>
 </section>
-    <section class="bs"><div class="bs-h"><h2>The system</h2><p>Combining the lattice pattern from the top of a traditional apple pie with the MacLeod tartan produced something that was immediately distinctive and deeply meaningful - a logo that doesn't need explaining, but rewards those who look closer.</p></div><div class="apw-store"><figure class="bpc-f"><img alt="Applewise Bakery: Storefront, Shop sign" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery.webp" style="--ar:1780/1187"/><figcaption><b>Storefront</b>Shop sign</figcaption></figure></div>
+    <section class="bs"><div class="bs-h"><h2>The system</h2><p>One mark, carried from the shopfront to the cake box, and simple enough to press into wax.</p></div><div class="apw-store"><figure class="bpc-f"><img alt="Applewise Bakery: Storefront, Shop sign" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery.webp" style="--ar:1780/1187"/><figcaption><b>Storefront</b>Shop sign</figcaption></figure></div>
 <div class="apw-grid"><figure class="bpc-f"><img alt="Applewise Bakery: Signage, Hanging sign" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-signage-hanging-sign.webp" style="--ar:1062/1103"/><figcaption><b>Signage</b>Hanging sign</figcaption></figure><figure class="bpc-f"><img alt="Applewise Bakery: Uniform, Apron" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-uniform-apron.webp" style="--ar:2161/1441"/><figcaption><b>Uniform</b>Apron</figcaption></figure><figure class="bpc-f"><img alt="Applewise Bakery: Packaging, Cake box" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-packaging-cake-box.webp" style="--ar:1763/1525"/><figcaption><b>Packaging</b>Cake box</figcaption></figure><figure class="bpc-f"><img alt="Applewise Bakery: Packaging, Bread bags" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-packaging-bread-bags.webp" style="--ar:1444/1444"/><figcaption><b>Packaging</b>Bread bags</figcaption></figure><figure class="bpc-f"><img alt="Applewise Bakery: Packaging, Branded paper" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-packaging-branded-paper.webp" style="--ar:1069/713"/><figcaption><b>Packaging</b>Branded paper</figcaption></figure><figure class="bpc-f"><img alt="Applewise Bakery: Detail, Wax seal" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-detail-wax-seal.webp" style="--ar:1955/1955"/><figcaption><b>Detail</b>Wax seal</figcaption></figure></div>
 <div class="apw-store"><figure class="bpc-f"><img alt="Applewise Bakery: Detail, Embossed mark" loading="lazy" onclick="openLightbox(this.src)" src="img/applewise-bakery-detail-embossed-mark.webp" style="--ar:1653/1267"/><figcaption><b>Detail</b>Embossed mark</figcaption></figure></div></section>
     <section class="bs"><div class="bs-h"><h2>The brand film</h2><p>The identity in motion, from the bakery to the box.</p></div><div class="ig c1 lead-img">
@@ -2588,7 +2623,7 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
 </div>
 </div>
 </div></section>
-    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">The brief asked for a lot, so I found the one shape where tartan and pie lattice were already the same.</div><p class="proc-call-body">Five directions explored, each capturing a genuine part of the brand. The answer came from stopping the accumulation and asking a different question: not what to include, but where two things were already the same thing. The lattice was always the tartan. The tartan was always the pie.</p></div>
+    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">The brief asked for a lot, so I found the one shape where tartan and pie lattice were already the same.</div><p class="proc-call-body">Tartan and pie crust were already drawn on the same grid. The job was to notice it, then leave everything else out.</p></div>
   </div>
   <div class="pnav"><button class="pnb" onclick="showProj('murrays')"><div class="pnl">&larr; Previous</div><div class="pnt">Murray's Plant Hire</div></button><button class="pnb r" onclick="showProj('freshbite')"><div class="pnl">Next &rarr;</div><div class="pnt">Freshbite</div></button></div>
   <footer><span>&copy; <span class="yr">2026</span> Joshua Deakin</span><span>Senior Creative Designer, Glasgow</span></footer>
@@ -2601,10 +2636,10 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
     
     
     
-    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>The brief presented a meal-kit company that had lost ground to newer, more visually confident competitors. Sales had plateaued and the existing identity felt dated - failing to connect with the health-conscious, design-aware audience they needed to reach.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>Modernise the identity to compete with newer brands.</h3><p>Freshbite had lost ground to more visually confident competitors in the meal-kit market. The brand felt dated, and the brief was to bring it up to date - make it look current, appealing, competitive.</p><div class="bp-k">What it really meant</div><h3>Rebuild the emotional connection the brand had lost.</h3><p>The problem wasn't age - it was disconnection. The brand no longer felt relevant to the health-conscious, design-aware audience it needed to reach. The task underneath was repositioning: premium and contemporary, but warm and human. Not just modern. Trustworthy.</p></div></div></section>
-    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Every route solved half the problem.</h3><p>A corporate minimal approach looked premium but felt sterile - disconnected from the warmth food needs. A loud, freshness-led direction had energy but risked cliché. Ingredient-led visuals grounded the brand in product but removed distinction. Illustrative and overly organic routes introduced warmth but compromised the sense of quality. Each direction got one thing right and sacrificed the other.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>Organic warmth with enough restraint to feel premium.</h3><p>Rather than choosing between refinement and warmth, the final direction integrates both. Natural color palettes, fluid forms, and considered typography create a visual language that signals quality without rigidity. The brand feels approachable and human - but confident enough to sit alongside the best in the category. Premium without the cold.</p></div></div><div class="bpc-g sys"><figure class="bpc-f"><img alt="Freshbite: The mark, Shield emblem" loading="lazy" onclick="openLightbox(this.src)" src="img/freshbite-the-mark-shield-emblem.webp" style="--ar:1400/934"/><figcaption><b>The mark</b>Shield emblem</figcaption></figure></div></section>
-    <section class="bs"><div class="bs-h"><h2>The system</h2><p>The visual direction leans into organic warmth: natural color, fluid form, and considered typography that signals quality from first glance.</p></div><div class="apw-store"><figure class="bpc-f"><img alt="Freshbite: Apparel, Embroidered hoodie" loading="lazy" onclick="openLightbox(this.src)" src="img/freshbite-apparel-embroidered-hoodie.webp" style="--ar:1112/741"/><figcaption><b>Apparel</b>Embroidered hoodie</figcaption></figure></div><div class="apw-grid" style="--cols:2"><figure class="bpc-f"><img alt="Freshbite: Stationery, Business cards" loading="lazy" onclick="openLightbox(this.src)" src="img/freshbite-stationery-business-cards.webp" style="--ar:1400/1050"/><figcaption><b>Stationery</b>Business cards</figcaption></figure></div></section>
-    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">Competitors chose between polished and earthy, so Freshbite takes the space in between: premium, but warm.</div><p class="proc-call-body">Every competitor had picked a side: clinical and polished, or loose and earthy. The opportunity was the space between - a brand that felt like quality and warmth existed at the same time, not in spite of each other.</p></div>
+    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>Sales had plateaued, and the dated identity wasn't reaching the health-conscious, design-aware audience Freshbite needed.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>Modernize the identity to compete with newer brands.</h3><p>Bring the brand up to date so it looks current, appealing and competitive.</p><div class="bp-k">What it really meant</div><h3>Rebuild the emotional connection the brand had lost.</h3><p>The brand no longer felt relevant to that audience. It had to feel premium and contemporary, and still warm, human and trustworthy.</p></div></div></section>
+    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Every route solved half the problem.</h3><p>Corporate minimal looked premium but sterile. A loud, freshness-led route had energy but risked cliché. Ingredient-led visuals showed the product but could have been anyone's. Looser, illustrative routes were warm but lost the sense of quality.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>Organic warmth with enough restraint to feel premium.</h3><p>Natural color, fluid forms and considered type, held in a simple shield. It's approachable, and confident enough to sit beside the best in the category.</p></div></div><div class="bpc-g sys"><figure class="bpc-f"><img alt="Freshbite: The mark, Shield emblem" loading="lazy" onclick="openLightbox(this.src)" src="img/freshbite-the-mark-shield-emblem.webp" style="--ar:1400/934"/><figcaption><b>The mark</b>Shield emblem</figcaption></figure></div></section>
+    <section class="bs"><div class="bs-h"><h2>The system</h2><p>The shield, color and type carry across clothing, stationery and packaging.</p></div><div class="apw-store"><figure class="bpc-f"><img alt="Freshbite: Apparel, Embroidered hoodie" loading="lazy" onclick="openLightbox(this.src)" src="img/freshbite-apparel-embroidered-hoodie.webp" style="--ar:1112/741"/><figcaption><b>Apparel</b>Embroidered hoodie</figcaption></figure></div><div class="apw-grid" style="--cols:2"><figure class="bpc-f"><img alt="Freshbite: Stationery, Business cards" loading="lazy" onclick="openLightbox(this.src)" src="img/freshbite-stationery-business-cards.webp" style="--ar:1400/1050"/><figcaption><b>Stationery</b>Business cards</figcaption></figure></div></section>
+    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">Competitors chose between polished and earthy, so Freshbite takes the space in between: premium, but warm.</div><p class="proc-call-body">The rest of the category was either clinical or rustic. That left room for a brand that felt like quality and warmth at once.</p></div>
   </div>
   <div class="pnav"><button class="pnb" onclick="showProj('applewise')"><div class="pnl">&larr; Previous</div><div class="pnt">Applewise Bakery</div></button><button class="pnb r" onclick="showProj('nishikigoi')"><div class="pnl">Next &rarr;</div><div class="pnt">Nishikigoi with Oliver</div></button></div>
   <footer><span>&copy; <span class="yr">2026</span> Joshua Deakin</span><span>Senior Creative Designer, Glasgow</span></footer>
@@ -2617,10 +2652,10 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
     
     
     
-    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>The brief came from a channel that had been quietly growing its audience without any cohesive visual identity - thumbnails were inconsistent, there was no logo, and the brand had no presence beyond the content itself.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>A logo and consistent thumbnails.</h3><p>The channel was growing, but looked like it hadn't noticed. No logo, inconsistent thumbnails, no visual thread connecting any of it. Oliver needed something that made the channel look like it meant business.</p><div class="bp-k">What it really meant</div><h3>Build a brand that makes viewers stay.</h3><p>The content was already good - what it needed was a visual identity that matched it. Something that reflected Oliver's personality, built trust with an audience who knew their subject, and made the channel feel like a place worth returning to.</p></div></div></section>
-    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Polished, personal, or flexible - pick one.</h3><p>A corporate-style identity looked professional but felt wrong - too detached for a passion-led channel. Heavily illustrated koi-focused marks were expressive but risked feeling decorative over functional. A thumbnail-first system prioritised click-through but lacked brand depth. A purely minimal approach gave flexibility but offered no character. None of the single-focus directions captured both the subject matter and the person behind it.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>Refined, accessible - built around the person, not just the subject.</h3><p>The final identity is grounded in the niche - koi keeping is a considered, patient hobby - but it leads with personality. Refined enough to feel credible, warm enough to feel human. The logo, thumbnail templates, and channel art all work from a single system, meaning the brand grows as consistently as the channel does.</p></div></div></section>
-    <section class="bs"><div class="bs-h"><h2>The system</h2><p>From logo to thumbnail templates, every element was built to scale with the channel and give it the kind of visual confidence that converts casual viewers into loyal subscribers.</p></div><div class="apw-store"><figure class="bpc-f fit"><img alt="Nishikigoi with Oliver: Lockup, Koi with wordmark" loading="lazy" onclick="openLightbox(this.src)" src="img/nishikigoi-with-oliver-lockup-koi-with-wordmark.webp" style="--ar:849/588"/><figcaption><b>Lockup</b>Koi with wordmark</figcaption></figure></div><div class="apw-grid" style="--cols:3"><figure class="bpc-f fit"><img alt="Nishikigoi with Oliver: Wordmark, Script logotype" loading="lazy" onclick="openLightbox(this.src)" src="img/nishikigoi-with-oliver-wordmark-script-logotype.webp" style="--ar:849/588"/><figcaption><b>Wordmark</b>Script logotype</figcaption></figure><figure class="bpc-f"><img alt="Nishikigoi with Oliver: Merch, Embroidered hoodie" loading="lazy" onclick="openLightbox(this.src)" src="img/nishikigoi-with-oliver-merch-embroidered-hoodie.webp" style="--ar:808/632"/><figcaption><b>Merch</b>Embroidered hoodie</figcaption></figure><figure class="bpc-f"><img alt="Nishikigoi with Oliver: Merch, Mug" loading="lazy" onclick="openLightbox(this.src)" src="img/nishikigoi-with-oliver-merch-mug.webp" style="--ar:2275/1512"/><figcaption><b>Merch</b>Mug</figcaption></figure></div></section>
-    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">Oliver&rsquo;s audience already trusted him, so the brand had to look as serious about koi as they are.</div><p class="proc-call-body">A niche audience is an informed one. They don't need convincing - they need to feel like the channel takes itself as seriously as they take the hobby. The identity gave the content the visual confidence it had already earned.</p></div>
+    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>Oliver's audience was growing, but nothing beyond the videos themselves told people whose channel they were on.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>A logo and consistent thumbnails.</h3><p>Something to connect the videos visually and make the channel look like it meant business.</p><div class="bp-k">What it really meant</div><h3>Build a brand that makes viewers stay.</h3><p>The content was already good. The identity had to match it, show Oliver's personality and earn the trust of viewers who know their koi.</p></div></div></section>
+    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Polished, personal or flexible: pick one.</h3><p>A corporate identity felt too detached for a passion-led channel. Heavily illustrated koi were expressive but decorative. A thumbnail-first system chased clicks but lacked depth. A minimal route was flexible but had no character.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>Refined and accessible, built around the person.</h3><p>Koi keeping is a considered, patient hobby, so the mark is refined, and Oliver's personality keeps it warm. Logo, thumbnails and channel art all work from the same system.</p></div></div></section>
+    <section class="bs"><div class="bs-h"><h2>The system</h2><p>Every element was built to grow with the channel, from the logo to the thumbnail templates and merch.</p></div><div class="apw-store"><figure class="bpc-f fit"><img alt="Nishikigoi with Oliver: Lockup, Koi with wordmark" loading="lazy" onclick="openLightbox(this.src)" src="img/nishikigoi-with-oliver-lockup-koi-with-wordmark.webp" style="--ar:849/588"/><figcaption><b>Lockup</b>Koi with wordmark</figcaption></figure></div><div class="apw-grid" style="--cols:3"><figure class="bpc-f fit"><img alt="Nishikigoi with Oliver: Wordmark, Script logotype" loading="lazy" onclick="openLightbox(this.src)" src="img/nishikigoi-with-oliver-wordmark-script-logotype.webp" style="--ar:849/588"/><figcaption><b>Wordmark</b>Script logotype</figcaption></figure><figure class="bpc-f"><img alt="Nishikigoi with Oliver: Merch, Embroidered hoodie" loading="lazy" onclick="openLightbox(this.src)" src="img/nishikigoi-with-oliver-merch-embroidered-hoodie.webp" style="--ar:808/632"/><figcaption><b>Merch</b>Embroidered hoodie</figcaption></figure><figure class="bpc-f"><img alt="Nishikigoi with Oliver: Merch, Mug" loading="lazy" onclick="openLightbox(this.src)" src="img/nishikigoi-with-oliver-merch-mug.webp" style="--ar:2275/1512"/><figcaption><b>Merch</b>Mug</figcaption></figure></div></section>
+    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">Oliver&rsquo;s audience already trusted him, so the brand had to look as serious about koi as they are.</div><p class="proc-call-body">A niche audience is an informed one. The identity shows the channel takes the hobby as seriously as they do.</p></div>
   </div>
   <div class="pnav"><button class="pnb" onclick="showProj('freshbite')"><div class="pnl">&larr; Previous</div><div class="pnt">Freshbite</div></button><button class="pnb r" onclick="showProj('midgard')"><div class="pnl">Next &rarr;</div><div class="pnt">Midgard Greenhouse &amp; Nursery</div></button></div>
   <footer><span>&copy; <span class="yr">2026</span> Joshua Deakin</span><span>Senior Creative Designer, Glasgow</span></footer>
@@ -2633,10 +2668,10 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
     
     
     
-    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>The brief was clear: a rising eSports team with big ambitions but a visual identity that wasn't keeping up. Their existing mark was generic - forgettable in a space where identity is everything.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>A stronger logo to match their ambition.</h3><p>Rizen were a rising eSports team with the results to back it up and an identity that didn't. The existing mark was generic - forgettable in a space where recognition is currency. They needed something that looked like it belonged at the level they were heading.</p><div class="bp-k">What it really meant</div><h3>Give them a symbol worth putting on a jersey.</h3><p>In eSports, identity travels - stream overlays, merchandise, social, tournament broadcasts. Underneath, the brief wasn&rsquo;t for a logo. It was a mark with enough story and presence to build loyalty, command attention, and still work at 16px.</p></div></div></section>
-    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Versatile, expressive, bold - but none of them stuck.</h3><p>A minimal eSports wordmark was clean and scalable, but blended into an already saturated landscape. Typographic-led solutions prioritised legibility but lacked energy. High-detail mascot routes had intensity but often felt derivative - templated aggression rather than earned character. Abstract symbol approaches suggested strength but built no emotional connection. The space is crowded with marks that look powerful. Rizen needed one that felt meaningful.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>A phoenix. Built from scratch, not borrowed.</h3><p>The phoenix gave Rizen a narrative - rebirth, resilience, the drive to come back stronger. It aligned with the team's trajectory and carried meaning that generic aggression couldn't. The mark was developed through illustration-first thinking: every form drawn to convey momentum rather than assembled from stock shapes. The result is a mascot logo that commands attention on stream, merchandise, and social - and feels crafted, not templated.</p></div></div></section>
+    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>Rizen had big ambitions and the results to back them up, but a generic mark that was easy to forget.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>A stronger logo to match their ambition.</h3><p>They needed to look like they belonged at the level they were heading for.</p><div class="bp-k">What it really meant</div><h3>Give them a symbol worth putting on a jersey.</h3><p>In eSports a logo travels across stream overlays, merchandise, social and broadcasts. It needed enough story to build loyalty and enough clarity to work at 16px.</p></div></div></section>
+    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Versatile, expressive and bold, but none of them stuck.</h3><p>A minimal wordmark was clean but blended into a crowded field. Type-led routes put legibility ahead of energy. Detailed mascots had intensity but felt templated. Abstract symbols suggested strength without any emotional connection.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>A phoenix. Built from scratch, not borrowed.</h3><p>Rebirth, resilience and the drive to come back stronger: a phoenix fits both the name and the team. I drew every form by hand to carry momentum, with no stock shapes.</p></div></div></section>
     
-    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">Rizen needed a mark its fans could believe in, not just one that looks aggressive.</div><p class="proc-call-body">Any team can commission aggressive typography or a sharp geometric mark. Rizen needed something that told a story - a symbol that made sense of the name and gave fans something to believe in. The phoenix did that without needing explanation.</p></div>
+    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">Rizen needed a mark its fans could believe in, not just one that looks aggressive.</div><p class="proc-call-body">The phoenix makes sense of the name and gives fans a story to get behind.</p></div>
   </div>
   <div class="pnav"><button class="pnb" onclick="showProj('midgard')"><div class="pnl">&larr; Previous</div><div class="pnt">Midgard Greenhouse &amp; Nursery</div></button><button class="pnb r" onclick="goSection('contact')"><div class="pnl">Like what you see? &rarr;</div><div class="pnt">Get in touch</div></button></div>
   <footer><span>&copy; <span class="yr">2026</span> Joshua Deakin</span><span>Senior Creative Designer, Glasgow</span></footer>
@@ -2683,44 +2718,24 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
     
     
     
-    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>Midgard had been trading for years on reputation alone - no logo, no consistent visual language, and nothing that could carry the brand beyond word of mouth. As the business grew, the absence of identity was starting to hold it back.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>A logo for a business that had outgrown word of mouth.</h3><p>Midgard had been trading for years with no formal identity - no logo, no visual language, nothing to carry the brand beyond reputation alone. As the business grew, the absence was starting to show. They needed something to match where the business was heading.</p><div class="bp-k">What it really meant</div><h3>Build a system, not just a mark.</h3><p>The identity needed to exist everywhere at once - embroidered on uniforms, printed on grocery bags, flying as a flag. That scope shapes every decision. A decorative mark wouldn't survive it. What was needed was something clean enough to scale, distinctive enough to last.</p></div></div></section>
-    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Warm, minimal, illustrative - each fell short of the brief.</h3><p>A rustic garden-center aesthetic felt familiar but generic - the kind of thing you forget before you leave the car park. A highly modern minimal identity was versatile but disconnected from the grounded, natural qualities of the business. Illustrative, nature-heavy directions captured the environment but became decorative and difficult to embroider. A typographic-only solution was simple but unmemorable. Each direction addressed function or character - none addressed both.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>Nordic mythology as a foundation - enduring, distinctive, grounded.</h3><p>The name Midgard - the world of humans in Norse mythology - pointed toward something more than garden-center convention. Nordic mythology provided a conceptual frame aligned with nature, strength, and longevity, while offering a genuine point of differentiation. The mark that emerged from it is simple enough to embroider, clear enough to read at any size, and distinctive enough to be remembered. Character and practicality, in one system.</p></div></div><div class="bpc-g sys"><figure class="bpc-f fit"><img alt="Midgard Greenhouse &amp; Nursery: Print, Letterpress lockup" loading="lazy" onclick="openLightbox(this.src)" src="img/midgard-greenhouse-nursery-print-letterpress-loc.webp" style="--ar:1400/806"/><figcaption><b>Print</b>Letterpress lockup</figcaption></figure></div></section>
-    <section class="bs"><div class="bs-h"><h2>The system</h2><p>The identity draws on Nordic mythology - grounded, considered, and built to last. Clean enough for everyday use, distinctive enough to be remembered.</p></div><div class="apw-store"><figure class="bpc-f fit"><img alt="Midgard Greenhouse &amp; Nursery: Moodboard, Tree of life and an earthy palette" loading="lazy" onclick="openLightbox(this.src)" src="img/midgard-greenhouse-nursery-moodboard-tree-of-lif.webp" style="--ar:1400/1050"/><figcaption><b>Moodboard</b>Tree of life and an earthy palette</figcaption></figure></div><div class="apw-grid" style="--cols:2"><figure class="bpc-f"><img alt="Midgard Greenhouse &amp; Nursery: Uniform, Embroidered jacket" loading="lazy" onclick="openLightbox(this.src)" src="img/midgard-greenhouse-nursery-uniform-embroidered-j.webp" style="--ar:941/588"/><figcaption><b>Uniform</b>Embroidered jacket</figcaption></figure></div></section>
-    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">Midgard already carried a story from Norse myth, so the identity had to feel just as grounded.</div><p class="proc-call-body">Midgard isn't a made-up word - it carries weight. The brief was to build an identity that matched that weight: grounded in meaning, built to last, simple enough to go anywhere. Norse mythology gave that without needing to be explained.</p></div>
+    <section class="bs"><div class="bs-h"><h2>The brief</h2><p>Midgard had grown on reputation alone. With no logo or consistent look, there was nothing to carry the name any further.</p></div><div class="bp"><div class="bp-t"><div class="bp-k">What they asked for</div><h3>A logo for a business that had outgrown word of mouth.</h3><p>A formal identity to match where the business was heading.</p><div class="bp-k">What it really meant</div><h3>Build a system, not just a mark.</h3><p>It would be embroidered on uniforms, printed on grocery bags and flown as a flag, so the mark had to be clean enough to scale and distinctive enough to last.</p></div></div></section>
+    <section class="bs"><div class="bs-h"><h2>The direction</h2><p>The routes I ruled out, and the one I chose.</p></div><div class="dir2"><div class="dir2-c out"><div class="bp-k" style="color:var(--muted)">Ruled out</div><h3>Warm, minimal and illustrative routes each fell short.</h3><p>Rustic garden-center styling was familiar but forgettable. A modern minimal mark lost the grounded, natural side of the business. Illustrative routes were too intricate to embroider. Type alone was simple but unmemorable.</p></div><div class="dir2-c in"><div class="bp-k">Chosen</div><h3>Nordic mythology as a foundation.</h3><p>In Norse mythology, Midgard is the world of humans. That gave the nursery a story about nature, strength and longevity that no garden-center cliché could, and a tree of life to build the mark around.</p></div></div><div class="bpc-g sys"><figure class="bpc-f fit"><img alt="Midgard Greenhouse &amp; Nursery: Print, Letterpress lockup" loading="lazy" onclick="openLightbox(this.src)" src="img/midgard-greenhouse-nursery-uniform-embroidered-j.webp" style="--ar:941/588"/><figcaption><b>Print</b>Letterpress lockup</figcaption></figure></div></section>
+    <section class="bs"><div class="bs-h"><h2>The system</h2><p>An earthy palette and one clear mark, carried from paper to uniform.</p></div><div class="apw-store"><figure class="bpc-f fit"><img alt="Midgard Greenhouse &amp; Nursery: Moodboard, Tree of life and an earthy palette" loading="lazy" onclick="openLightbox(this.src)" src="img/midgard-greenhouse-nursery-print-letterpress-loc.webp" style="--ar:1400/806"/><figcaption><b>Moodboard</b>Tree of life and an earthy palette</figcaption></figure></div><div class="apw-grid" style="--cols:2"><figure class="bpc-f"><img alt="Midgard Greenhouse &amp; Nursery: Uniform, Embroidered jacket" loading="lazy" onclick="openLightbox(this.src)" src="img/midgard-greenhouse-nursery-moodboard-tree-of-lif.webp" style="--ar:1400/1050"/><figcaption><b>Uniform</b>Embroidered jacket</figcaption></figure></div></section>
+    <div class="proc-call" style="border-radius:var(--r);margin-bottom:96px;"><div class="proc-call-bg">"</div><div class="proc-call-quote">Midgard already carried a story from Norse myth, so the identity had to feel just as grounded.</div><p class="proc-call-body">The name already had meaning behind it. The identity makes that visible, simply enough to go anywhere.</p></div>
   </div>
   <div class="pnav"><button class="pnb" onclick="showProj('nishikigoi')"><div class="pnl">&larr; Previous</div><div class="pnt">Nishikigoi with Oliver</div></button><button class="pnb r" onclick="showProj('rizen')"><div class="pnl">Next &rarr;</div><div class="pnt">Rizen</div></button></div>
   <footer><span>&copy; <span class="yr">2026</span> Joshua Deakin</span><span>Senior Creative Designer, Glasgow</span></footer>
 </div>
 
 <script>
-  const projTitles = {
-    murrays: "Murray's Plant Hire",
-    applewise: 'Applewise Bakery',
-    freshbite: 'Freshbite',
-    nishikigoi: 'Nishikigoi with Oliver',
-    rizen: 'Rizen',
-    midgard: 'Midgard Greenhouse & Nursery',
-    apmp: 'APMP - Multimedia Designer',
-    bpc: 'BPC - Bid & Proposal Con',
-    ai: 'Beyond the mockup: designer-led, AI-assisted'
-  };
+  const pageMeta = JSON.parse(document.getElementById('page-meta').textContent);
 
-  const homeTitle = document.title;
-  const homeDesc = document.querySelector('meta[name="description"]').content;
-  const projDesc = {
-    apmp: "Joshua Deakin's work as Multimedia Designer at APMP: event identities, video and podcast production, award-winning publications, signage and digital campaigns.",
-    bpc: "Identity, signage, print and digital campaign design for Bid & Proposal Con, APMP's annual conference of 1,350 proposal professionals.",
-    murrays: "Brand identity for Murray's Plant Hire by Joshua Deakin: a geometric M that also reads as a screw thread and a bolt.",
-    applewise: "Brand identity for Applewise Bakery, Stirling, by Joshua Deakin: an apple pie lattice and the MacLeod tartan fused into one mark.",
-    freshbite: "Brand identity for Freshbite, a meal-kit company, by Joshua Deakin: organic warmth with enough restraint to feel premium.",
-    nishikigoi: "YouTube channel branding for Nishikigoi with Oliver by Joshua Deakin: logo, thumbnail templates and channel art from one system.",
-    rizen: "eSports mascot logo for Rizen by Joshua Deakin: a hand-illustrated phoenix built for stream overlays, merchandise and social.",
-    midgard: "Brand identity for Midgard Greenhouse & Nursery by Joshua Deakin: a Norse-rooted mark built for uniforms, bags and flags.",
-    ai: "Designer-led, AI-assisted: how Joshua Deakin takes his designs beyond the mockup into working products."
-  };
+  // fixed text, because the edge function changes the served title on case study pages
+  const homeTitle = "Joshua Deakin | Senior Creative Designer, Glasgow";
+  const homeDesc = "Senior Creative Designer in Glasgow, Scotland, creating since 2013: brand identity, print and editorial, event branding, motion graphics and video.";
   function setMeta(id) {
     document.querySelector('link[rel="canonical"]').href = 'https://www.joshuadeakin.co.uk/' + (id || '');
-    document.querySelector('meta[name="description"]').content = id ? projDesc[id] : homeDesc;
+    document.querySelector('meta[name="description"]').content = id ? pageMeta[id].desc : homeDesc;
   }
 
   const pt = document.getElementById('page-transition');
@@ -2794,7 +2809,7 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
       if (apwVid && id !== 'applewise') apwVid.pause(); // the film is further down the page now: it plays on tap
       window._navBackPage = null;
       if (pushState !== false) history.pushState({ page: id, scrollY: savedScrollY }, '', '/' + id);
-      document.title = projTitles[id] + ' | Joshua Deakin';
+      document.title = pageMeta[id].title;
       setMeta(id);
       setTimeout(() => animateCounters(id), 100);
       if (id === 'apmp' && !window._apmpBuilt) { window._apmpBuilt = true; buildApmpPlaylist(); }
@@ -3058,7 +3073,7 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
         const data = await res.json();
         v.title = data.title;
       } catch(e) {
-        v.title = 'On The Record - Episode ' + (i + 1);
+        v.title = 'On the Record - Episode ' + (i + 1);
       }
 
       const ep = document.createElement('div');
@@ -3067,14 +3082,14 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
         <img class="apmp-ep-thumb" src="https://img.youtube.com/vi/${v.id}/mqdefault.jpg" alt="">
         <div class="apmp-ep-info">
           <div class="apmp-ep-title">${v.title}</div>
-          <div class="apmp-ep-status">${i === 0 ? 'Now Playing' : 'On The Record'}</div>
+          <div class="apmp-ep-status">${i === 0 ? 'Now Playing' : 'On the Record'}</div>
         </div>`;
       ep.addEventListener('click', () => apmpPlay(i));
       playlist.appendChild(ep);
     }
 
     // Set initial title
-   document.getElementById('apmp-active-title').textContent = apmpVideos[0].title || 'On The Record';
+   document.getElementById('apmp-active-title').textContent = apmpVideos[0].title || 'On the Record';
 
     requestAnimationFrame(() => {
       const playerCol = document.querySelector('#apmp-player-wrap > div');
@@ -3086,10 +3101,10 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
     apmpCurrent = idx;
     const v = apmpVideos[idx];
     document.getElementById('apmp-player').src = `https://www.youtube.com/embed/${v.id}?rel=0&modestbranding=1&autoplay=1`;
-    document.getElementById('apmp-active-title').textContent = v.title || 'On The Record';
+    document.getElementById('apmp-active-title').textContent = v.title || 'On the Record';
     document.querySelectorAll('.apmp-ep').forEach((ep, i) => {
       ep.classList.toggle('active', i === idx);
-      ep.querySelector('.apmp-ep-status').textContent = i === idx ? 'Now Playing' : 'On The Record';
+      ep.querySelector('.apmp-ep-status').textContent = i === idx ? 'Now Playing' : 'On the Record';
     });
   }
 
@@ -3118,8 +3133,6 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
   if (aboutImages.length > 0) {
     const abSlides = document.querySelectorAll('.ab-slide');
     const dotsEl = document.getElementById('about-dots');
-    const placeholder = document.getElementById('about-slide-placeholder');
-    placeholder.style.display = 'none';
     dotsEl.style.display = 'flex';
     aboutImages.forEach((src, i) => {
       if (abSlides[i]) abSlides[i].dataset.bg = src;
@@ -3140,7 +3153,17 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
       dotsEl.children[abIdx].style.background = 'rgba(255,255,255,0.9)';
     }
     abSlides[0].style.opacity = '1';
-    setInterval(() => goToAbSlide((abIdx + 1) % aboutImages.length), 4000);
+    const abPause = document.getElementById('about-pause');
+    let abTimer = null;
+    function abToggle() {
+      if (abTimer) { clearInterval(abTimer); abTimer = null; }
+      else abTimer = setInterval(() => goToAbSlide((abIdx + 1) % aboutImages.length), 4000);
+      abPause.setAttribute('aria-label', abTimer ? 'Pause slideshow' : 'Play slideshow');
+      abPause.querySelector('path').setAttribute('d', abTimer ? 'M6 4h4v16H6zM14 4h4v16h-4z' : 'M7 4l13 8-13 8z');
+    }
+    abPause.addEventListener('click', abToggle);
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) abToggle();
+    else { abPause.setAttribute('aria-label', 'Play slideshow'); abPause.querySelector('path').setAttribute('d', 'M7 4l13 8-13 8z'); }
   }
 
   // Contact form: send in the background and show a thank-you in place (falls back to a normal submit if that fails)
@@ -3233,24 +3256,40 @@ html body #apmp #apmpJump button{padding:14px 12px;background:none;white-space:n
 </script>
 
 <!-- Lightbox -->
-<div id="lightbox" style="display:flex;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:9000;align-items:center;justify-content:center;padding:40px;" onclick="closeLightbox()">
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged image" style="display:flex;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:9000;align-items:center;justify-content:center;padding:40px;" onclick="closeLightbox()">
   <button onclick="closeLightbox()" style="position:absolute;top:24px;right:32px;background:none;border:none;color:rgba(255,255,255,0.5);font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.12em;cursor:pointer;text-transform:uppercase;">&#x2715; Close</button>
   <img id="lightbox-img" src="" alt="Enlarged view" style="max-width:90vw;max-height:90vh;object-fit:contain;display:block;box-shadow:0 0 80px rgba(0,0,0,0.8);" onclick="event.stopPropagation()">
 </div>
 
 <script>
 function bpcGo(id){var e=document.getElementById(id);if(e)e.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
+let lbFrom = null;
 function openLightbox(src){
+  lbFrom = document.activeElement;
   document.getElementById('lightbox-img').src = src;
-  document.getElementById('lightbox').classList.add('open');
+  const lb = document.getElementById('lightbox');
+  lb.classList.add('open');
   document.body.style.overflow = 'hidden';
+  lb.querySelector('button').focus({ preventScroll: true });
 }
 function closeLightbox(){
   const lb = document.getElementById('lightbox');
   if (!lb.classList.contains('open')) return;
   lb.classList.remove('open');
   document.body.style.overflow = '';
+  if (lbFrom) lbFrom.focus({ preventScroll: true });
 }
+// images that enlarge work from the keyboard too
+document.querySelectorAll('[onclick^="openLightbox"], .iw img').forEach(el => {
+  if (el.closest('a, button, [aria-hidden="true"]')) return;
+  el.tabIndex = 0;
+  el.setAttribute('role', 'button');
+  el.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); }
+  });
+});
+// Close is the only control in the enlarged view, so Tab stays on it
+document.getElementById('lightbox').addEventListener('keydown', e => { if (e.key === 'Tab') e.preventDefault(); });
 // every case-study image opens full size
 document.addEventListener('click', e => {
   const img = e.target.closest('.iw img');
