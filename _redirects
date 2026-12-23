@@ -31,3 +31,16 @@
 /nishikigoi  /index.html  200!
 /rizen  /index.html  200!
 /midgard  /index.html  200!
+
+# Leftover files, hidden even if they are still in the repo
+/about-and-brand-pages.patch  /404.html  404!
+/about-and-murrays.patch  /404.html  404!
+/about-rewrite-and-photo.patch  /404.html  404!
+/about-rewrite.patch  /404.html  404!
+/senior-title-and-experience.patch  /404.html  404!
+/ai-verify.webp  /404.html  404!
+/ai-my-badge.webp  /404.html  404!
+/nash-announce.mp4  /404.html  404!
+/nash-announce-poster.jpg  /404.html  404!
+/nash-reveal.mp4  /404.html  404!
+/gitignore  /404.html  404!
